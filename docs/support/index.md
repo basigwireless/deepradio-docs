@@ -1,11 +1,6 @@
-# Troubleshooting & FAQ
+# Support
 
-!!! wip "This section is being written"
-    Detailed documentation for this section is in preparation. For help in the meantime, email **info@basigwireless.com**.
+- **Technical help:** **info@basigwireless.com**
+- **Sales, quotes and demos:** **sales@basigwireless.com**
 
-## Contact Support
-
-- Technical questions: **info@basigwireless.com**
-- Sales and demos: **sales@basigwireless.com**
-
-Please mention *Deep Radio* and your edition (Deep Radio or Deep Radio Pro) in your message.
+Please mention *Deep Radio* and your edition (Deep Radio or Deep Radio Pro) in your message. For questions about a specific experiment, include the experiment number and a screenshot of what you see.

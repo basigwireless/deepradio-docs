@@ -75,4 +75,4 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 
 </div>
 
-The book [Deep Radio: Hands-On Wireless AI](../resources/book.md) covers many of these topics in more depth.
+The book [Deep Radio: Hands-On Wireless AI](../resources/index.md) covers many of these topics in more depth.
