@@ -11,7 +11,7 @@ To transmit an audio file using Frequency Modulation (FM) and receive it with GQ
 2.  Open `FM_Tx.grc` with GNU Radio Companion.
 
     <figure markdown>
-    ![FM transmitter flowgraph](images/exp11-fig1.png)
+    ![FM transmitter flowgraph](images/exp11-fig1.webp)
     <figcaption>Figure 11.1: FM transmitter flowgraph</figcaption>
     </figure>
 
@@ -31,7 +31,7 @@ To transmit an audio file using Frequency Modulation (FM) and receive it with GQ
 3.  Set **Mode** to **FM** and adjust the gain.
 
 <figure markdown>
-![GQRX tuned to the FM signal](images/exp11-fig3.png)
+![GQRX tuned to the FM signal](images/exp11-fig3.webp)
 <figcaption>Figure 11.3: GQRX tuned to the FM signal</figcaption>
 </figure>
 

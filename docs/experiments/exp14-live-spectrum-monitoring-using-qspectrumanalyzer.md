@@ -11,7 +11,7 @@ To monitor the spectrum and analyse signals in real time using QSpectrumAnalyzer
 2.  The QSpectrumAnalyzer window opens.
 
     <figure markdown>
-    ![QSpectrumAnalyzer window](images/exp14-fig1.png)
+    ![QSpectrumAnalyzer window](images/exp14-fig1.webp)
     <figcaption>Figure 14.1: QSpectrumAnalyzer window</figcaption>
     </figure>
 

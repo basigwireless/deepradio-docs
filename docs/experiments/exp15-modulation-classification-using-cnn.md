@@ -2,17 +2,17 @@
 
 ## Aim
 
-To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Two methods are given: Method 1 uses the Deep Radio and Wi-Guy hardware, and Method 2 uses the Kaggle platform with real-time samples.
+To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Two methods are given: Method 1 uses the Deep Radio and WiGuy hardware, and Method 2 uses the Kaggle platform with real-time samples.
 
-## Method 1: Using Deep Radio and Wi-Guy
+## Method 1: Using Deep Radio and WiGuy
 
-**Required hardware:** Deep Radio, Wi-Guy
+**Required hardware:** Deep Radio, WiGuy
 
 **Required software:** Python
 
 ### I. Dataset Preparation
 
-1.  Switch on the Deep Radio and Wi-Guy.
+1.  Switch on the Deep Radio and WiGuy.
 
 2.  Open the GNU Radio Companion window.
 
@@ -20,7 +20,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 4.  Check the status of the waveform transmission at the bottom left of the screen.
 
-5.  On the Wi-Guy, go to the CNN directory.
+5.  On the WiGuy, go to the CNN directory.
 
 6.  Run the following command:
 
@@ -32,7 +32,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 8.  In the GNU Radio Companion window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from Desktop/ML.
 
-9.  On the Wi-Guy, enter QPSK as the class name.
+9.  On the WiGuy, enter QPSK as the class name.
 
 10. Repeat for the other modulation types.
 
@@ -42,7 +42,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 ### II. Model Generation
 
-1.  On the Wi-Guy, go to the CNN directory.
+1.  On the WiGuy, go to the CNN directory.
 
 2.  Run the following command:
 
@@ -58,11 +58,11 @@ To identify the modulation type of received signals using a Convolutional Neural
     sudo python3 train_data_deep-radio.py
     ```
 
-5.  The CNN model and its history are generated and saved on the Wi-Guy.
+5.  The CNN model and its history are generated and saved on the WiGuy.
 
 ### III. Model Evaluation
 
-1.  On the Wi-Guy, go to the CNN directory.
+1.  On the WiGuy, go to the CNN directory.
 
 2.  Run the following command:
 
@@ -78,7 +78,7 @@ To identify the modulation type of received signals using a Convolutional Neural
     sudo python3 test_data_deep-radio.py
     ```
 
-5.  The test accuracy and classification report are displayed. The loss vs epochs, accuracy vs epochs and confusion matrix plots are saved on the Wi-Guy.
+5.  The test accuracy and classification report are displayed. The loss vs epochs, accuracy vs epochs and confusion matrix plots are saved on the WiGuy.
 
 ### IV. Model Prediction
 
@@ -88,7 +88,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 3.  Check the status of the waveform transmission at the bottom left of the screen.
 
-4.  Switch on the Wi-Guy and go to the CNN directory.
+4.  Switch on the WiGuy and go to the CNN directory.
 
 5.  Run the following command:
 
@@ -106,7 +106,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 8.  The predicted class and the prediction accuracy are displayed.
 
-9.  Stop the BPSK transmission on the Deep Radio and run the flowgraph of another modulation type (for example QPSK). Check the new prediction on the Wi-Guy.
+9.  Stop the BPSK transmission on the Deep Radio and run the flowgraph of another modulation type (for example QPSK). Check the new prediction on the WiGuy.
 
 ## Method 2: Using the Kaggle Platform (Real-Time Samples)
 
@@ -182,7 +182,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 ### E. Prediction
 
-The sample used for prediction was captured with the RTL-SDR on the Wi-Guy using this command:
+The sample used for prediction was captured with the RTL-SDR on the WiGuy using this command:
 
 ```bash
 rtl_sdr -f 810000000 -g 40 -s 2400000 -n 1221376 BPSK_1.dat

@@ -11,7 +11,7 @@ To transmit an audio file using Amplitude Modulation (AM) and receive it with GQ
 2.  Open `amtx.grc` with GNU Radio Companion.
 
     <figure markdown>
-    ![AM transmitter flowgraph](images/exp10-fig1.png)
+    ![AM transmitter flowgraph](images/exp10-fig1.webp)
     <figcaption>Figure 10.1: AM transmitter flowgraph</figcaption>
     </figure>
 
@@ -31,7 +31,7 @@ To transmit an audio file using Amplitude Modulation (AM) and receive it with GQ
 3.  Set **Mode** to **AM** and adjust the gain.
 
 <figure markdown>
-![GQRX tuned to the AM signal](images/exp10-fig3.png)
+![GQRX tuned to the AM signal](images/exp10-fig3.webp)
 <figcaption>Figure 10.3: GQRX tuned to the AM signal</figcaption>
 </figure>
 

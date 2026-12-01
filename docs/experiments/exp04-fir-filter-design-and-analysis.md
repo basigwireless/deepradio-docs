@@ -17,7 +17,7 @@ To design and analyse Finite Impulse Response (FIR) filters for RF signal proces
 4.  The FIR Filter Analyzer window opens.
 
 <figure markdown>
-![FIR Filter Analyzer window](images/exp04-fig1.png)
+![FIR Filter Analyzer window](images/exp04-fig1.webp)
 <figcaption>Figure 4.1: FIR Filter Analyzer window</figcaption>
 </figure>
 

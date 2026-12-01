@@ -19,7 +19,7 @@
 <figcaption>Deep Radio at KL University</figcaption>
 </figure>
 <figure markdown>
-![Deep Radio at KL University](../images/deepradio2.jpg)
+![Deep Radio at KL University](../images/deepradio2.webp)
 <figcaption>Deep Radio at KL University</figcaption>
 </figure>
 </div>

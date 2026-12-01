@@ -15,7 +15,7 @@ To perform real-time spectrum monitoring and signal analysis using the GQRX SDR 
 4.  The GQRX application window opens.
 
 <figure markdown>
-![GQRX spectrum and waterfall display](images/exp03-fig1.png)
+![GQRX spectrum and waterfall display](images/exp03-fig1.webp)
 <figcaption>Figure 3.1: GQRX spectrum and waterfall display</figcaption>
 </figure>
 

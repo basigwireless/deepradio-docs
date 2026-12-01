@@ -5,6 +5,9 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 !!! tip "Before you start"
     Most experiments start from the **WiGuy Launcher**: open a terminal and run `startWiGuy`. Abbreviations are listed in the [List of Abbreviations](../reference/abbreviations.md).
 
+!!! warning "Transmit only where you are allowed to"
+    Several experiments transmit over the air. Before you run them, set the centre frequency to a band your institution is permitted to use and keep the transmit gain low. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default used in some flowgraphs may need changing. Where possible, connect the transmitter and receiver with a cable and attenuator instead of antennas.
+
 ## All experiments
 
 | No. | Experiment | Aim |
@@ -23,7 +26,7 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 | 12 | [5G Signal Generation and Transmission](exp12-5g-signal-generation-and-transmission.md) | Generate 5G NR IQ signals, analyse them with Inspectrum and transmit them over the air using SDR hardware. |
 | 13 | [Over-the-Air 5G Traffic Prediction using Machine Learning](exp13-over-the-air-5g-traffic-prediction-using-machine-learning.md) | Monitor RF spectrum activity with a HackRF SDR, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
 | 14 | [Live Spectrum Monitoring using QSpectrumAnalyzer](exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md) | Monitor the spectrum and analyse signals in real time using QSpectrumAnalyzer. |
-| 15 | [Modulation Classification using CNN](exp15-modulation-classification-using-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Two methods are given: Method 1 uses the Deep Radio and Wi-Guy hardware, and Method 2 uses the Kaggle platform with real-time samples. |
+| 15 | [Modulation Classification using CNN](exp15-modulation-classification-using-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Two methods are given: Method 1 uses the Deep Radio and WiGuy hardware, and Method 2 uses the Kaggle platform with real-time samples. |
 
 ## By topic
 
