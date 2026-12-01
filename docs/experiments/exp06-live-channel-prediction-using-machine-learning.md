@@ -17,7 +17,7 @@ To predict the wireless channel in real time using machine learning on live RTL-
 4.  The Live Channel Prediction window opens.
 
 <figure markdown>
-![Live Channel Prediction window](images/exp06-fig1.png)
+![Live Channel Prediction window](images/exp06-fig1.webp)
 <figcaption>Figure 6.1: Live Channel Prediction window</figcaption>
 </figure>
 

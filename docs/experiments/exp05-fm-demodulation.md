@@ -17,7 +17,7 @@ To receive and demodulate an FM signal using the RTL-SDR and analyse the recover
 4.  The FM Demodulator window opens.
 
 <figure markdown>
-![FM Demodulator window](images/exp05-fig1.png)
+![FM Demodulator window](images/exp05-fig1.webp)
 <figcaption>Figure 5.1: FM Demodulator window</figcaption>
 </figure>
 

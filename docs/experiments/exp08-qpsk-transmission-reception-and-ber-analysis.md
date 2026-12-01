@@ -11,14 +11,14 @@ To transmit and receive QPSK-modulated signals, observe the decoded data and ana
 2.  Open `QPSK_TX.grc` with GNU Radio Companion.
 
     <figure markdown>
-    ![QPSK transmitter flowgraph in GNU Radio Companion](images/exp08-fig1.png)
+    ![QPSK transmitter flowgraph in GNU Radio Companion](images/exp08-fig1.webp)
     <figcaption>Figure 8.1: QPSK transmitter flowgraph in GNU Radio Companion</figcaption>
     </figure>
 
 3.  Click the **QPSK Source** block, open its properties and choose the source file.
 
     <figure markdown>
-    ![Selecting the source file in the QPSK Source block](images/exp08-fig2.png)
+    ![Selecting the source file in the QPSK Source block](images/exp08-fig2.webp)
     <figcaption>Figure 8.2: Selecting the source file in the QPSK Source block</figcaption>
     </figure>
 
@@ -117,7 +117,7 @@ The receiver flowgraph captures the signal from an RTL-SDR, recovers the carrier
 **RTL-SDR Source → Multiply → Costas Loop → Polyphase Clock Sync → Low Pass Filter → Constellation Decoder → Differential Decoder → QPSK Decoder**
 
 <figure markdown>
-![QPSK receiver flowgraph in GNU Radio Companion](images/exp08-fig5.png)
+![QPSK receiver flowgraph in GNU Radio Companion](images/exp08-fig5.webp)
 <figcaption>Figure 8.5: QPSK receiver flowgraph in GNU Radio Companion</figcaption>
 </figure>
 

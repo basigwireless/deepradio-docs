@@ -15,15 +15,15 @@ hide:
 
 <a class="bw-card" href="getting-started/"><span class="bw-card__icon">:material-rocket-launch:</span><strong>Getting Started</strong><span class="bw-card__desc">What Deep Radio is, what's in the box, and the two editions.</span><span class="bw-card__more">Start here :material-arrow-right:</span></a>
 
+<a class="bw-card" href="experiments/"><span class="bw-card__icon">:material-flask-outline:</span><strong>Experiments</strong><span class="bw-card__desc">15 step-by-step lab experiments, from spectrum monitoring to deep-learning modulation classification.</span><span class="bw-card__more">All experiments :material-arrow-right:</span></a>
+
 <a class="bw-card" href="hardware/specifications/"><span class="bw-card__icon">:material-chip:</span><strong>Hardware</strong><span class="bw-card__desc">Specifications for Deep Radio and Deep Radio Pro, and platform capabilities.</span><span class="bw-card__more">Specifications :material-arrow-right:</span></a>
 
-<a class="bw-card" href="experiments/"><span class="bw-card__icon">:material-flask-outline:</span><strong>Experiments</strong><span class="bw-card__desc">Lab experiments from spectrum monitoring to deep-learning modulation classification.</span><span class="bw-card__more">All experiments :material-arrow-right:</span></a>
+<a class="bw-card" href="resources/media/"><span class="bw-card__icon">:material-play-circle-outline:</span><strong>Videos & Book</strong><span class="bw-card__desc">Demo videos, photos from labs, and the companion book.</span><span class="bw-card__more">Resources :material-arrow-right:</span></a>
 
-<a class="bw-card" href="installation/"><span class="bw-card__icon">:material-download:</span><strong>Installation</strong><span class="bw-card__desc">Setting up the radio units, operating system and software.</span><span class="bw-card__more">Install :material-arrow-right:</span></a>
+<a class="bw-card" href="reference/abbreviations/"><span class="bw-card__icon">:material-format-list-bulleted:</span><strong>Abbreviations</strong><span class="bw-card__desc">Full forms of the terms used across the experiments.</span><span class="bw-card__more">Reference :material-arrow-right:</span></a>
 
-<a class="bw-card" href="user-guide/"><span class="bw-card__icon">:material-book-open-variant:</span><strong>User Guide</strong><span class="bw-card__desc">Running transmissions, capturing data, training and inference.</span><span class="bw-card__more">User guide :material-arrow-right:</span></a>
-
-<a class="bw-card" href="developer/"><span class="bw-card__icon">:material-code-braces:</span><strong>Developer Guide</strong><span class="bw-card__desc">Programming Deep Radio with Python, C and GNU Radio.</span><span class="bw-card__more">Developer guide :material-arrow-right:</span></a>
+<a class="bw-card" href="support/"><span class="bw-card__icon">:material-lifebuoy:</span><strong>Support</strong><span class="bw-card__desc">Who to contact for technical help, sales and demos.</span><span class="bw-card__more">Get help :material-arrow-right:</span></a>
 
 </div>
 
