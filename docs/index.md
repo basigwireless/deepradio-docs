@@ -15,7 +15,7 @@ hide:
 
 <h1 class="bw-hero__title">Deep Radio <span class="bw-grad">Documentation</span></h1>
 
-<p class="bw-hero__lead">Set up Deep Radio, run 15 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
+<p class="bw-hero__lead">Set up Deep Radio, run 16 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
 
 <div class="bw-hero__actions" markdown>
 [Get started :material-arrow-right:](getting-started/index.md){ .bw-btn .bw-btn--primary }
@@ -36,7 +36,7 @@ hide:
 <section class="bw-section" markdown>
 
 <div class="bw-stats bw-stats--facts" markdown>
-<div><b>15</b><span>Lab experiments</span></div>
+<div><b>16</b><span>Lab experiments</span></div>
 <div><b>50 MHz – 6 GHz</b><span>Transmit range</span></div>
 <div><b>2</b><span>Stations per setup</span></div>
 <div><b>2</b><span>Editions</span></div>
@@ -60,7 +60,7 @@ hide:
 
 <div class="bw-section__head" markdown>
 <p class="bw-kicker">Experiments</p>
-<h2 class="bw-h2">Fifteen labs, four themes</h2>
+<h2 class="bw-h2">Sixteen labs, four themes</h2>
 </div>
 
 <div class="bw-grid bw-grid--themes" markdown>
@@ -73,6 +73,7 @@ hide:
 - [2. Time-frequency analysis](experiments/exp02-time-frequency-analysis-using-inspectrum.md)
 - [4. FIR filter design](experiments/exp04-fir-filter-design-and-analysis.md)
 - [5. FM demodulation](experiments/exp05-fm-demodulation.md)
+- [16. Fundamental signals and orthogonality](experiments/exp16-fundamental-signals-and-orthogonality.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>

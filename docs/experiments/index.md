@@ -27,6 +27,7 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 | 13 | [Over-the-Air 5G Traffic Prediction using Machine Learning](exp13-over-the-air-5g-traffic-prediction-using-machine-learning.md) | Monitor RF spectrum activity with a HackRF SDR, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
 | 14 | [Live Spectrum Monitoring using QSpectrumAnalyzer](exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md) | Monitor the spectrum and analyse signals in real time using QSpectrumAnalyzer. |
 | 15 | [Modulation Classification using CNN](exp15-modulation-classification-using-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Two methods are given: Method 1 uses the Deep Radio and WiGuy hardware, and Method 2 uses the Kaggle platform with real-time samples. |
+| 16 | [Fundamental Signals and Orthogonality](exp16-fundamental-signals-and-orthogonality.md) | Transmit the fundamental signals over the air, and separate orthogonal tones and I/Q signals sharing one band using inner products. |
 
 ## By topic
 
@@ -47,6 +48,7 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 
     - [4. FIR Filter Design and Analysis](exp04-fir-filter-design-and-analysis.md)
     - [5. FM Demodulation](exp05-fm-demodulation.md)
+    - [16. Fundamental Signals and Orthogonality](exp16-fundamental-signals-and-orthogonality.md)
 
 -   **Over-the-air modems**
 
