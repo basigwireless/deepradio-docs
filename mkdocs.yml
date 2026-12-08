@@ -84,7 +84,7 @@ nav:
           - "14. Live Spectrum Monitoring using QSpectrumAnalyzer": experiments/exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md
           - "15. Modulation Classification using CNN": experiments/exp15-modulation-classification-using-cnn.md
   - Support:
-      - Troubleshooting & FAQ: support/index.md
+      - support/index.md
       - Release Notes: support/release-notes.md
 
 markdown_extensions:
