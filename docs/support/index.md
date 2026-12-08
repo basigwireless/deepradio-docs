@@ -1,11 +1,84 @@
-# Troubleshooting & FAQ
+---
+title: Support
+---
 
-!!! wip "This section is being written"
-    Detailed documentation for this section is in preparation. For help in the meantime, email **info@basigwireless.com**.
+# Support
 
-## Contact Support
+Help with setting up Deep Radio, running the experiments and getting the right edition for your lab.
 
-- Technical questions: **info@basigwireless.com**
-- Sales and demos: **sales@basigwireless.com**
+<div class="bw-grid bw-grid--talks" markdown>
 
-Please mention *Deep Radio* and your edition (Deep Radio or Deep Radio Pro) in your message.
+<a class="bw-card" href="mailto:info@basigwireless.com?subject=Deep%20Radio%20technical%20support"><span class="bw-card__icon">:material-tools:</span><strong>Technical support</strong><span class="bw-card__desc">Problems with the hardware, software, flowgraphs or experiments.</span><span class="bw-card__more">info@basigwireless.com :material-arrow-right:</span></a>
+
+<a class="bw-card" href="mailto:sales@basigwireless.com?subject=Deep%20Radio%20enquiry"><span class="bw-card__icon">:material-handshake-outline:</span><strong>Sales and demos</strong><span class="bw-card__desc">Pricing, quotations, editions, upgrades and product demos.</span><span class="bw-card__more">sales@basigwireless.com :material-arrow-right:</span></a>
+
+</div>
+
+## Before you write to us
+
+Include these details so we can help on the first reply:
+
+- [x] Your **edition**: Deep Radio or Deep Radio Pro ([how to tell them apart](../getting-started/editions.md))
+- [x] The **experiment number** and the step where the problem started
+- [x] Whether you are working **over the air** (antennas) or **cabled** (cable and attenuator)
+- [x] The **centre frequency**, **sample rate** and **gain** settings you used
+- [x] A **screenshot** of the window and any **error text from the terminal**, copied as text
+
+## Troubleshooting
+
+### The receiver shows no signal
+
+1. Check that **both** flowgraphs are running: the transmitter on one station and the receiver on the other.
+2. Set the transmitter and receiver to the **same centre frequency**.
+3. Check that the antennas, or the cable and attenuator, are firmly connected to both radio units.
+4. Raise the receive gain step by step. In [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md), for example, the `rx_gain` slider runs from 0 to 70 with a default of 40.
+5. If the frequency is **above 1.7 GHz** on a standard Deep Radio, see the next entry.
+
+### Nothing is received above 1.7 GHz
+
+The receiver on the standard **Deep Radio** covers 50 MHz – 1700 MHz. Receiving above that range, for example Wi-Fi or higher cellular bands, needs **Deep Radio Pro**, whose receiver covers 50 MHz – 6 GHz. Both editions transmit from 50 MHz to 6 GHz. See [Editions](../getting-started/editions.md).
+
+### The signal is distorted, clipped or the constellation is smeared
+
+The signal is probably too strong. Lower the **transmit gain** first, then the **receive gain**, until the spectrum and constellation look clean. With a cabled setup, add attenuation between the two units.
+
+### A flowgraph does not run or shows a sink error
+
+- Open the `.grc` file named in the experiment with **GNU Radio Companion**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
+- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md).
+- After changing a block, save the flowgraph and run it again.
+
+### The WiGuy Launcher does not open
+
+Most experiments start from the WiGuy Launcher. Open a terminal and run:
+
+```bash
+startWiGuy
+```
+
+Type the command exactly as shown; it is case-sensitive. If the terminal reports that the command is not found, contact technical support and include the terminal output.
+
+### A machine-learning notebook cannot find the model or data
+
+- Copy the paths of the **model file** and, where asked, the **history file** from the results folder into the notebook.
+- In the code, check that `train_path` and `test_path` point to the `training_data` and `testing_data` folders.
+- Check that the order of the modulation types in the `classes` line matches the sub-folders.
+
+See [Experiment 15](../experiments/exp15-modulation-classification-using-cnn.md) for the full procedure.
+
+## Frequently asked questions
+
+??? question "Which experiment should I start with?"
+    Start with [Experiment 1: Using the Embedded Python Block in GNU Radio Companion](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md). The full list is on the [Experiments](../experiments/index.md) page.
+
+??? question "What is the difference between Deep Radio and Deep Radio Pro?"
+    Deep Radio Pro has more memory (16 GB RAM per station instead of 8 GB) and a wider receiver: 50 MHz – 6 GHz at up to 20 MS/s, compared with 50 MHz – 1700 MHz at up to 2.4 MS/s. See [Editions](../getting-started/editions.md).
+
+??? question "Which frequency should I transmit on?"
+    Only in a band and at a power level your national regulator and institution allow. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default in some flowgraphs may need changing. Keep the transmit gain low and use a cable and attenuator where you can.
+
+??? question "Can we run the jamming experiments over the air?"
+    No. Operating a jammer is generally prohibited except by authorised agencies. Run jamming experiments only with cabled connections and attenuators, or inside a shielded enclosure.
+
+??? question "How do I buy Deep Radio or arrange a demo?"
+    Email **[sales@basigwireless.com](mailto:sales@basigwireless.com)** and mention *Deep Radio*. Product overview: [basigwireless.com/products/deep-radio](https://basigwireless.com/products/deep-radio/).
