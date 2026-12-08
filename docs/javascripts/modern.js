@@ -24,9 +24,9 @@
 
     // Each layer: colour, amplitude (fraction of height), carrier, speed, vertical position, pulse width
     var layers = [
-      { c: "rgba(255, 63, 164, 0.85)", a: 0.30, k: 2.2, s: 0.18, y: 0.56, wpx: 0.11, lw: 2.2 },
+      { c: "rgba(245, 158, 11, 0.85)", a: 0.30, k: 2.2, s: 0.18, y: 0.56, wpx: 0.11, lw: 2.2 },
       { c: "rgba(255, 255, 255, 0.55)", a: -0.22, k: 2.2, s: 0.18, y: 0.56, wpx: 0.11, lw: 1.6 },
-      { c: "rgba(127, 178, 255, 0.35)", a: 0.16, k: 3.1, s: -0.11, y: 0.70, wpx: 0.16, lw: 1.2 },
+      { c: "rgba(94, 234, 212, 0.35)", a: 0.16, k: 3.1, s: -0.11, y: 0.70, wpx: 0.16, lw: 1.2 },
       { c: "rgba(255, 255, 255, 0.16)", a: 0.10, k: 4.0, s: 0.07, y: 0.38, wpx: 0.22, lw: 1 }
     ];
 
