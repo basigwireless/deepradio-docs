@@ -32,7 +32,7 @@ Include these details so we can help on the first reply:
 2. Set the transmitter and receiver to the **same centre frequency**.
 3. Check that the antennas, or the cable and attenuator, are firmly connected to both radio units.
 4. If the receiver station is a standard Deep Radio, check that the frequency is no higher than **1.76 GHz**.
-5. Raise the receive gain step by step. In [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md), for example, the `rx_gain` slider runs from 0 to 70 with a default of 40.
+5. Raise the receive gain step by step, watching for clipping.
 
 ### Nothing is received above 1.76 GHz, or the receiver station cannot transmit
 
@@ -49,7 +49,7 @@ The signal is probably too strong. Lower the **transmit gain** first, then the *
 ### A flowgraph does not run or shows a sink error
 
 - Open the `.grc` file named in the experiment with **Deep Radio Forge**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
-- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md).
+- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 22](../experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md).
 - After changing a block, save the flowgraph and run it again.
 
 ### The WiGuy Launcher does not open
@@ -68,7 +68,7 @@ Type the command exactly as shown; it is case-sensitive. If the terminal reports
 - In the code, check that `train_path` and `test_path` point to the `training_data` and `testing_data` folders.
 - Check that the order of the modulation types in the `classes` line matches the sub-folders.
 
-See [Experiment 15](../experiments/exp15-modulation-classification-using-cnn.md) for the full procedure.
+See [Experiment 34](../experiments/exp34-modulation-classification-using-cnn.md) for the full procedure.
 
 ## Frequently asked questions
 

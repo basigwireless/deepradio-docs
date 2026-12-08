@@ -59,6 +59,8 @@ extra_css:
   - stylesheets/docs.css
 extra_javascript:
   - javascripts/modern.js
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
   - Home: index.md
@@ -66,23 +68,44 @@ nav:
       - getting-started/index.md
       - Introduction: getting-started/introduction.md
       - Editions: getting-started/editions.md
+      - Lab Setup: getting-started/lab-setup.md
       - Experiments:
           - experiments/index.md
           - "1. Using the Embedded Python Block in Deep Radio Forge": experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md
-          - "2. Time-Frequency Analysis using Inspectrum": experiments/exp02-time-frequency-analysis-using-inspectrum.md
-          - "3. Spectrum Analysis using GQRX": experiments/exp03-spectrum-analysis-using-gqrx.md
-          - "4. FIR Filter Design and Analysis": experiments/exp04-fir-filter-design-and-analysis.md
-          - "5. FM Demodulation": experiments/exp05-fm-demodulation.md
-          - "6. Live Channel Prediction using Machine Learning": experiments/exp06-live-channel-prediction-using-machine-learning.md
-          - "7. ON/OFF Activity Prediction using Machine Learning": experiments/exp07-on-off-activity-prediction-using-machine-learning.md
-          - "8. QPSK Transmission, Reception and BER Analysis": experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md
-          - "9. BPSK Transmission and Reception (Live Text)": experiments/exp09-bpsk-transmission-and-reception-live-text.md
-          - "10. AM Transmission and Reception": experiments/exp10-am-transmission-and-reception.md
-          - "11. FM Transmission and Reception": experiments/exp11-fm-transmission-and-reception.md
-          - "12. 5G Signal Generation and Transmission": experiments/exp12-5g-signal-generation-and-transmission.md
-          - "13. Over-the-Air 5G Traffic Prediction using Machine Learning": experiments/exp13-over-the-air-5g-traffic-prediction-using-machine-learning.md
-          - "14. Live Spectrum Monitoring using QSpectrumAnalyzer": experiments/exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md
-          - "15. Modulation Classification using CNN": experiments/exp15-modulation-classification-using-cnn.md
+          - "2. Fundamental Signals and Orthogonality": experiments/exp02-fundamental-signals-and-orthogonality.md
+          - "3. Sampling Rate and Bandwidth Analysis": experiments/exp03-sampling-rate-and-bandwidth-analysis.md
+          - "4. Spectrum Analysis using GQRX": experiments/exp04-spectrum-analysis-using-gqrx.md
+          - "5. Live Spectrum Monitoring using QSpectrumAnalyzer": experiments/exp05-live-spectrum-monitoring-using-qspectrumanalyzer.md
+          - "6. Time-Frequency Analysis using Inspectrum": experiments/exp06-time-frequency-analysis-using-inspectrum.md
+          - "7. FIR Filter Design and Analysis": experiments/exp07-fir-filter-design-and-analysis.md
+          - "8. Wideband Spectrum Scanning and Identification of Cellular Bands": experiments/exp08-wideband-spectrum-scanning-and-identification-of-cellular-bands.md
+          - "9. Additive White Gaussian Noise (AWGN) Channel Modelling": experiments/exp09-additive-white-gaussian-noise-awgn-channel-modelling.md
+          - "10. Verification of the Rayleigh Fading Channel Model": experiments/exp10-verification-of-the-rayleigh-fading-channel-model.md
+          - "11. Real-Time Fading Distribution Analysis": experiments/exp11-real-time-fading-distribution-analysis.md
+          - "12. FM Demodulation": experiments/exp12-fm-demodulation.md
+          - "13. Decoding Commercial FM Signals: PSD and Decimation": experiments/exp13-decoding-commercial-fm-signals-psd-and-decimation.md
+          - "14. AM Transmission and Reception": experiments/exp14-am-transmission-and-reception.md
+          - "15. FM Transmission and Reception": experiments/exp15-fm-transmission-and-reception.md
+          - "16. Transmit Bandwidth and Occupied Spectrum": experiments/exp16-transmit-bandwidth-and-occupied-spectrum.md
+          - "17. Matched Filtering and Detection of a BPSK Symbol": experiments/exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md
+          - "18. Matched Filtering and Detection of a QPSK Symbol": experiments/exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md
+          - "19. Intersymbol Interference, Pulse Shaping and Eye Diagrams": experiments/exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md
+          - "20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio Forge Blocks": experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md
+          - "21. BPSK Transmission and Reception (Live Text)": experiments/exp21-bpsk-transmission-and-reception-live-text.md
+          - "22. QPSK Transmission, Reception and BER Analysis": experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md
+          - "23. OFDM Transmission and Spectrum Analysis": experiments/exp23-ofdm-transmission-and-spectrum-analysis.md
+          - "24. OFDM Text Transmission and Reception": experiments/exp24-ofdm-text-transmission-and-reception.md
+          - "25. Semantic (Analog) versus Digital Image Transmission": experiments/exp25-semantic-analog-versus-digital-image-transmission.md
+          - "26. Decoding GSM Control Signals": experiments/exp26-decoding-gsm-control-signals.md
+          - "27. Decoding LTE Control Signals": experiments/exp27-decoding-lte-control-signals.md
+          - "28. 5G Signal Generation and Transmission": experiments/exp28-5g-signal-generation-and-transmission.md
+          - "29. 5G NR Downlink Signal Generation": experiments/exp29-5g-nr-downlink-signal-generation.md
+          - "30. Energy Detection-Based Spectrum Sensing": experiments/exp30-energy-detection-based-spectrum-sensing.md
+          - "31. ON/OFF Activity Prediction using Machine Learning": experiments/exp31-on-off-activity-prediction-using-machine-learning.md
+          - "32. Live Channel Prediction using Machine Learning": experiments/exp32-live-channel-prediction-using-machine-learning.md
+          - "33. Over-the-Air 5G Traffic Prediction using Machine Learning": experiments/exp33-over-the-air-5g-traffic-prediction-using-machine-learning.md
+          - "34. Modulation Classification using CNN": experiments/exp34-modulation-classification-using-cnn.md
+          - "35. Wideband Jamming of a Test Link": experiments/exp35-wideband-jamming-of-a-test-link.md
   - Support:
       - support/index.md
       - Release Notes: support/release-notes.md
@@ -98,6 +121,10 @@ markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true
   - pymdownx.inlinehilite
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.superfences
   - pymdownx.details
   - pymdownx.tabbed:
