@@ -1,4 +1,4 @@
-site_name: Deep Radio Docs
+site_name: Deep Radio Documentation
 site_description: Technical documentation for Deep Radio, the SDR-based deep learning platform for wireless communications by BaSig Wireless Laboratories
 site_author: BaSig Wireless Laboratories India Pvt. Ltd.
 site_url: https://deepradio.basigwireless.com/
@@ -66,11 +66,6 @@ nav:
       - getting-started/index.md
       - Introduction: getting-started/introduction.md
       - Editions: getting-started/editions.md
-  - Hardware:
-      - Specifications: hardware/specifications.md
-      - Capabilities: hardware/capabilities.md
-  - Installation: installation/index.md
-  - User Guide: user-guide/index.md
   - Experiments:
       - experiments/index.md
       - "1. Using the Embedded Python Block in GNU Radio Companion": experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md
@@ -88,12 +83,6 @@ nav:
       - "13. Over-the-Air 5G Traffic Prediction using Machine Learning": experiments/exp13-over-the-air-5g-traffic-prediction-using-machine-learning.md
       - "14. Live Spectrum Monitoring using QSpectrumAnalyzer": experiments/exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md
       - "15. Modulation Classification using CNN": experiments/exp15-modulation-classification-using-cnn.md
-  - Developer Guide: developer/index.md
-  - Resources:
-      - Videos & Photos: resources/media.md
-      - Book: resources/book.md
-  - Reference:
-      - Abbreviations: reference/abbreviations.md
   - Support:
       - Troubleshooting & FAQ: support/index.md
       - Release Notes: support/release-notes.md

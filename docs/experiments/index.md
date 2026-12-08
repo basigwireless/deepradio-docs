@@ -3,7 +3,7 @@
 Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments Manual** by Dr. Prabhu Chandhar. Each experiment gives the aim, the procedure and a description of what you should observe.
 
 !!! tip "Before you start"
-    Most experiments start from the **WiGuy Launcher**: open a terminal and run `startWiGuy`. Abbreviations are listed in the [List of Abbreviations](../reference/abbreviations.md).
+    Most experiments start from the **WiGuy Launcher**: open a terminal and run `startWiGuy`.
 
 !!! warning "Transmit only where you are allowed to"
     Several experiments transmit over the air. Before you run them, set the centre frequency to a band your institution is permitted to use and keep the transmit gain low. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default used in some flowgraphs may need changing. Where possible, connect the transmitter and receiver with a cable and attenuator instead of antennas.
@@ -74,5 +74,3 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
     - [15. Modulation Classification using CNN](exp15-modulation-classification-using-cnn.md)
 
 </div>
-
-The book [Deep Radio: Hands-On Wireless AI](../resources/book.md) covers many of these topics in more depth.

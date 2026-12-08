@@ -17,12 +17,6 @@ hide:
 
 <a class="bw-card" href="experiments/"><span class="bw-card__icon">:material-flask-outline:</span><strong>Experiments</strong><span class="bw-card__desc">15 step-by-step lab experiments, from spectrum monitoring to deep-learning modulation classification.</span><span class="bw-card__more">All experiments :material-arrow-right:</span></a>
 
-<a class="bw-card" href="hardware/specifications/"><span class="bw-card__icon">:material-chip:</span><strong>Hardware</strong><span class="bw-card__desc">Specifications for Deep Radio and Deep Radio Pro, and platform capabilities.</span><span class="bw-card__more">Specifications :material-arrow-right:</span></a>
-
-<a class="bw-card" href="resources/media/"><span class="bw-card__icon">:material-play-circle-outline:</span><strong>Videos & Book</strong><span class="bw-card__desc">Demo videos, photos from labs, and the companion book.</span><span class="bw-card__more">Resources :material-arrow-right:</span></a>
-
-<a class="bw-card" href="reference/abbreviations/"><span class="bw-card__icon">:material-format-list-bulleted:</span><strong>Abbreviations</strong><span class="bw-card__desc">Full forms of the terms used across the experiments.</span><span class="bw-card__more">Reference :material-arrow-right:</span></a>
-
 <a class="bw-card" href="support/"><span class="bw-card__icon">:material-lifebuoy:</span><strong>Support</strong><span class="bw-card__desc">Who to contact for technical help, sales and demos.</span><span class="bw-card__more">Get help :material-arrow-right:</span></a>
 
 </div>

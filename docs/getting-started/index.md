@@ -16,7 +16,7 @@ Each Deep Radio setup has a **transmitter** and a **receiver** station. Each sta
 - Monitor
 - Keyboard and mouse
 
-See [Editions](editions.md) for the differences between **Deep Radio** and **Deep Radio Pro**, and [Specifications](../hardware/specifications.md) for full details.
+See [Editions](editions.md) for the differences between **Deep Radio** and **Deep Radio Pro**.
 
 ## Who It's For
 
@@ -25,6 +25,5 @@ See [Editions](editions.md) for the differences between **Deep Radio** and **Dee
 
 ## Next Steps
 
-1. Review the [specifications](../hardware/specifications.md).
-2. Set up the system using the [installation guide](../installation/index.md).
-3. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md), and read the [Introduction](introduction.md) first.
+1. Compare the two [editions](editions.md).
+2. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md), and read the [Introduction](introduction.md) first.
