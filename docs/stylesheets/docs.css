@@ -41,9 +41,9 @@
 .md-typeset .bw-step code { font-size: .7rem; }
 .md-typeset .bw-home .bw-stats { margin: 0 0 3rem; }
 
-.md-typeset .bw-home .bw-lab { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; }
+.md-typeset .bw-home .bw-lab { display: grid; grid-template-columns: .8fr 1fr; gap: 2.5rem; align-items: center; }
 .md-typeset .bw-lab__media p { margin: 0; }
-.md-typeset .bw-lab__media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--bw-radius-lg); box-shadow: var(--bw-shadow-hover); }
+.md-typeset .bw-lab__media img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; border-radius: var(--bw-radius-lg); box-shadow: var(--bw-shadow-hover); }
 .md-typeset .bw-lab__text .bw-h2 { margin-bottom: 1rem; }
 .md-typeset .bw-lab__text .bw-checks { margin-bottom: 1.4rem; }
 @media (max-width: 900px) { .md-typeset .bw-home .bw-lab { grid-template-columns: 1fr; gap: 1.5rem; } }

@@ -112,7 +112,7 @@ hide:
 <section class="bw-section bw-lab" markdown>
 
 <div class="bw-lab__media bw-reveal" markdown>
-![Deep Radio workstation in a university lab](images/deep-radio-hero.jpg)
+![Deep Radio radio unit with its antennas, mounted behind a lab monitor](images/deep-radio-unit.webp)
 </div>
 
 <div class="bw-lab__text" markdown>
