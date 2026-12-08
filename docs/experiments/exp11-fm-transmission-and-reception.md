@@ -8,7 +8,7 @@ To transmit an audio file using Frequency Modulation (FM) and receive it with GQ
 
 1.  Open **Files** and go to the `Documents-CRL` folder.
 
-2.  Open `FM_Tx.grc` with GNU Radio Companion.
+2.  Open `FM_Tx.grc` with Deep Radio Forge.
 
     <figure markdown>
     ![FM transmitter flowgraph](images/exp11-fig1.webp)
@@ -37,4 +37,4 @@ To transmit an audio file using Frequency Modulation (FM) and receive it with GQ
 
 ## Description
 
-This experiment demonstrates FM transmission and reception. A WAV file is frequency modulated in GNU Radio and transmitted by the SDR, and the signal is received and demodulated in GQRX.
+This experiment demonstrates FM transmission and reception. A WAV file is frequency modulated in Deep Radio Forge and transmitted by the SDR, and the signal is received and demodulated in GQRX.

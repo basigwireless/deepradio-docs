@@ -48,7 +48,7 @@ The signal is probably too strong. Lower the **transmit gain** first, then the *
 
 ### A flowgraph does not run or shows a sink error
 
-- Open the `.grc` file named in the experiment with **GNU Radio Companion**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
+- Open the `.grc` file named in the experiment with **Deep Radio Forge**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
 - Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md).
 - After changing a block, save the flowgraph and run it again.
 
@@ -73,7 +73,7 @@ See [Experiment 15](../experiments/exp15-modulation-classification-using-cnn.md)
 ## Frequently asked questions
 
 ??? question "Which experiment should I start with?"
-    Start with [Experiment 1: Using the Embedded Python Block in GNU Radio Companion](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md). The full list is on the [Experiments](../experiments/index.md) page.
+    Start with [Experiment 1: Using the Embedded Python Block in Deep Radio Forge](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md). The full list is on the [Experiments](../experiments/index.md) page.
 
 ??? question "What is the difference between Deep Radio and Deep Radio Pro?"
     In both editions the transmitter station transmits and receives over 50 MHz – 6 GHz. The difference is the receiver station: on Deep Radio it is receive-only, 50 MHz – 1.76 GHz, at up to 2.4 MS/s; on Deep Radio Pro it transmits and receives over 50 MHz – 6 GHz at up to 20 MS/s. Pro also has more memory (16 GB RAM per station instead of 8 GB). See [Editions](../getting-started/editions.md).

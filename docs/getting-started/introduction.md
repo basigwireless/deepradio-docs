@@ -10,7 +10,7 @@ Deep Radio is designed to:
 
 - develop deep learning applications in the wireless domain
 
-The platform has two units, the **Deep Radio Transmitter** and the **Deep Radio Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz. On the standard Deep Radio, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and GNU Radio.
+The platform has two units, the **Deep Radio Transmitter** and the **Deep Radio Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz. On the standard Deep Radio, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and Deep Radio Forge.
 
 <figure markdown>
 ![Deep Radio transmitter and receiver with a nearby cell tower and the platform application areas](images/intro-fig1.webp)
@@ -68,4 +68,4 @@ The platform supports the following kinds of experiment:
 
 - Integration with the YESDR framework ([yesdr-standard.org](https://yesdr-standard.org))
 
-The experiments in this manual use the WiGuy launcher together with GNU Radio Companion, GQRX, Inspectrum and other tools, as described in each experiment.
+The experiments in this manual use the WiGuy launcher together with Deep Radio Forge, GQRX, Inspectrum and other tools, as described in each experiment.

@@ -12,7 +12,7 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 1 | [Using the Embedded Python Block in GNU Radio Companion](exp01-using-the-embedded-python-block-in-gnu-radio-companion.md) | Create a custom signal processing block in Python using the Embedded Python Block in GNU Radio Companion, and to use it to add or multiply two signals. |
+| 1 | [Using the Embedded Python Block in Deep Radio Forge](exp01-using-the-embedded-python-block-in-deep-radio-forge.md) | Create a custom signal processing block in Python using the Embedded Python Block in Deep Radio Forge, and to use it to add or multiply two signals. |
 | 2 | [Time-Frequency Analysis using Inspectrum](exp02-time-frequency-analysis-using-inspectrum.md) | Study and analyse recorded RF signals using the Inspectrum signal visualisation tool. |
 | 3 | [Spectrum Analysis using GQRX](exp03-spectrum-analysis-using-gqrx.md) | Perform real-time spectrum monitoring and signal analysis using the GQRX SDR receiver available in the WiGuy platform. |
 | 4 | [FIR Filter Design and Analysis](exp04-fir-filter-design-and-analysis.md) | Design and analyse Finite Impulse Response (FIR) filters for RF signal processing using the FIR Filter Analyzer in the WiGuy platform. |
@@ -36,7 +36,7 @@ Step-by-step lab experiments for Deep Radio, from the **Deep Radio Experiments M
 
     ---
 
-    - [1. Using the Embedded Python Block in GNU Radio Companion](exp01-using-the-embedded-python-block-in-gnu-radio-companion.md)
+    - [1. Using the Embedded Python Block in Deep Radio Forge](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
     - [2. Time-Frequency Analysis using Inspectrum](exp02-time-frequency-analysis-using-inspectrum.md)
     - [3. Spectrum Analysis using GQRX](exp03-spectrum-analysis-using-gqrx.md)
     - [14. Live Spectrum Monitoring using QSpectrumAnalyzer](exp14-live-spectrum-monitoring-using-qspectrumanalyzer.md)

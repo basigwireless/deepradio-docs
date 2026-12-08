@@ -26,4 +26,4 @@ See [Editions](editions.md) for the differences between **Deep Radio** and **Dee
 ## Next Steps
 
 1. Compare the two [editions](editions.md).
-2. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md), and read the [Introduction](introduction.md) first.
+2. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md), and read the [Introduction](introduction.md) first.

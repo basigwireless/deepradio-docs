@@ -14,7 +14,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 1.  Switch on the Deep Radio and WiGuy.
 
-2.  Open the GNU Radio Companion window.
+2.  Open the Deep Radio Forge window.
 
 3.  Open and run the BPSK modulation flowgraph from the directory Desktop/ML.
 
@@ -30,7 +30,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 7.  When prompted **Enter class name:**, enter BPSK. The BPSK samples are captured and saved in .npy format. Collection ends when the number of testing samples set in the code is reached. The program then asks for a class name again.
 
-8.  In the GNU Radio Companion window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from Desktop/ML.
+8.  In the Deep Radio Forge window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from Desktop/ML.
 
 9.  On the WiGuy, enter QPSK as the class name.
 
@@ -82,7 +82,7 @@ To identify the modulation type of received signals using a Convolutional Neural
 
 ### IV. Model Prediction
 
-1.  Switch on the Deep Radio and open the GNU Radio Companion window.
+1.  Switch on the Deep Radio and open the Deep Radio Forge window.
 
 2.  Open and run the BPSK modulation flowgraph from Desktop/ML.
 

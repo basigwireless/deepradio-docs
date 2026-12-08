@@ -8,7 +8,7 @@ To transmit an audio file using Amplitude Modulation (AM) and receive it with GQ
 
 1.  Open **Files** and go to the OVKSDR_TX folder.
 
-2.  Open `amtx.grc` with GNU Radio Companion.
+2.  Open `amtx.grc` with Deep Radio Forge.
 
     <figure markdown>
     ![AM transmitter flowgraph](images/exp10-fig1.webp)
@@ -37,4 +37,4 @@ To transmit an audio file using Amplitude Modulation (AM) and receive it with GQ
 
 ## Description
 
-This experiment demonstrates AM transmission and reception. A WAV file is amplitude modulated in GNU Radio and transmitted by the SDR, and the signal is received and demodulated in GQRX.
+This experiment demonstrates AM transmission and reception. A WAV file is amplitude modulated in Deep Radio Forge and transmitted by the SDR, and the signal is received and demodulated in GQRX.
