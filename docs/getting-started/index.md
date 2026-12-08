@@ -10,7 +10,7 @@ Deep Radio is an SDR-based platform designed:
 
 ## What's in the Box
 
-Each Deep Radio setup has a **transmitter** and a **receiver** station. Each station includes:
+Each Deep Radio setup has two stations, a **transmitter** and a **receiver**. Both stations can transmit and receive. Each station includes:
 
 - Radio unit
 - Monitor

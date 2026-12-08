@@ -10,7 +10,7 @@ Deep Radio is designed to:
 
 - develop deep learning applications in the wireless domain
 
-The platform has two units. The **Deep Radio Transmitter** can both transmit and receive, over 50 MHz to 6 GHz. The **Deep Radio Receiver** can only receive, over 50 MHz to 1.7 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and GNU Radio.
+The platform has two units, the **Deep Radio Transmitter** and the **Deep Radio Receiver**. Both units can transmit and receive, over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and GNU Radio.
 
 <figure markdown>
 ![Deep Radio transmitter and receiver with a nearby cell tower and the platform application areas](images/intro-fig1.webp)

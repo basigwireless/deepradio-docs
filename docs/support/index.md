@@ -32,11 +32,10 @@ Include these details so we can help on the first reply:
 2. Set the transmitter and receiver to the **same centre frequency**.
 3. Check that the antennas, or the cable and attenuator, are firmly connected to both radio units.
 4. Raise the receive gain step by step. In [Experiment 8](../experiments/exp08-qpsk-transmission-reception-and-ber-analysis.md), for example, the `rx_gain` slider runs from 0 to 70 with a default of 40.
-5. If the frequency is **above 1.7 GHz** on a standard Deep Radio, see the next entry.
 
-### Nothing is received above 1.7 GHz
+### A wideband signal is cut off at the edges
 
-The receiver on the standard **Deep Radio** covers 50 MHz – 1700 MHz. Receiving above that range, for example Wi-Fi or higher cellular bands, needs **Deep Radio Pro**, whose receiver covers 50 MHz – 6 GHz. Both editions transmit from 50 MHz to 6 GHz. See [Editions](../getting-started/editions.md).
+Both stations transmit and receive from 50 MHz to 6 GHz in either edition, but the receive sampling rate sets how much spectrum you see at once. The standard **Deep Radio** receives at up to 2.4 MS/s, so it captures roughly 2.4 MHz at a time. **Deep Radio Pro** receives at up to 20 MS/s. See [Editions](../getting-started/editions.md).
 
 ### The signal is distorted, clipped or the constellation is smeared
 
@@ -72,7 +71,7 @@ See [Experiment 15](../experiments/exp15-modulation-classification-using-cnn.md)
     Start with [Experiment 1: Using the Embedded Python Block in GNU Radio Companion](../experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md). The full list is on the [Experiments](../experiments/index.md) page.
 
 ??? question "What is the difference between Deep Radio and Deep Radio Pro?"
-    Deep Radio Pro has more memory (16 GB RAM per station instead of 8 GB) and a wider receiver: 50 MHz – 6 GHz at up to 20 MS/s, compared with 50 MHz – 1700 MHz at up to 2.4 MS/s. See [Editions](../getting-started/editions.md).
+    In both editions, both stations (transmitter and receiver) can transmit and receive over 50 MHz – 6 GHz. Deep Radio Pro adds more memory (16 GB RAM per station instead of 8 GB) and a higher receive sampling rate (up to 20 MS/s instead of 2.4 MS/s). See [Editions](../getting-started/editions.md).
 
 ??? question "Which frequency should I transmit on?"
     Only in a band and at a power level your national regulator and institution allow. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default in some flowgraphs may need changing. Keep the transmit gain low and use a cable and attenuator where you can.
