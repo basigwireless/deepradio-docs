@@ -23,7 +23,7 @@ hide:
 </div>
 
 <ul class="bw-chips">
-<li>GNU Radio</li>
+<li>Deep Radio Forge</li>
 <li>Python</li>
 <li>50 MHz – 6 GHz</li>
 <li>5G NR</li>
@@ -50,7 +50,7 @@ hide:
 <div class="bw-steps" markdown>
 <a class="bw-step bw-reveal" href="getting-started/introduction/"><span class="bw-step__n">01</span><span class="bw-step__icon">:material-radio-tower:</span><strong>Meet Deep Radio</strong><span>What the platform is, what's in the box and what each station can do.</span></a>
 <a class="bw-step bw-reveal" href="getting-started/editions/"><span class="bw-step__n">02</span><span class="bw-step__icon">:material-compare-horizontal:</span><strong>Know your edition</strong><span>Deep Radio or Deep Radio Pro: frequency ranges, sampling rates and memory.</span></a>
-<a class="bw-step bw-reveal" href="experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open a terminal, run <code>startWiGuy</code> and build your first GNU Radio flowgraph.</span></a>
+<a class="bw-step bw-reveal" href="experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open a terminal, run <code>startWiGuy</code> and build your first Deep Radio Forge flowgraph.</span></a>
 </div>
 
 </section>
@@ -69,7 +69,7 @@ hide:
 <span class="bw-panel__icon">:material-sine-wave:</span>
 <span class="bw-panel__title">Signal processing</span>
 
-- [1. Embedded Python Block](experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md)
+- [1. Embedded Python Block](experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
 - [2. Time-frequency analysis](experiments/exp02-time-frequency-analysis-using-inspectrum.md)
 - [4. FIR filter design](experiments/exp04-fir-filter-design-and-analysis.md)
 - [5. FM demodulation](experiments/exp05-fm-demodulation.md)

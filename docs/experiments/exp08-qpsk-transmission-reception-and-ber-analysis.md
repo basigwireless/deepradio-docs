@@ -8,11 +8,11 @@ To transmit and receive QPSK-modulated signals, observe the decoded data and ana
 
 1.  Open **Files** and go to the folder `Documents-CRL/QPSK_Transmitter`.
 
-2.  Open `QPSK_TX.grc` with GNU Radio Companion.
+2.  Open `QPSK_TX.grc` with Deep Radio Forge.
 
     <figure markdown>
-    ![QPSK transmitter flowgraph in GNU Radio Companion](images/exp08-fig1.webp)
-    <figcaption>Figure 8.1: QPSK transmitter flowgraph in GNU Radio Companion</figcaption>
+    ![QPSK transmitter flowgraph in Deep Radio Forge](images/exp08-fig1.webp)
+    <figcaption>Figure 8.1: QPSK transmitter flowgraph in Deep Radio Forge</figcaption>
     </figure>
 
 3.  Click the **QPSK Source** block, open its properties and choose the source file.
@@ -117,8 +117,8 @@ The receiver flowgraph captures the signal from an RTL-SDR, recovers the carrier
 **RTL-SDR Source → Multiply → Costas Loop → Polyphase Clock Sync → Low Pass Filter → Constellation Decoder → Differential Decoder → QPSK Decoder**
 
 <figure markdown>
-![QPSK receiver flowgraph in GNU Radio Companion](images/exp08-fig5.webp)
-<figcaption>Figure 8.5: QPSK receiver flowgraph in GNU Radio Companion</figcaption>
+![QPSK receiver flowgraph in Deep Radio Forge](images/exp08-fig5.webp)
+<figcaption>Figure 8.5: QPSK receiver flowgraph in Deep Radio Forge</figcaption>
 </figure>
 
 **Variables and controls**

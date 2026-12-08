@@ -68,7 +68,7 @@ nav:
       - Editions: getting-started/editions.md
       - Experiments:
           - experiments/index.md
-          - "1. Using the Embedded Python Block in GNU Radio Companion": experiments/exp01-using-the-embedded-python-block-in-gnu-radio-companion.md
+          - "1. Using the Embedded Python Block in Deep Radio Forge": experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md
           - "2. Time-Frequency Analysis using Inspectrum": experiments/exp02-time-frequency-analysis-using-inspectrum.md
           - "3. Spectrum Analysis using GQRX": experiments/exp03-spectrum-analysis-using-gqrx.md
           - "4. FIR Filter Design and Analysis": experiments/exp04-fir-filter-design-and-analysis.md

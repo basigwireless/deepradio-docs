@@ -1,16 +1,16 @@
-# Experiment 1: Using the Embedded Python Block in GNU Radio Companion
+# Experiment 1: Using the Embedded Python Block in Deep Radio Forge
 
 ## Aim
 
-To create a custom signal processing block in Python using the Embedded Python Block in GNU Radio Companion, and to use it to add or multiply two signals.
+To create a custom signal processing block in Python using the Embedded Python Block in Deep Radio Forge, and to use it to add or multiply two signals.
 
-**Software:** GNU Radio Companion. The finished flowgraph is provided as `embeddedPythonBlock.grc`.
+**Software:** Deep Radio Forge. The finished flowgraph is provided as `embeddedPythonBlock.grc`.
 
 ## Procedure
 
 ### Step 1: Build the flowgraph
 
-1.  Open GNU Radio Companion and create a new flowgraph.
+1.  Open Deep Radio Forge and create a new flowgraph.
 
 2.  Set the **samp_rate** variable to 32000 (32k).
 
@@ -28,7 +28,7 @@ To create a custom signal processing block in Python using the Embedded Python B
 
 3.  Replace the example code with the code shown in the listing below.
 
-4.  Save the file in the editor. GNU Radio Companion reads the code and updates the block. The block is now named **Add or Multiply Block**, with two inputs, one output and an **Additionflag** parameter.
+4.  Save the file in the editor. Deep Radio Forge reads the code and updates the block. The block is now named **Add or Multiply Block**, with two inputs, one output and an **Additionflag** parameter.
 
 ```python
 import numpy as np
@@ -82,22 +82,22 @@ class blk(gr.sync_block):
 
 ## Understanding the code
 
-- **Imports:** numpy is used for the data types and array operations, and gr provides the GNU Radio block classes.
+- **Imports:** numpy is used for the data types and array operations, and gr provides the block classes that Deep Radio Forge builds on (the `gnuradio` Python package).
 
 - **Class blk:** the Embedded Python Block uses the first class it finds. gr.sync_block is used because the block produces one output sample for each input sample. Other base classes are basic_block, decim_block and interp_block.
 
-- **__init__:** the arguments of this function appear as parameters in GRC. All of them must have default values, so additionFlag=True appears as **Additionflag**.
+- **__init__:** the arguments of this function appear as parameters in Deep Radio Forge. All of them must have default values, so additionFlag=True appears as **Additionflag**.
 
 - **name:** the text shown on the block in the flowgraph.
 
 - **in_sig and out_sig:** the number and data type of the input and output ports. Here there are two complex inputs and one complex output.
 
-- **self.additionFlag:** an attribute with the same name as a parameter is updated whenever the parameter changes in GRC.
+- **self.additionFlag:** an attribute with the same name as a parameter is updated whenever the parameter changes in Deep Radio Forge.
 
 - **work:** called repeatedly with the input and output buffers. It adds or multiplies the two inputs sample by sample, stores the result in output_items\[0\] and returns the number of samples produced.
 
 ## Description
 
-The Embedded Python Block lets you write your own processing block directly inside a flowgraph, without building a separate out-of-tree module. Its parameters, ports and name come from the Python code, so changing the code and saving it changes the block in GRC.
+The Embedded Python Block lets you write your own processing block directly inside a flowgraph, without building a separate out-of-tree module. Its parameters, ports and name come from the Python code, so changing the code and saving it changes the block in Deep Radio Forge.
 
-In this experiment one block performs two different operations, selected by a parameter. This shows how a custom block can be controlled from the GRC properties window.
+In this experiment one block performs two different operations, selected by a parameter. This shows how a custom block can be controlled from the Deep Radio Forge properties window.
