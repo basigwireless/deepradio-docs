@@ -1,4 +1,4 @@
-name: Deploy Deep Radio Docs
+name: Deploy Deep Radio Documentation
 
 on:
   push:

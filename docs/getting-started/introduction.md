@@ -32,9 +32,9 @@ The platform has two units. The **Deep Radio Transmitter** can both transmit and
 !!! warning "Transmitting and jamming are regulated"
     Over-the-air transmission is only permitted in bands and at power levels allowed by your national regulator, and operating a jammer is generally prohibited except by authorised agencies. Run jamming experiments only with cabled connections and attenuators or inside a shielded enclosure, and check your institution's licence before transmitting over the air.
 
-## Technical specifications
+## Editions
 
-Full specifications for both units, in both editions, are on the [Specifications](../hardware/specifications.md) page. For a side-by-side summary of Deep Radio and Deep Radio Pro, see [Editions](editions.md).
+For a side-by-side summary of Deep Radio and Deep Radio Pro, see [Editions](editions.md).
 
 ## Sample experiments
 
