@@ -13,8 +13,7 @@
 .md-typeset img.bw-hero-img { display: block; width: 100%; height: auto; border-radius: 22px !important; box-shadow: var(--bw-shadow-hover); margin-bottom: 1.2rem; }
 @media (max-width: 720px) { .md-typeset .video-gallery, .md-typeset .bw-photos { grid-template-columns: 1fr; } }
 .md-typeset img.bw-hero-img { max-height: 340px; object-fit: cover; object-position: center 40%; }
-.md-typeset .bw-grid--talks { grid-template-columns: repeat(3, 1fr); }
-@media (max-width: 960px) { .md-typeset .bw-grid--talks { grid-template-columns: repeat(2, 1fr); } }
+.md-typeset .bw-grid--talks { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 600px) { .md-typeset .bw-grid--talks { grid-template-columns: 1fr; } }
 
 /* Manual figures */
