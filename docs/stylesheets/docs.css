@@ -21,3 +21,32 @@
 .md-typeset figure img { border-radius: 8px; border: 1px solid var(--md-default-fg-color--lightest); box-shadow: 0 4px 16px rgba(0,0,0,.08); max-width: 100%; }
 .md-typeset figcaption { font-size: .72rem; color: var(--md-default-fg-color--light); margin-top: .5rem; max-width: none; }
 .md-typeset table:not([class]) td:first-child a { font-weight: 600; }
+
+/* ---------- Home page ---------- */
+.md-typeset .bw-grid--themes { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+@media (max-width: 1100px) { .md-typeset .bw-grid--themes { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .md-typeset .bw-grid--themes { grid-template-columns: 1fr; } }
+.md-typeset .bw-grid--themes > p { display: contents; }
+.md-typeset .bw-grid--themes .bw-panel { padding: 1.3rem 1.2rem; gap: .5rem; }
+.md-typeset .bw-grid--themes .bw-panel > p { margin: 0; display: flex; flex-direction: column; gap: .5rem; }
+.md-typeset .bw-grid--themes .bw-panel__title { font-size: .95rem; }
+.md-typeset .bw-grid--themes ul { list-style: none; margin: .2rem 0 0; padding: 0; }
+.md-typeset .bw-grid--themes li { margin: 0; padding: .32rem 0; border-top: 1px solid var(--bw-border); font-size: .74rem; line-height: 1.4; }
+.md-typeset .bw-grid--themes li:first-child { border-top: none; }
+.md-typeset .bw-grid--themes li a { color: var(--md-default-fg-color); text-decoration: none; }
+.md-typeset .bw-grid--themes li a:hover { color: var(--md-typeset-a-color); }
+
+.md-typeset a.bw-step { color: inherit; text-decoration: none; transition: transform .3s var(--bw-ease), box-shadow .3s var(--bw-ease); }
+.md-typeset a.bw-step:hover { transform: translateY(-4px); box-shadow: var(--bw-shadow-hover); }
+.md-typeset .bw-step code { font-size: .7rem; }
+.md-typeset .bw-home .bw-stats { margin: 0 0 3rem; }
+
+.md-typeset .bw-home .bw-lab { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; }
+.md-typeset .bw-lab__media p { margin: 0; }
+.md-typeset .bw-lab__media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--bw-radius-lg); box-shadow: var(--bw-shadow-hover); }
+.md-typeset .bw-lab__text .bw-h2 { margin-bottom: 1rem; }
+.md-typeset .bw-lab__text .bw-checks { margin-bottom: 1.4rem; }
+@media (max-width: 900px) { .md-typeset .bw-home .bw-lab { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+.md-typeset .bw-center-actions { justify-content: center; margin-bottom: 0; }
+.md-typeset .bw-hero__actions > p { display: contents; }
