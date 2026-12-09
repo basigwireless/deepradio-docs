@@ -2,9 +2,9 @@
 
 ## Aim
 
-To frequency-modulate an audio file in Deep Radio Forge and transmit it with the Deep Radio Transmitter, and to receive and demodulate it both with GQRX and with a Deep Radio Forge receiver using the Deep Radio Receiver.
+To frequency-modulate an audio file in YESDR Studio and transmit it with the Deep Radio Transmitter, and to receive and demodulate it both with GQRX and with a YESDR Studio receiver using the Deep Radio Receiver.
 
-**Hardware:** Deep Radio Transmitter and Deep Radio Receiver. **Software:** Deep Radio Forge, GQRX.
+**Hardware:** Deep Radio Transmitter and Deep Radio Receiver. **Software:** YESDR Studio, GQRX.
 
 ## Procedure
 
@@ -12,7 +12,7 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 
 1.  Open **Files** and go to the Documents-CRL folder.
 
-2.  Open `FM_Tx.grc` with Deep Radio Forge (Figure 15.1).
+2.  Open `FM_Tx.grc` with YESDR Studio (Figure 15.1).
 
 3.  Double-click the **Wav File Source** block, select the audio file to transmit and set **Repeat** as required (Figure 15.2). Use a mono WAV file sampled at 48 kHz; see the notes below.
 
@@ -55,9 +55,9 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 <figcaption>Figure 15.3: GQRX tuned to the FM signal</figcaption>
 </figure>
 
-### Part C: FM reception with Deep Radio Forge
+### Part C: FM reception with YESDR Studio
 
-1.  Open `FM_RX_WiGuy.grc` with Deep Radio Forge (Figure 15.4).
+1.  Open `FM_RX_WiGuy.grc` with YESDR Studio (Figure 15.4).
 
 2.  Double-click the **osmocom Source** block and set **Ch0: Frequency** to the transmitting frequency. (The saved flowgraph uses 700 MHz, so it must be changed to match the transmitter.) Adjust the RF, IF and BB gains if the signal is weak or overloads.
 
@@ -86,8 +86,8 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 
 3.  **Corrected settings.** Apply the recommended transmitter settings from the notes and compare the bandwidth and audio quality before and after.
 
-4.  **Two receivers.** Compare the audio received with GQRX and with the Deep Radio Forge receiver.
+4.  **Two receivers.** Compare the audio received with GQRX and with the YESDR Studio receiver.
 
 ## Description
 
-This experiment builds a complete FM link. In Deep Radio Forge, an audio file is filtered, pre-emphasised, frequency-modulated, resampled to 8 MS/s and transmitted by the Deep Radio Transmitter. The signal is received with the Deep Radio Receiver and demodulated both by GQRX and by a Deep Radio Forge receiver that filters one channel, demodulates it, applies de-emphasis and resamples the audio for the sound card.
+This experiment builds a complete FM link. In YESDR Studio, an audio file is filtered, pre-emphasised, frequency-modulated, resampled to 8 MS/s and transmitted by the Deep Radio Transmitter. The signal is received with the Deep Radio Receiver and demodulated both by GQRX and by a YESDR Studio receiver that filters one channel, demodulates it, applies de-emphasis and resamples the audio for the sound card.

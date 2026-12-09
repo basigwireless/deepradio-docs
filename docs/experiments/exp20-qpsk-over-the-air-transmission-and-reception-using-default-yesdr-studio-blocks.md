@@ -1,12 +1,12 @@
-# Experiment 20: QPSK Over-the-Air Transmission and Reception using Default Deep Radio Forge Blocks
+# Experiment 20: QPSK Over-the-Air Transmission and Reception using Default YESDR Studio Blocks
 
 ## Aim
 
-To build a complete QPSK link over the air using the standard blocks supplied with Deep Radio Forge: to transmit a repeating text pattern with the Deep Radio Transmitter, to receive it with the Deep Radio Receiver, to recover the carrier frequency, symbol timing and phase, and to check the received bits against the transmitted ones.
+To build a complete QPSK link over the air using the standard blocks supplied with YESDR Studio: to transmit a repeating text pattern with the Deep Radio Transmitter, to receive it with the Deep Radio Receiver, to recover the carrier frequency, symbol timing and phase, and to check the received bits against the transmitted ones.
 
 ## What you will learn
 
--   How a QPSK transmitter is built from standard Deep Radio Forge blocks: source, constellation modulator with root-raised-cosine (RRC) pulse shaping, scaling and SDR sink
+-   How a QPSK transmitter is built from standard YESDR Studio blocks: source, constellation modulator with root-raised-cosine (RRC) pulse shaping, scaling and SDR sink
 
 -   How the symbol rate, bit rate and occupied bandwidth follow from the sample rate, the samples per symbol and the excess bandwidth
 
@@ -16,7 +16,7 @@ To build a complete QPSK link over the air using the standard blocks supplied wi
 
 -   How to verify the received bit stream against the known transmitted pattern
 
-**Hardware:** the Deep Radio Transmitter and the Deep Radio Receiver, each with an antenna for the 865–867 MHz band, placed a few metres apart. **Software:** Deep Radio Forge with the flowgraphs `QPSK_TX.grc` and `qpsk_Rx.grc`. The SDRs are connected to the flowgraphs by the **Deep Radio Sink** (transmitter) and the **Deep Radio Source** (receiver); every other block in both flowgraphs is a standard block supplied with Deep Radio Forge.
+**Hardware:** the Deep Radio Transmitter and the Deep Radio Receiver, each with an antenna for the 865–867 MHz band, placed a few metres apart. **Software:** YESDR Studio with the flowgraphs `QPSK_TX.grc` and `qpsk_Rx.grc`. The SDRs are connected to the flowgraphs by the **Deep Radio Sink** (transmitter) and the **Deep Radio Source** (receiver); every other block in both flowgraphs is a standard block supplied with YESDR Studio.
 
 ## Procedure
 
@@ -24,13 +24,13 @@ To build a complete QPSK link over the air using the standard blocks supplied wi
 
 1.  Connect the antennas to the Deep Radio Transmitter and the Deep Radio Receiver, and place them a few metres apart.
 
-2.  Open `QPSK_TX.grc` in Deep Radio Forge. Check that center_freq is 866 MHz and tx_vga is 30 dB.
+2.  Open `QPSK_TX.grc` in YESDR Studio. Check that center_freq is 866 MHz and tx_vga is 30 dB.
 
 3.  Run the flowgraph. The **TX baseband** window shows the I and Q parts of the transmitted signal: smooth RRC-shaped waveforms that stay between −1 and +1.
 
 ### Part B: Start the receiver and lock on to the signal
 
-1.  Open `qpsk_Rx.grc` in Deep Radio Forge (in a second window) and run it.
+1.  Open `qpsk_Rx.grc` in YESDR Studio (in a second window) and run it.
 
 2.  In the **RX spectrum** plot, find the QPSK signal: a flat-topped block about 108 kHz wide, 250 kHz to the right of the centre of the plot. The spike at the centre of the plot is the receiver’s DC offset, which the offset tuning keeps away from the signal.
 
@@ -87,4 +87,4 @@ print(f'Bit errors       : {best_err} of {best_n} (BER = {best_err / best_n:.2e}
 
 ## Conclusion
 
-A complete QPSK link can be built from the standard Deep Radio Forge blocks. The transmitter needs only a source, the Constellation Modulator and an SDR sink. The receiver must undo the effects of the channel and the hardware in stages: offset tuning avoids the DC spike, the Frequency Xlating FIR Filter selects and decimates the channel, the AGC fixes the level, the FLL Band-Edge corrects the coarse frequency offset, the Polyphase Clock Sync matched-filters the signal and finds the symbol timing, and the Costas loop locks the phase. Differential coding removes the 90° ambiguity of the Costas loop, and Gray mapping keeps most symbol errors to a single bit error.
+A complete QPSK link can be built from the standard YESDR Studio blocks. The transmitter needs only a source, the Constellation Modulator and an SDR sink. The receiver must undo the effects of the channel and the hardware in stages: offset tuning avoids the DC spike, the Frequency Xlating FIR Filter selects and decimates the channel, the AGC fixes the level, the FLL Band-Edge corrects the coarse frequency offset, the Polyphase Clock Sync matched-filters the signal and finds the symbol timing, and the Costas loop locks the phase. Differential coding removes the 90° ambiguity of the Costas loop, and Gray mapping keeps most symbol errors to a single bit error.

@@ -16,7 +16,7 @@ To generate band-limited Gaussian noise of adjustable bandwidth with the Deep Ra
 
 -   How to measure the occupied bandwidth from a spectrum, and the effect of the filter roll-off
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks.
+**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and attenuator. **Software:** YESDR Studio with the Deep Radio blocks.
 
 ## Procedure
 

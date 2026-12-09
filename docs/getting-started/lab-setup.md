@@ -71,7 +71,7 @@ SSH (Secure Shell) opens a terminal on a remote computer over the network. All c
 
 6.  Type `exit` to close the connection.
 
-Programs with windows, such as Deep Radio Forge, need a graphical connection. On Linux, connect with `ssh -X deepradio@192.168.0.150` and start the program from that terminal; its window then opens on the laptop. For regular work with graphical tools, it is simpler to sit at the unit itself.
+Programs with windows, such as YESDR Studio, need a graphical connection. On Linux, connect with `ssh -X deepradio@192.168.0.150` and start the program from that terminal; its window then opens on the laptop. For regular work with graphical tools, it is simpler to sit at the unit itself.
 
 Single files can also be copied from the command line with `scp`. For example, to copy a recording from the receiver to the transmitter, run on the receiver:
 

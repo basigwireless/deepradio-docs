@@ -18,7 +18,7 @@ To transmit single BPSK symbols with a chosen pulse shape from the Deep Radio Tr
 
 -   How to measure and correct the frequency offset between the transmitter and the receiver
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks, and the two flowgraphs `BPSK_MF_TX.grc` and `BPSK_MF_RX.grc`. Both use a shared Python Module block, `bpsk_pulses`, which defines the pulse shapes and the receive filters.
+**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio blocks, and the two flowgraphs `BPSK_MF_TX.grc` and `BPSK_MF_RX.grc`. Both use a shared Python Module block, `bpsk_pulses`, which defines the pulse shapes and the receive filters.
 
 ## Procedure
 

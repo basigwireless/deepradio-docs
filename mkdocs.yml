@@ -67,11 +67,12 @@ nav:
   - Getting Started:
       - getting-started/index.md
       - Introduction: getting-started/introduction.md
+      - YESDR Studio: getting-started/yesdr-studio.md
       - Editions: getting-started/editions.md
       - Lab Setup: getting-started/lab-setup.md
       - Experiments:
           - experiments/index.md
-          - "1. Using the Embedded Python Block in Deep Radio Forge": experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md
+          - "1. Using the Embedded Python Block in YESDR Studio": experiments/exp01-using-the-embedded-python-block-in-yesdr-studio.md
           - "2. Fundamental Signals and Orthogonality": experiments/exp02-fundamental-signals-and-orthogonality.md
           - "3. Sampling Rate and Bandwidth Analysis": experiments/exp03-sampling-rate-and-bandwidth-analysis.md
           - "4. Spectrum Analysis using GQRX": experiments/exp04-spectrum-analysis-using-gqrx.md
@@ -90,7 +91,7 @@ nav:
           - "17. Matched Filtering and Detection of a BPSK Symbol": experiments/exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md
           - "18. Matched Filtering and Detection of a QPSK Symbol": experiments/exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md
           - "19. Intersymbol Interference, Pulse Shaping and Eye Diagrams": experiments/exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md
-          - "20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio Forge Blocks": experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md
+          - "20. QPSK Over-the-Air Transmission and Reception using Default YESDR Studio Blocks": experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-yesdr-studio-blocks.md
           - "21. BPSK Transmission and Reception (Live Text)": experiments/exp21-bpsk-transmission-and-reception-live-text.md
           - "22. QPSK Transmission, Reception and BER Analysis": experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md
           - "23. OFDM Transmission and Spectrum Analysis": experiments/exp23-ofdm-transmission-and-spectrum-analysis.md

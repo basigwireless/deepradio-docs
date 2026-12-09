@@ -16,7 +16,7 @@ To build a 5G New Radio (NR) downlink signal — its resource grid, synchronisat
 
 -   How to generate, visualise and save a 5G NR waveform with the generator program
 
-**Hardware:** none for generation; the Deep Radio Transmitter (with a USRP-type SDR and Deep Radio Forge) for the optional over-the-air step. **Software:** the `5GSignalGeneratorGui.py` program, which uses the open-source **pyPhyNR** 5G NR toolkit (Python 3 with NumPy, SciPy, Matplotlib and Tkinter).
+**Hardware:** none for generation; the Deep Radio Transmitter (with a USRP-type SDR and YESDR Studio) for the optional over-the-air step. **Software:** the `5GSignalGeneratorGui.py` program, which uses the open-source **pyPhyNR** 5G NR toolkit (Python 3 with NumPy, SciPy, Matplotlib and Tkinter).
 
 ## Procedure
 
@@ -38,7 +38,7 @@ To build a 5G New Radio (NR) downlink signal — its resource grid, synchronisat
 
 7.  Change one parameter at a time and regenerate, watching the grid and the read-out boxes: set the bandwidth to 20 MHz (PRBs rises to 51, FFT to 1024, Fs to 30.72 MSps); change the numerology to 0 (SCS 15 kHz, more slots become one longer slot); change the PDSCH modulation to 64QAM.
 
-8.  To transmit (only with Deep Radio Forge and a USRP connected, and only on a frequency you are authorised to use or in a contained setup), click **Transmit Over-the-Air**. Observe the signal on a receiver running GQRX, as in Experiment 8.
+8.  To transmit (only with YESDR Studio and a USRP connected, and only on a frequency you are authorised to use or in a contained setup), click **Transmit Over-the-Air**. Observe the signal on a receiver running GQRX, as in Experiment 8.
 
 ## Conclusion
 
