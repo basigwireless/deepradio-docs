@@ -2,7 +2,7 @@
 
 ## Aim
 
-To transmit text messages live over a BPSK link and decode them at the receiver. Two methods are given: Method 1 uses Python scripts, and Method 2 uses Deep Radio Forge flowgraphs.
+To transmit text messages live over a BPSK link and decode them at the receiver. Two methods are given: Method 1 uses Python scripts, and Method 2 uses YESDR Studio flowgraphs.
 
 ## Method 1: Using Python Scripts
 
@@ -45,13 +45,13 @@ To transmit text messages live over a BPSK link and decode them at the receiver.
 <figcaption>Figure 21.3: Following the decoded message file</figcaption>
 </figure>
 
-## Method 2: Using Deep Radio Forge
+## Method 2: Using YESDR Studio
 
-In this method the BPSK transmitter and receiver are Deep Radio Forge flowgraphs, `BPSK_TX.grc` (Deep Radio transmitter) and `BPSK-DecodeASCIIMessage.grc` (receiver). Both are tuned to 700 MHz.
+In this method the BPSK transmitter and receiver are YESDR Studio flowgraphs, `BPSK_TX.grc` (Deep Radio transmitter) and `BPSK-DecodeASCIIMessage.grc` (receiver). Both are tuned to 700 MHz.
 
 ### Part A: BPSK transmission
 
-1.  Open `BPSK_TX.grc` with Deep Radio Forge (Figure 21.4).
+1.  Open `BPSK_TX.grc` with YESDR Studio (Figure 21.4).
 
 2.  Check that **center_freq** is 700 MHz and that the Deep Radio Sink uses it.
 
@@ -78,7 +78,7 @@ In this method the BPSK transmitter and receiver are Deep Radio Forge flowgraphs
 
 ### Part B: BPSK reception and decoding
 
-1.  Open `BPSK-DecodeASCIIMessage.grc` with Deep Radio Forge (Figure 21.5) and run it.
+1.  Open `BPSK-DecodeASCIIMessage.grc` with YESDR Studio (Figure 21.5) and run it.
 
 2.  Adjust the **rf_gain_slider**, **if_gain_slider** and **bb_gain_slider** (0 to 100) until the QT GUI Time Sink shows clean symbols at about +1 and −1.
 

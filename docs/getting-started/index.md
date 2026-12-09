@@ -26,5 +26,6 @@ See [Editions](editions.md) for the differences between **Deep Radio** and **Dee
 ## Next Steps
 
 1. Compare the two [editions](editions.md).
-2. Connect the two units and learn remote login and file transfer in [Lab Setup](lab-setup.md).
-3. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md), and read the [Introduction](introduction.md) first.
+2. Meet [YESDR Studio](yesdr-studio.md), the lab software the experiments run in.
+3. Connect the two units and learn remote login and file transfer in [Lab Setup](lab-setup.md).
+4. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-yesdr-studio.md), and read the [Introduction](introduction.md) first.

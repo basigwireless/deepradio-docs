@@ -18,7 +18,7 @@ To transmit the fundamental signals of signal processing (the impulse, step, rec
 
 -   How a phase or frequency error at the receiver destroys orthogonality and causes crosstalk, and how a pilot removes it
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
+**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-yesdr-studio.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
 
 ## Procedure
 

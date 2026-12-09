@@ -2,7 +2,7 @@
 
 ## Aim
 
-To capture a signal with the Deep Radio Source in Deep Radio Forge and classify its small-scale fading in real time as Rayleigh or Rician, estimating the Rician K-factor and the Nakagami-m parameter from the amplitude distribution, and relating it to the channel autocorrelation and coherence time.
+To capture a signal with the Deep Radio Source in YESDR Studio and classify its small-scale fading in real time as Rayleigh or Rician, estimating the Rician K-factor and the Nakagami-m parameter from the amplitude distribution, and relating it to the channel autocorrelation and coherence time.
 
 ## What you will learn
 
@@ -18,7 +18,7 @@ To capture a signal with the Deep Radio Source in Deep Radio Forge and classify 
 
 -   How to create line-of-sight and non-line-of-sight conditions and watch the classification change
 
-**Hardware:** the Deep Radio Transmitter (to send a test tone) and a receiving SDR (the Deep Radio Source), each with an antenna. **Software:** Deep Radio Forge with the Deep Radio blocks and the Fading Distribution Analyzer block.
+**Hardware:** the Deep Radio Transmitter (to send a test tone) and a receiving SDR (the Deep Radio Source), each with an antenna. **Software:** YESDR Studio with the Deep Radio blocks and the Fading Distribution Analyzer block.
 
 ## Procedure
 

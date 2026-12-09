@@ -2,7 +2,7 @@
 
 ## Aim
 
-To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Four methods are given: Method 1 uses the Deep Radio and Wi-Guy hardware, Method 2 uses the Kaggle platform with real-time samples, Method 3 runs the whole workflow in real time in Deep Radio Forge, and Method 4 uses simulated signals on Kaggle with no hardware.
+To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Four methods are given: Method 1 uses the Deep Radio and Wi-Guy hardware, Method 2 uses the Kaggle platform with real-time samples, Method 3 runs the whole workflow in real time in YESDR Studio, and Method 4 uses simulated signals on Kaggle with no hardware.
 
 ## Description
 
@@ -14,9 +14,9 @@ The chapter first gives the theory: what modulation classification is, the modul
 
 ## Hardware and software
 
--   **Deep Radio:** the transceiver that generates and transmits the modulated waveforms. It can transmit and receive from 50 MHz to 6 GHz. The supplied telescopic antenna suits 75 MHz to 1 GHz, which covers the 810 MHz test carrier and the GSM-900 band. The waveforms are built in Deep Radio Forge.
+-   **Deep Radio:** the transceiver that generates and transmits the modulated waveforms. It can transmit and receive from 50 MHz to 6 GHz. The supplied telescopic antenna suits 75 MHz to 1 GHz, which covers the 810 MHz test carrier and the GSM-900 band. The waveforms are built in YESDR Studio.
 
--   **Deep Radio Forge:** a toolkit of signal-processing blocks for building software radios. It runs with real RF hardware or as a pure simulation. Flowgraphs are built graphically in Deep Radio Forge, and the Osmocom Sink block sets the transmit frequency, gain and bandwidth.
+-   **YESDR Studio:** a toolkit of signal-processing blocks for building software radios. It runs with real RF hardware or as a pure simulation. Flowgraphs are built graphically in YESDR Studio, and the Osmocom Sink block sets the transmit frequency, gain and bandwidth.
 
 -   **Wi-Guy:** the SDR-based receiver kit. It converts the radio signal captured by its antenna into discrete-time baseband IQ samples, and its computing unit stores the samples and runs the Python scripts for dataset collection, training, testing and prediction.
 
@@ -61,7 +61,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 1.  Switch on the Deep Radio and Wi-Guy.
 
-2.  Open the Deep Radio Forge window.
+2.  Open the YESDR Studio window.
 
 3.  Open and run the BPSK modulation flowgraph from the directory `Desktop/ML`.
 
@@ -77,7 +77,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 7.  When prompted **Enter class name:**, enter `BPSK`. The BPSK samples are captured and saved in `.npy` format. Collection ends when the number of testing samples set in the code is reached. The program then asks for a class name again.
 
-8.  In the Deep Radio Forge window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from `Desktop/ML`.
+8.  In the YESDR Studio window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from `Desktop/ML`.
 
 9.  On the Wi-Guy, enter `QPSK` as the class name.
 
@@ -129,7 +129,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 ### IV. Model Prediction
 
-1.  Switch on the Deep Radio and open the Deep Radio Forge window.
+1.  Switch on the Deep Radio and open the YESDR Studio window.
 
 2.  Open and run the BPSK modulation flowgraph from `Desktop/ML`.
 
@@ -235,9 +235,9 @@ $ rx_sdr -f 810000000 -g 40 -s 2400000 -n 1221376 BPSK_1.dat
 
 6.  Run the notebook. The model prediction results are displayed.
 
-## Method 3: Using Deep Radio Forge (Real Time)
+## Method 3: Using YESDR Studio (Real Time)
 
-In this method the whole workflow runs inside Deep Radio Forge. Custom **Embedded Python Blocks** (see [Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)) read the receiver SDR, build the dataset, train the CNN and classify live signals. Four flowgraphs are used, one for each stage:
+In this method the whole workflow runs inside YESDR Studio. Custom **Embedded Python Blocks** (see [Experiment 1](exp01-using-the-embedded-python-block-in-yesdr-studio.md)) read the receiver SDR, build the dataset, train the CNN and classify live signals. Four flowgraphs are used, one for each stage:
 
 **Flowgraphs used in Method 3**
 
@@ -250,13 +250,13 @@ In this method the whole workflow runs inside Deep Radio Forge. Custom **Embedde
 
 **Required hardware:** Deep Radio (transmitter) and the Deep Radio Receiver
 
-**Required software:** Deep Radio Forge, Python with an SDR library (such as `SoapySDR`), SciPy, TensorFlow/Keras, scikit-learn and Matplotlib
+**Required software:** YESDR Studio, Python with an SDR library (such as `SoapySDR`), SciPy, TensorFlow/Keras, scikit-learn and Matplotlib
 
 ### I. Dataset collection
 
 1.  On the Deep Radio, open and run the BPSK flowgraph from `Desktop/ML` (as in Method 1), so that BPSK is transmitted at 810 MHz.
 
-2.  On the receiver, open `embeddedPythonBlockDeepRadioSource.grc` in Deep Radio Forge (Figure 34.11).
+2.  On the receiver, open `embeddedPythonBlockDeepRadioSource.grc` in YESDR Studio (Figure 34.11).
 
 3.  Double-click **Deep Radio Source** and check: **freq** 810000000, **sample_rate** 2400000, **gain** 40.
 
@@ -289,7 +289,7 @@ In this method the whole workflow runs inside Deep Radio Forge. Custom **Embedde
 
 $$y[n] = x[n] \cdot  \exp ( -j 2π f_{\mathrm{offset}} n / f_{s} ),\qquad f_{\mathrm{offset}} = 250 \mathrm{kHz}$$
 
-It reads 16,384 samples at a time and passes exactly as many as Deep Radio Forge asks for, keeping the rest for the next call. The crystal error correction is set to 56 ppm; change it to suit your dongle.
+It reads 16,384 samples at a time and passes exactly as many as YESDR Studio asks for, keeping the rest for the next call. The crystal error correction is set to 56 ppm; change it to suit your dongle.
 
 The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them for invalid values (NaN or Inf), and decimates them by 12 with a zero-phase FIR anti-aliasing filter (`scipy.signal.decimate`), giving 50,000 samples. Before collection starts, it builds a shuffled list containing “train” 375 times and “test” 125 times (for 500 captures), so each capture is sent to `training_data/<class>` or `testing_data/<class>` at random in a 75:25 ratio. Each capture is saved as `samples-<random id>.npy`, read back to check it, and counted. When all captures are done, it ignores further samples until the flowgraph is closed.
 
@@ -325,7 +325,7 @@ The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them
 <figcaption>Figure 34.13: Training flowgraph (embeddedPythonBlockDeepRadioTrain.grc)</figcaption>
 </figure>
 
-**How it works.** The block trains in a separate thread, so the Deep Radio Forge window stays responsive. Its steps are:
+**How it works.** The block trains in a separate thread, so the YESDR Studio window stays responsive. Its steps are:
 
 -   **Classes.** It uses the class folders found in *both* the training and testing directories, in alphabetical order (for example BPSK, GMSK, QPSK). At least two classes are needed.
 

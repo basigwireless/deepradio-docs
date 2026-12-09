@@ -8,11 +8,11 @@ To transmit and receive QPSK-modulated signals, observe the decoded data and ana
 
 1.  Open **Files** and go to the folder `Documents-CRL/QPSK_Transmitter`.
 
-2.  Open `QPSK_TX.grc` with Deep Radio Forge.
+2.  Open `QPSK_TX.grc` with YESDR Studio.
 
 <figure markdown>
-![QPSK transmitter flowgraph in Deep Radio Forge](images/exp22-fig1.webp)
-<figcaption>Figure 22.3: QPSK transmitter flowgraph in Deep Radio Forge</figcaption>
+![QPSK transmitter flowgraph in YESDR Studio](images/exp22-fig1.webp)
+<figcaption>Figure 22.3: QPSK transmitter flowgraph in YESDR Studio</figcaption>
 </figure>
 
 3.  Click the **QPSK Source** block, open its properties and choose the source file.

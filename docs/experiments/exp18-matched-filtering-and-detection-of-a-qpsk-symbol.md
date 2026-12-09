@@ -16,7 +16,7 @@ To transmit single QPSK symbols from the Deep Radio Transmitter, receive them wi
 
 -   How to read the matched-filter output, the constellation and the detected dibits on the receiver
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks, and the two flowgraphs `QPSK_MF_TX.grc` and `QPSK_MF_RX.grc`. This experiment continues [Experiment 17](exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md), which should be done first: the pulse shapes, the matched filter and its SNR gain are the same, and only the symbol, the frame and the detector change.
+**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio blocks, and the two flowgraphs `QPSK_MF_TX.grc` and `QPSK_MF_RX.grc`. This experiment continues [Experiment 17](exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md), which should be done first: the pulse shapes, the matched filter and its SNR gain are the same, and only the symbol, the frame and the detector change.
 
 ## Procedure
 

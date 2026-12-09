@@ -6,7 +6,7 @@ To generate a 5G New Radio (NR) downlink waveform with a chosen numerology, band
 
 **Hardware:** Deep Radio Transmitter (or a USRP) for transmission; a second SDR to receive (optional).
 
-**Software:** 5G Signal Generator web application, Deep Radio Forge, Inspectrum.
+**Software:** 5G Signal Generator web application, YESDR Studio, Inspectrum.
 
 ## Procedure
 
@@ -72,7 +72,7 @@ In Figure 28.2, the PSS and SSS occupy 127 subcarriers (about 1.9 MHz) at the ce
 
 2.  On the web page, click **Transmit Over-the-Air**. The application runs `NR_IQ_TX.py` with the generated file.
 
-3.  A Deep Radio Forge window opens with sliders for the **freq** (100 MHz to 6 GHz, default 700 MHz) and the **gain** (10 to 64 dB, default 40), and plots of the spectrum, waterfall, time signal and constellation. The file is transmitted repeatedly at 15.36 MS/s.
+3.  A YESDR Studio window opens with sliders for the **freq** (100 MHz to 6 GHz, default 700 MHz) and the **gain** (10 to 64 dB, default 40), and plots of the spectrum, waterfall, time signal and constellation. The file is transmitted repeatedly at 15.36 MS/s.
 
 4.  Close the window to stop transmitting.
 

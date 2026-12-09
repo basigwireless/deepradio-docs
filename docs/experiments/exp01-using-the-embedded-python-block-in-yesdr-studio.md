@@ -1,16 +1,16 @@
-# Experiment 1: Using the Embedded Python Block in Deep Radio Forge
+# Experiment 1: Using the Embedded Python Block in YESDR Studio
 
 ## Aim
 
-To create a custom signal processing block in Python using the Embedded Python Block in Deep Radio Forge, and to use it to add or multiply two signals.
+To create a custom signal processing block in Python using the Embedded Python Block in YESDR Studio, and to use it to add or multiply two signals.
 
-**Software:** Deep Radio Forge. The finished flowgraph is provided as `embeddedPythonBlock.grc`.
+**Software:** YESDR Studio. The finished flowgraph is provided as `embeddedPythonBlock.grc`.
 
 ## Procedure
 
 ### Step 1: Build the flowgraph
 
-1.  Open Deep Radio Forge and create a new flowgraph.
+1.  Open YESDR Studio and create a new flowgraph.
 
 2.  Set the **samp_rate** variable to `32000` (32k).
 
@@ -28,7 +28,7 @@ To create a custom signal processing block in Python using the Embedded Python B
 
 3.  Replace the example code with the code shown in the listing below.
 
-4.  Save the file in the editor. Deep Radio Forge reads the code and updates the block. The block is now named **Add or Multiply Block**, with two inputs, one output and an **Additionflag** parameter.
+4.  Save the file in the editor. YESDR Studio reads the code and updates the block. The block is now named **Add or Multiply Block**, with two inputs, one output and an **Additionflag** parameter.
 
     ```python
     import numpy as np
@@ -78,6 +78,6 @@ To create a custom signal processing block in Python using the Embedded Python B
 
 ## Description
 
-The Embedded Python Block lets you write your own processing block directly inside a flowgraph, without building a separate out-of-tree module. Its parameters, ports and name come from the Python code, so changing the code and saving it changes the block in Deep Radio Forge.
+The Embedded Python Block lets you write your own processing block directly inside a flowgraph, without building a separate out-of-tree module. Its parameters, ports and name come from the Python code, so changing the code and saving it changes the block in YESDR Studio.
 
-In this experiment one block performs two different operations, selected by a parameter. This shows how a custom block can be controlled from the Deep Radio Forge properties window.
+In this experiment one block performs two different operations, selected by a parameter. This shows how a custom block can be controlled from the YESDR Studio properties window.
