@@ -4,7 +4,7 @@ title: Support
 
 # Support
 
-Help with setting up Deep Radio, running the experiments and getting the right edition for your lab.
+Help with setting up Deep Radio<sup>®</sup>, running the experiments and getting the right edition for your lab.
 
 <div class="bw-grid bw-grid--talks" markdown>
 
@@ -18,7 +18,7 @@ Help with setting up Deep Radio, running the experiments and getting the right e
 
 Include these details so we can help on the first reply:
 
-- [x] Your **edition**: Deep Radio or Deep Radio Pro ([how to tell them apart](../getting-started/editions.md))
+- [x] Your **edition**: Deep Radio<sup>®</sup> or Deep Radio<sup>®</sup> Pro ([how to tell them apart](../getting-started/editions.md))
 - [x] The **experiment number** and the step where the problem started
 - [x] Whether you are working **over the air** (antennas) or **cabled** (cable and attenuator)
 - [x] The **centre frequency**, **sample rate** and **gain** settings you used
@@ -31,16 +31,16 @@ Include these details so we can help on the first reply:
 1. Check that **both** flowgraphs are running: the transmitter on one station and the receiver on the other.
 2. Set the transmitter and receiver to the **same centre frequency**.
 3. Check that the antennas, or the cable and attenuator, are firmly connected to both radio units.
-4. If the receiver station is a standard Deep Radio, check that the frequency is no higher than **1.76 GHz**.
+4. If the receiver station is a standard Deep Radio<sup>®</sup>, check that the frequency is no higher than **1.76 GHz**.
 5. Raise the receive gain step by step, watching for clipping.
 
 ### Nothing is received above 1.76 GHz, or the receiver station cannot transmit
 
-On the standard **Deep Radio**, the receiver station is receive-only and covers 50 MHz – 1.76 GHz. To receive higher bands (for example, Wi-Fi or higher cellular bands), use the transmitter station, which receives up to 6 GHz, or use **Deep Radio Pro**. On Pro, both stations transmit and receive over 50 MHz – 6 GHz. See [Editions](../getting-started/editions.md).
+On the standard **Deep Radio<sup>®</sup>**, the receiver station is receive-only and covers 50 MHz – 1.76 GHz. To receive higher bands (for example, Wi-Fi or higher cellular bands), use the transmitter station, which receives up to 6 GHz, or use **Deep Radio<sup>®</sup> Pro**. On Pro, both stations transmit and receive over 50 MHz – 6 GHz. See [Editions](../getting-started/editions.md).
 
 ### A wideband signal is cut off at the edges
 
-The receive sampling rate sets how much spectrum you see at once. The receiver station on the standard **Deep Radio** samples at up to 2.4 MS/s, so it captures roughly 2.4 MHz at a time. On **Deep Radio Pro** it samples at up to 20 MS/s.
+The receive sampling rate sets how much spectrum you see at once. The receiver station on the standard **Deep Radio<sup>®</sup>** samples at up to 2.4 MS/s, so it captures roughly 2.4 MHz at a time. On **Deep Radio<sup>®</sup> Pro** it samples at up to 20 MS/s.
 
 ### The signal is distorted, clipped or the constellation is smeared
 
@@ -48,7 +48,7 @@ The signal is probably too strong. Lower the **transmit gain** first, then the *
 
 ### A flowgraph does not run or shows a sink error
 
-- Open the `.grc` file named in the experiment with **Deep Radio Forge**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
+- Open the `.grc` file named in the experiment with **Deep Radio<sup>®</sup> Forge**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
 - Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 22](../experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md).
 - After changing a block, save the flowgraph and run it again.
 
@@ -73,10 +73,10 @@ See [Experiment 34](../experiments/exp34-modulation-classification-using-cnn.md)
 ## Frequently asked questions
 
 ??? question "Which experiment should I start with?"
-    Start with [Experiment 1: Using the Embedded Python Block in Deep Radio Forge](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md). The full list is on the [Experiments](../experiments/index.md) page.
+    Start with [Experiment 1: Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md). The full list is on the [Experiments](../experiments/index.md) page.
 
-??? question "What is the difference between Deep Radio and Deep Radio Pro?"
-    In both editions the transmitter station transmits and receives over 50 MHz – 6 GHz. The difference is the receiver station: on Deep Radio it is receive-only, 50 MHz – 1.76 GHz, at up to 2.4 MS/s; on Deep Radio Pro it transmits and receives over 50 MHz – 6 GHz at up to 20 MS/s. Pro also has more memory (16 GB RAM per station instead of 8 GB). See [Editions](../getting-started/editions.md).
+??? question "What is the difference between Deep Radio<sup>®</sup> and Deep Radio<sup>®</sup> Pro?"
+    In both editions the transmitter station transmits and receives over 50 MHz – 6 GHz. The difference is the receiver station: on Deep Radio<sup>®</sup> it is receive-only, 50 MHz – 1.76 GHz, at up to 2.4 MS/s; on Deep Radio<sup>®</sup> Pro it transmits and receives over 50 MHz – 6 GHz at up to 20 MS/s. Pro also has more memory (16 GB RAM per station instead of 8 GB). See [Editions](../getting-started/editions.md).
 
 ??? question "Which frequency should I transmit on?"
     Only in a band and at a power level your national regulator and institution allow. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default in some flowgraphs may need changing. Keep the transmit gain low and use a cable and attenuator where you can.
@@ -84,5 +84,5 @@ See [Experiment 34](../experiments/exp34-modulation-classification-using-cnn.md)
 ??? question "Can we run the jamming experiments over the air?"
     No. Operating a jammer is generally prohibited except by authorised agencies. Run jamming experiments only with cabled connections and attenuators, or inside a shielded enclosure.
 
-??? question "How do I buy Deep Radio or arrange a demo?"
-    Email **[sales@basigwireless.com](mailto:sales@basigwireless.com)** and mention *Deep Radio*. Product overview: [basigwireless.com/products/deep-radio](https://basigwireless.com/products/deep-radio/).
+??? question "How do I buy Deep Radio<sup>®</sup> or arrange a demo?"
+    Email **[sales@basigwireless.com](mailto:sales@basigwireless.com)** and mention *Deep Radio<sup>®</sup>*. Product overview: [basigwireless.com/products/deep-radio](https://basigwireless.com/products/deep-radio/).

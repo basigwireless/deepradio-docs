@@ -8,11 +8,11 @@ To transmit and receive QPSK-modulated signals, observe the decoded data and ana
 
 1.  Open **Files** and go to the folder `Documents-CRL/QPSK_Transmitter`.
 
-2.  Open `QPSK_TX.grc` with Deep Radio Forge.
+2.  Open `QPSK_TX.grc` with Deep Radio<sup>®</sup> Forge.
 
 <figure markdown>
-![QPSK transmitter flowgraph in Deep Radio Forge](images/exp22-fig1.webp)
-<figcaption>Figure 22.3: QPSK transmitter flowgraph in Deep Radio Forge</figcaption>
+![QPSK transmitter flowgraph in Deep Radio® Forge](images/exp22-fig1.webp)
+<figcaption>Figure 22.3: QPSK transmitter flowgraph in Deep Radio<sup>®</sup> Forge</figcaption>
 </figure>
 
 3.  Click the **QPSK Source** block, open its properties and choose the source file.
@@ -22,7 +22,7 @@ To transmit and receive QPSK-modulated signals, observe the decoded data and ana
 <figcaption>Figure 22.4: Selecting the source file in the QPSK Source block</figcaption>
 </figure>
 
-4.  Check that the **Deep Radio Sink** block is enabled. It sends the signal to the SDR of the Deep Radio Transmitter.
+4.  Check that the **Deep Radio<sup>®</sup> Sink** block is enabled. It sends the signal to the SDR of the Deep Radio<sup>®</sup> Transmitter.
 
 -   **Note:** Only one sink block should be enabled at a time. If the flowgraph contains any other SDR sink block, disable it.
 

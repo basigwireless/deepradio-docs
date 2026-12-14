@@ -2,7 +2,7 @@
 
 ## Aim
 
-To capture a signal with the Deep Radio Source in Deep Radio Forge and classify its small-scale fading in real time as Rayleigh or Rician, estimating the Rician K-factor and the Nakagami-m parameter from the amplitude distribution, and relating it to the channel autocorrelation and coherence time.
+To capture a signal with the Deep Radio<sup>®</sup> Source in Deep Radio<sup>®</sup> Forge and classify its small-scale fading in real time as Rayleigh or Rician, estimating the Rician K-factor and the Nakagami-m parameter from the amplitude distribution, and relating it to the channel autocorrelation and coherence time.
 
 ## What you will learn
 
@@ -18,13 +18,13 @@ To capture a signal with the Deep Radio Source in Deep Radio Forge and classify 
 
 -   How to create line-of-sight and non-line-of-sight conditions and watch the classification change
 
-**Hardware:** the Deep Radio Transmitter (to send a test tone) and a receiving SDR (the Deep Radio Source), each with an antenna. **Software:** Deep Radio Forge with the Deep Radio blocks and the Fading Distribution Analyzer block.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter (to send a test tone) and a receiving SDR (the Deep Radio<sup>®</sup> Source), each with an antenna. **Software:** Deep Radio<sup>®</sup> Forge with the Deep Radio<sup>®</sup> blocks and the Fading Distribution Analyzer block.
 
 ## Procedure
 
-1.  **(Optional) Start the transmitter.** On the Deep Radio Transmitter, open and run the transmitter flowgraph (Figure 11.3 in the book). Set the Signal Source to a cosine, choose the carrier frequency (for example 810 MHz) and a modest gain. This sends a steady tone. Keep transmit power low and, for a self-contained test, connect the two units by cable with an attenuator rather than over the air.
+1.  **(Optional) Start the transmitter.** On the Deep Radio<sup>®</sup> Transmitter, open and run the transmitter flowgraph (Figure 11.3 in the book). Set the Signal Source to a cosine, choose the carrier frequency (for example 810 MHz) and a modest gain. This sends a steady tone. Keep transmit power low and, for a self-contained test, connect the two units by cable with an attenuator rather than over the air.
 
-2.  **Start the analyzer.** On the receiver, open and run the analysis flowgraph (Figure 11.4 in the book). Tune the Deep Radio Source to the same frequency, set the sample rate (2.4 MS/s) and the channel bandwidth of the low-pass filter (100 kHz), and a gain that does not overload the receiver.
+2.  **Start the analyzer.** On the receiver, open and run the analysis flowgraph (Figure 11.4 in the book). Tune the Deep Radio<sup>®</sup> Source to the same frequency, set the sample rate (2.4 MS/s) and the channel bandwidth of the low-pass filter (100 kHz), and a gain that does not overload the receiver.
 
 3.  **Read the verdict.** Watch the “Fading verdict” box and the console. With a strong steady signal and a clear path, the analyzer should report RICIAN with a positive K-factor; with only scattered signals, it should report RAYLEIGH.
 

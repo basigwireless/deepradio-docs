@@ -2,7 +2,7 @@
 
 ## Aim
 
-To generate band-limited Gaussian noise of adjustable bandwidth with the Deep Radio Transmitter, send it in the licence-exempt band, and observe on the receiver how the occupied bandwidth of the transmitted signal follows the signal-bandwidth control.
+To generate band-limited Gaussian noise of adjustable bandwidth with the Deep Radio<sup>®</sup> Transmitter, send it in the licence-exempt band, and observe on the receiver how the occupied bandwidth of the transmitted signal follows the signal-bandwidth control.
 
 ## What you will learn
 
@@ -16,7 +16,7 @@ To generate band-limited Gaussian noise of adjustable bandwidth with the Deep Ra
 
 -   How to measure the occupied bandwidth from a spectrum, and the effect of the filter roll-off
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and attenuator. **Software:** Deep Radio<sup>®</sup> Forge with the Deep Radio<sup>®</sup> blocks.
 
 ## Procedure
 

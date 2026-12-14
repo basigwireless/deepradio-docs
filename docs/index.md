@@ -1,5 +1,5 @@
 ---
-title: Deep Radio Documentation
+title: Deep Radio® Documentation
 hide:
   - navigation
   - toc
@@ -13,9 +13,9 @@ hide:
 
 <p class="bw-eyebrow">BaSig Wireless Laboratories · SDR lab platform</p>
 
-<h1 class="bw-hero__title">Deep Radio <span class="bw-grad">Documentation</span></h1>
+<h1 class="bw-hero__title">Deep Radio<sup>®</sup> <span class="bw-grad">Documentation</span></h1>
 
-<p class="bw-hero__lead">Set up Deep Radio, run 35 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
+<p class="bw-hero__lead">Set up Deep Radio<sup>®</sup>, run 35 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
 
 <div class="bw-hero__actions" markdown>
 [Get started :material-arrow-right:](getting-started/index.md){ .bw-btn .bw-btn--primary }
@@ -23,7 +23,7 @@ hide:
 </div>
 
 <ul class="bw-chips">
-<li>Deep Radio Forge</li>
+<li>Deep Radio<sup>®</sup> Forge</li>
 <li>Python</li>
 <li>50 MHz – 6 GHz</li>
 <li>5G NR</li>
@@ -48,9 +48,9 @@ hide:
 </div>
 
 <div class="bw-steps" markdown>
-<a class="bw-step bw-reveal" href="getting-started/introduction/"><span class="bw-step__n">01</span><span class="bw-step__icon">:material-radio-tower:</span><strong>Meet Deep Radio</strong><span>What the platform is, what's in the box and what each station can do.</span></a>
-<a class="bw-step bw-reveal" href="getting-started/editions/"><span class="bw-step__n">02</span><span class="bw-step__icon">:material-compare-horizontal:</span><strong>Know your edition</strong><span>Deep Radio or Deep Radio Pro: frequency ranges, sampling rates and memory.</span></a>
-<a class="bw-step bw-reveal" href="experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open a terminal, run <code>startWiGuy</code> and build your first Deep Radio Forge flowgraph.</span></a>
+<a class="bw-step bw-reveal" href="getting-started/introduction/"><span class="bw-step__n">01</span><span class="bw-step__icon">:material-radio-tower:</span><strong>Meet Deep Radio<sup>®</sup></strong><span>What the platform is, what's in the box and what each station can do.</span></a>
+<a class="bw-step bw-reveal" href="getting-started/editions/"><span class="bw-step__n">02</span><span class="bw-step__icon">:material-compare-horizontal:</span><strong>Know your edition</strong><span>Deep Radio<sup>®</sup> or Deep Radio<sup>®</sup> Pro: frequency ranges, sampling rates and memory.</span></a>
+<a class="bw-step bw-reveal" href="experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open a terminal, run <code>startWiGuy</code> and build your first Deep Radio<sup>®</sup> Forge flowgraph.</span></a>
 </div>
 
 </section>
@@ -69,7 +69,7 @@ hide:
 <span class="bw-panel__icon">:material-tools:</span>
 <span class="bw-panel__title">Getting started with the tools</span>
 
-- [1. Using the Embedded Python Block in Deep Radio Forge](experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
+- [1. Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
 - [4. Spectrum Analysis using GQRX](experiments/exp04-spectrum-analysis-using-gqrx.md)
 - [5. Live Spectrum Monitoring using QSpectrumAnalyzer](experiments/exp05-live-spectrum-monitoring-using-qspectrumanalyzer.md)
 - [6. Time-Frequency Analysis using Inspectrum](experiments/exp06-time-frequency-analysis-using-inspectrum.md)
@@ -122,7 +122,7 @@ hide:
 - [17. Matched Filtering and Detection of a BPSK Symbol](experiments/exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md)
 - [18. Matched Filtering and Detection of a QPSK Symbol](experiments/exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md)
 - [19. Intersymbol Interference, Pulse Shaping and Eye Diagrams](experiments/exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md)
-- [20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio Forge Blocks](experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md)
+- [20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio<sup>®</sup> Forge Blocks](experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md)
 - [21. BPSK Transmission and Reception (Live Text)](experiments/exp21-bpsk-transmission-and-reception-live-text.md)
 - [22. QPSK Transmission, Reception and BER Analysis](experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md)
 </div>
@@ -156,7 +156,7 @@ hide:
 <section class="bw-section bw-lab" markdown>
 
 <div class="bw-lab__media bw-reveal" markdown>
-![Deep Radio radio unit with its antennas, mounted behind a lab monitor](images/deep-radio-unit.webp)
+![Deep Radio® radio unit with its antennas, mounted behind a lab monitor](images/deep-radio-unit.webp)
 </div>
 
 <div class="bw-lab__text" markdown>

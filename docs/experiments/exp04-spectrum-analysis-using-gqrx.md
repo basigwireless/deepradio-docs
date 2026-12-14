@@ -4,7 +4,7 @@
 
 To monitor the radio spectrum in real time with GQRX and a receiver SDR, to listen to broadcast signals, and to measure signal bandwidth, signal-to-noise ratio and the receiver’s frequency error.
 
-**Hardware:** Deep Radio Receiver with antenna. **Software:** GQRX.
+**Hardware:** Deep Radio<sup>®</sup> Receiver with antenna. **Software:** GQRX.
 
 ## Procedure
 
@@ -73,7 +73,7 @@ To monitor the radio spectrum in real time with GQRX and a receiver SDR, to list
 
 4.  **GSM bursts.** Look at the GSM-900 downlink band (935–960 MHz). Observe the 200 kHz-wide carriers and their bursty pattern in the waterfall.
 
-5.  **Deep Radio signals.** Transmit BPSK and then QPSK from the Deep Radio at 810 MHz. Compare their spectra and measure their bandwidths.
+5.  **Deep Radio<sup>®</sup> signals.** Transmit BPSK and then QPSK from the Deep Radio<sup>®</sup> at 810 MHz. Compare their spectra and measure their bandwidths.
 
 6.  **Aircraft band (optional).** Listen in AM mode between 118 and 137 MHz and note how the signals appear only while someone is speaking.
 

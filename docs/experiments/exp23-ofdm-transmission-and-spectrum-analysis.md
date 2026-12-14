@@ -2,7 +2,7 @@
 
 ## Aim
 
-To generate an OFDM signal with a chosen set of active subcarriers using the Deep Radio OFDM Transmitter program, transmit it over the air, and verify the frequencies of the enabled subcarriers with GQRX at the receiver. The receiver only observes the spectrum; it does not demodulate the signal.
+To generate an OFDM signal with a chosen set of active subcarriers using the Deep Radio<sup>®</sup> OFDM Transmitter program, transmit it over the air, and verify the frequencies of the enabled subcarriers with GQRX at the receiver. The receiver only observes the spectrum; it does not demodulate the signal.
 
 ## What you will learn
 
@@ -18,13 +18,13 @@ To generate an OFDM signal with a chosen set of active subcarriers using the Dee
 
 -   How to measure the enabled subcarriers with GQRX
 
-**Hardware:** Deep Radio Transmitter and Deep Radio Receiver with their antennas. **Software:** `ofdmTrxGui.py` (Python 3 with NumPy, Tkinter and SoapySDR) on the transmitter; GQRX on the receiver.
+**Hardware:** Deep Radio<sup>®</sup> Transmitter and Deep Radio<sup>®</sup> Receiver with their antennas. **Software:** `ofdmTrxGui.py` (Python 3 with NumPy, Tkinter and SoapySDR) on the transmitter; GQRX on the receiver.
 
 ## Procedure
 
 ### Part A: OFDM transmission
 
-1.  On the Deep Radio Transmitter, open a terminal (or log in over SSH as described in the Lab Setup chapter) and go to the folder that contains `ofdmTrxGui.py`.
+1.  On the Deep Radio<sup>®</sup> Transmitter, open a terminal (or log in over SSH as described in the Lab Setup chapter) and go to the folder that contains `ofdmTrxGui.py`.
 
 2.  Check that the SDR is detected and note its driver name:
 
@@ -44,7 +44,7 @@ To generate an OFDM signal with a chosen set of active subcarriers using the Dee
 
 ### Part B: Observing the spectrum with GQRX
 
-1.  On the Deep Radio Receiver, open GQRX. In **Configure I/O devices**, select the receiver SDR and set the **Input rate** to 2400000 (2.4 MS/s). This shows ±1.2 MHz, which covers all subcarriers.
+1.  On the Deep Radio<sup>®</sup> Receiver, open GQRX. In **Configure I/O devices**, select the receiver SDR and set the **Input rate** to 2400000 (2.4 MS/s). This shows ±1.2 MHz, which covers all subcarriers.
 
 2.  Set the frequency to **700.000 MHz**.
 

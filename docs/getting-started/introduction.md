@@ -1,8 +1,8 @@
-# Introduction to Deep Radio
+# Introduction to Deep Radio<sup>®</sup>
 
-Deep Radio is a software-defined radio (SDR) platform from BaSig Wireless Laboratories. In an SDR, many functions that are normally built into radio hardware, such as modulation, filtering and demodulation, are carried out in software on a computer. This makes it possible to study and build many different wireless systems with the same equipment.
+Deep Radio<sup>®</sup> is a software-defined radio (SDR) platform from BaSig Wireless Laboratories. In an SDR, many functions that are normally built into radio hardware, such as modulation, filtering and demodulation, are carried out in software on a computer. This makes it possible to study and build many different wireless systems with the same equipment.
 
-Deep Radio is designed to:
+Deep Radio<sup>®</sup> is designed to:
 
 - teach and learn the fundamentals of signal processing and wireless communications
 
@@ -10,11 +10,11 @@ Deep Radio is designed to:
 
 - develop deep learning applications in the wireless domain
 
-The platform has two units, the **Deep Radio Transmitter** and the **Deep Radio Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz. On the standard Deep Radio, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and Deep Radio Forge.
+The platform has two units, the **Deep Radio<sup>®</sup> Transmitter** and the **Deep Radio<sup>®</sup> Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz. On the standard Deep Radio<sup>®</sup>, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio<sup>®</sup> Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and Deep Radio<sup>®</sup> Forge.
 
 <figure markdown>
-![Deep Radio transmitter and receiver with a nearby cell tower and the platform application areas](images/intro-fig1.webp)
-<figcaption>Overview of the Deep Radio platform and its application areas</figcaption>
+![Deep Radio® transmitter and receiver with a nearby cell tower and the platform application areas](images/intro-fig1.webp)
+<figcaption>Overview of the Deep Radio<sup>®</sup> platform and its application areas</figcaption>
 </figure>
 
 ## Application areas
@@ -34,7 +34,7 @@ The platform has two units, the **Deep Radio Transmitter** and the **Deep Radio 
 
 ## Editions
 
-For a side-by-side summary of Deep Radio and Deep Radio Pro, see [Editions](editions.md).
+For a side-by-side summary of Deep Radio<sup>®</sup> and Deep Radio<sup>®</sup> Pro, see [Editions](editions.md).
 
 ## Sample experiments
 
@@ -68,4 +68,4 @@ The platform supports the following kinds of experiment:
 
 - Integration with the YESDR framework ([yesdr-standard.org](https://yesdr-standard.org))
 
-The experiments in this manual use the WiGuy launcher together with Deep Radio Forge, GQRX, Inspectrum and other tools, as described in each experiment.
+The experiments in this manual use the WiGuy launcher together with Deep Radio<sup>®</sup> Forge, GQRX, Inspectrum and other tools, as described in each experiment.

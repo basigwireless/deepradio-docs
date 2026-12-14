@@ -2,7 +2,7 @@
 
 ## Aim
 
-To transmit text messages live over a BPSK link and decode them at the receiver. Two methods are given: Method 1 uses Python scripts, and Method 2 uses Deep Radio Forge flowgraphs.
+To transmit text messages live over a BPSK link and decode them at the receiver. Two methods are given: Method 1 uses Python scripts, and Method 2 uses Deep Radio<sup>®</sup> Forge flowgraphs.
 
 ## Method 1: Using Python Scripts
 
@@ -45,15 +45,15 @@ To transmit text messages live over a BPSK link and decode them at the receiver.
 <figcaption>Figure 21.3: Following the decoded message file</figcaption>
 </figure>
 
-## Method 2: Using Deep Radio Forge
+## Method 2: Using Deep Radio<sup>®</sup> Forge
 
-In this method the BPSK transmitter and receiver are Deep Radio Forge flowgraphs, `BPSK_TX.grc` (Deep Radio transmitter) and `BPSK-DecodeASCIIMessage.grc` (receiver). Both are tuned to 700 MHz.
+In this method the BPSK transmitter and receiver are Deep Radio<sup>®</sup> Forge flowgraphs, `BPSK_TX.grc` (Deep Radio<sup>®</sup> transmitter) and `BPSK-DecodeASCIIMessage.grc` (receiver). Both are tuned to 700 MHz.
 
 ### Part A: BPSK transmission
 
-1.  Open `BPSK_TX.grc` with Deep Radio Forge (Figure 21.4).
+1.  Open `BPSK_TX.grc` with Deep Radio<sup>®</sup> Forge (Figure 21.4).
 
-2.  Check that **center_freq** is 700 MHz and that the Deep Radio Sink uses it.
+2.  Check that **center_freq** is 700 MHz and that the Deep Radio<sup>®</sup> Sink uses it.
 
 3.  Run the flowgraph. Use the **TX GAIN** slider (10 to 64 dB) to set the transmit power, and the **selector** check box to switch transmission on (ticked) and off (unticked).
 
@@ -73,12 +73,12 @@ In this method the BPSK transmitter and receiver are Deep Radio Forge flowgraphs
 | Chunks to Symbols          | Symbol table −1, 1             | Maps bit 0 to −1 and bit 1 to +1                                  |
 | Selector                   | Output index = selector        | Sends the symbols to the transmitter (1) or to a Null Sink (0)    |
 | Repeat                     | Interpolation 1000 (sps)       | Holds each symbol for 1000 samples (rectangular pulses)           |
-| Deep Radio Sink            | 8 MS/s, 700 MHz, RF gain 40 dB | Transmits the signal                                              |
+| Deep Radio<sup>®</sup> Sink            | 8 MS/s, 700 MHz, RF gain 40 dB | Transmits the signal                                              |
 | QT GUI Time Sink           | 8192 points                    | Displays the symbols                                              |
 
 ### Part B: BPSK reception and decoding
 
-1.  Open `BPSK-DecodeASCIIMessage.grc` with Deep Radio Forge (Figure 21.5) and run it.
+1.  Open `BPSK-DecodeASCIIMessage.grc` with Deep Radio<sup>®</sup> Forge (Figure 21.5) and run it.
 
 2.  Adjust the **rf_gain_slider**, **if_gain_slider** and **bb_gain_slider** (0 to 100) until the QT GUI Time Sink shows clean symbols at about +1 and −1.
 

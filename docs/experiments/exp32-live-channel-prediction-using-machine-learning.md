@@ -4,7 +4,7 @@
 
 To predict the wireless channel in real time using machine learning on live signals captured with the receiver SDR.
 
-**Hardware:** Deep Radio Receiver
+**Hardware:** Deep Radio<sup>®</sup> Receiver
 
 ## Procedure
 

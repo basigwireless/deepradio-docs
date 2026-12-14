@@ -2,7 +2,7 @@
 
 ## Aim
 
-To transmit the fundamental signals of signal processing (the impulse, step, rectangular pulse, cosine, complex exponential and noise) over the air with the Deep Radio Transmitter, to observe their time and frequency pictures at the receiver, and to show that orthogonal signals sent together in the same band can be separated exactly by inner products: two tones on a frequency grid of 1/*T*, and two signals sharing one carrier on the I and Q branches.
+To transmit the fundamental signals of signal processing (the impulse, step, rectangular pulse, cosine, complex exponential and noise) over the air with the Deep Radio<sup>®</sup> Transmitter, to observe their time and frequency pictures at the receiver, and to show that orthogonal signals sent together in the same band can be separated exactly by inner products: two tones on a frequency grid of 1/*T*, and two signals sharing one carrier on the I and Q branches.
 
 ## What you will learn
 
@@ -18,7 +18,7 @@ To transmit the fundamental signals of signal processing (the impulse, step, rec
 
 -   How a phase or frequency error at the receiver destroys orthogonality and causes crosstalk, and how a pilot removes it
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio<sup>®</sup> Forge with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
 
 ## Procedure
 

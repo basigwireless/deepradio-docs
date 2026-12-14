@@ -4,7 +4,7 @@
 
 To design and analyse Finite Impulse Response (FIR) filters for RF signal processing using the FIR Filter Analyzer in the WiGuy platform.
 
-**Hardware:** Deep Radio Receiver
+**Hardware:** Deep Radio<sup>®</sup> Receiver
 
 ## Procedure
 

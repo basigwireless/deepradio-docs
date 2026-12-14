@@ -16,7 +16,7 @@ To monitor wide bands of the radio spectrum in real time with QSpectrumAnalyzer,
 
 -   How to record sweeps to a file and analyse them in Python
 
-**Hardware:** the Deep Radio Transmitter unit (its SDR receives from 50 MHz to 6 GHz) for wide sweeps up to 6 GHz, or the Deep Radio Receiver for bands up to 1.76 GHz, each with an antenna suited to the band. **Software:** QSpectrumAnalyzer with the `hackrf_sweep` backend (Deep Radio Transmitter) or the `soapy_power` backend (Deep Radio Receiver); Python 3 with NumPy and Matplotlib for Part F.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter unit (its SDR receives from 50 MHz to 6 GHz) for wide sweeps up to 6 GHz, or the Deep Radio<sup>®</sup> Receiver for bands up to 1.76 GHz, each with an antenna suited to the band. **Software:** QSpectrumAnalyzer with the `hackrf_sweep` backend (Deep Radio<sup>®</sup> Transmitter) or the `soapy_power` backend (Deep Radio<sup>®</sup> Receiver); Python 3 with NumPy and Matplotlib for Part F.
 
 ## QSpectrumAnalyzer controls
 
@@ -45,15 +45,15 @@ The backend, the device, the sample rate and the spectrogram history are chosen 
 
 ### Part A: Start QSpectrumAnalyzer and select the backend
 
-1.  Connect the antenna to the Deep Radio Transmitter unit (or to the Deep Radio Receiver for bands below 1.76 GHz).
+1.  Connect the antenna to the Deep Radio<sup>®</sup> Transmitter unit (or to the Deep Radio<sup>®</sup> Receiver for bands below 1.76 GHz).
 
 2.  Type `qspectrumanalyzer` in the Linux terminal. The QSpectrumAnalyzer window opens.
 
-3.  Open **Settings** from the main menu. Set the **Backend** to `hackrf_sweep` for the Deep Radio Transmitter, or to `soapy_power` for the Deep Radio Receiver (with a sample rate of 2.4 MS/s), and click **OK**.
+3.  Open **Settings** from the main menu. Set the **Backend** to `hackrf_sweep` for the Deep Radio<sup>®</sup> Transmitter, or to `soapy_power` for the Deep Radio<sup>®</sup> Receiver (with a sample rate of 2.4 MS/s), and click **OK**.
 
 ### Part B: Sweep 2–3 GHz and identify the signals
 
-1.  With the Deep Radio Transmitter and `hackrf_sweep`, enter **Start** 2000 MHz, **Stop** 3000 MHz and **Bin size** 100 kHz. Set the **Gain** to about 50 dB, **Interval** to 0 and **Crop** to 0.
+1.  With the Deep Radio<sup>®</sup> Transmitter and `hackrf_sweep`, enter **Start** 2000 MHz, **Stop** 3000 MHz and **Bin size** 100 kHz. Set the **Gain** to about 50 dB, **Interval** to 0 and **Crop** to 0.
 
 2.  Tick **Main curve** and **Max. hold**, and click **Start**. The power spectrum and the spectrogram are displayed (Figure 5.1).
 
@@ -78,7 +78,7 @@ The backend, the device, the sample rate and the spectrogram history are chosen 
 
 ### Part C: Sweep the FM broadcast band
 
-1.  Change to the Deep Radio Receiver and the `soapy_power` backend (or keep the Deep Radio Transmitter).
+1.  Change to the Deep Radio<sup>®</sup> Receiver and the `soapy_power` backend (or keep the Deep Radio<sup>®</sup> Transmitter).
 
 2.  Enter **Start** 88 MHz, **Stop** 108 MHz and **Bin size** 10 kHz, set **Crop** to 20 %, and click **Start**.
 

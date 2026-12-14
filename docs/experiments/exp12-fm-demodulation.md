@@ -4,7 +4,7 @@
 
 To receive and demodulate an FM signal using the receiver SDR and analyse the recovered audio with the FM Demodulator tool in the WiGuy platform.
 
-**Hardware:** Deep Radio Receiver
+**Hardware:** Deep Radio<sup>®</sup> Receiver
 
 ## Procedure
 
