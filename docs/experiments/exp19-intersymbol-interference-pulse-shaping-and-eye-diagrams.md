@@ -20,7 +20,7 @@ To transmit a continuous stream of BPSK symbols over the air with different puls
 
 -   How truncating a pulse to a finite number of symbols brings back some ISI
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks and SciPy, and the two flowgraphs `ISI_TX.grc` and `ISI_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)): the **Pulse-Shaped Symbol Generator** at the transmitter and the **Eye and ISI Analyzer** at the receiver. Experiments 17 and 18 looked at a single symbol on its own; this experiment sends symbols back to back, which is where ISI appears.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio<sup>®</sup> Forge with the Deep Radio<sup>®</sup> blocks and SciPy, and the two flowgraphs `ISI_TX.grc` and `ISI_RX.grc`. Each contains one Embedded Python block ([Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)): the **Pulse-Shaped Symbol Generator** at the transmitter and the **Eye and ISI Analyzer** at the receiver. Experiments 17 and 18 looked at a single symbol on its own; this experiment sends symbols back to back, which is where ISI appears.
 
 ## Procedure
 

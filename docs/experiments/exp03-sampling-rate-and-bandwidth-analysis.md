@@ -2,7 +2,7 @@
 
 ## Aim
 
-To understand the relationship between the sampling rate, the observable bandwidth and the frequency resolution of a spectrum measured with the Deep Radio Receiver.
+To understand the relationship between the sampling rate, the observable bandwidth and the frequency resolution of a spectrum measured with the Deep Radio<sup>®</sup> Receiver.
 
 ## What you will learn
 
@@ -14,13 +14,13 @@ To understand the relationship between the sampling rate, the observable bandwid
 
 -   Why the usable bandwidth of a real receiver is smaller than the nominal span
 
-**Hardware:** the Deep Radio Receiver with an antenna suited to the band being observed (the example uses the FM broadcast band). **Software:** Python 3 with NumPy and Matplotlib, and the `read_samples()` function from the Introduction.
+**Hardware:** the Deep Radio<sup>®</sup> Receiver with an antenna suited to the band being observed (the example uses the FM broadcast band). **Software:** Python 3 with NumPy and Matplotlib, and the `read_samples()` function from the Introduction.
 
 ## Procedure
 
 ### Part A: Capture and plot a spectrum
 
-1.  Connect the antenna to the Deep Radio Receiver. Choose a centre frequency with a known local signal. The program uses 100 MHz, in the FM broadcast band (88–108 MHz in India); change `fc` to a station that can be received at your location.
+1.  Connect the antenna to the Deep Radio<sup>®</sup> Receiver. Choose a centre frequency with a known local signal. The program uses 100 MHz, in the FM broadcast band (88–108 MHz in India); change `fc` to a station that can be received at your location.
 
 2.  Save the program below as `spectrum.py` in the same folder as the `read_samples()` function from the Introduction, and run it with `python3 spectrum.py`.
 

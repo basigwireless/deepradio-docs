@@ -12,7 +12,7 @@ To detect and predict ON/OFF channel activity using machine learning models (LST
 
 3.  Click the **ON / OFF Prediction** button.
 
-4.  The Deep Radio: ON/OFF Detection window opens.
+4.  The Deep Radio<sup>®</sup>: ON/OFF Detection window opens.
 
 <figure markdown>
 ![WiGuy Launcher and the ON/OFF Detection window](images/exp31-fig1.webp)

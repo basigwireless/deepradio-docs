@@ -2,21 +2,21 @@
 
 ## Aim
 
-To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Four methods are given: Method 1 uses the Deep Radio and Wi-Guy hardware, Method 2 uses the Kaggle platform with real-time samples, Method 3 runs the whole workflow in real time in Deep Radio Forge, and Method 4 uses simulated signals on Kaggle with no hardware.
+To identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. Four methods are given: Method 1 uses the Deep Radio<sup>®</sup> and Wi-Guy hardware, Method 2 uses the Kaggle platform with real-time samples, Method 3 runs the whole workflow in real time in Deep Radio<sup>®</sup> Forge, and Method 4 uses simulated signals on Kaggle with no hardware.
 
 ## Description
 
-This experiment trains a CNN to recognise the modulation type of a signal from captured IQ samples. Samples of each modulation class (for example BPSK, QPSK and GMSK) are captured from signals transmitted by the Deep Radio and saved as `.npy` files, split into training and testing sets. The CNN is trained on the training set, evaluated on the testing set using accuracy, a classification report and a confusion matrix, and then used to predict the modulation type of live signals.
+This experiment trains a CNN to recognise the modulation type of a signal from captured IQ samples. Samples of each modulation class (for example BPSK, QPSK and GMSK) are captured from signals transmitted by the Deep Radio<sup>®</sup> and saved as `.npy` files, split into training and testing sets. The CNN is trained on the training set, evaluated on the testing set using accuracy, a classification report and a confusion matrix, and then used to predict the modulation type of live signals.
 
 The same workflow can be run in the cloud on Kaggle using the RFSC dataset, with extra notebooks to inspect the feature maps and the learned weights and biases of the network.
 
-The chapter first gives the theory: what modulation classification is, the modulation schemes the Deep Radio transmits, how received IQ samples are turned into an input the network can learn from, and how a CNN is trained and evaluated. It then describes the Deep Radio system model, the dataset and the CNN architecture, followed by the four methods, the results, and a walkthrough of the analysis notebooks.
+The chapter first gives the theory: what modulation classification is, the modulation schemes the Deep Radio<sup>®</sup> transmits, how received IQ samples are turned into an input the network can learn from, and how a CNN is trained and evaluated. It then describes the Deep Radio<sup>®</sup> system model, the dataset and the CNN architecture, followed by the four methods, the results, and a walkthrough of the analysis notebooks.
 
 ## Hardware and software
 
--   **Deep Radio:** the transceiver that generates and transmits the modulated waveforms. It can transmit and receive from 50 MHz to 6 GHz. The supplied telescopic antenna suits 75 MHz to 1 GHz, which covers the 810 MHz test carrier and the GSM-900 band. The waveforms are built in Deep Radio Forge.
+-   **Deep Radio<sup>®</sup>:** the transceiver that generates and transmits the modulated waveforms. It can transmit and receive from 50 MHz to 6 GHz. The supplied telescopic antenna suits 75 MHz to 1 GHz, which covers the 810 MHz test carrier and the GSM-900 band. The waveforms are built in Deep Radio<sup>®</sup> Forge.
 
--   **Deep Radio Forge:** a toolkit of signal-processing blocks for building software radios. It runs with real RF hardware or as a pure simulation. Flowgraphs are built graphically in Deep Radio Forge, and the Osmocom Sink block sets the transmit frequency, gain and bandwidth.
+-   **Deep Radio<sup>®</sup> Forge:** a toolkit of signal-processing blocks for building software radios. It runs with real RF hardware or as a pure simulation. Flowgraphs are built graphically in Deep Radio<sup>®</sup> Forge, and the Osmocom Sink block sets the transmit frequency, gain and bandwidth.
 
 -   **Wi-Guy:** the SDR-based receiver kit. It converts the radio signal captured by its antenna into discrete-time baseband IQ samples, and its computing unit stores the samples and runs the Python scripts for dataset collection, training, testing and prediction.
 
@@ -45,23 +45,23 @@ For each modulation class, 500 captures are recorded at 810 MHz and split 75:25 
 | QPSK      | MHz           |                    |              |             |
 | GMSK      | MHz           |                    |              |             |
 
-The receiver captures the training and testing data with the command below. When prompted, enter the class name that matches the waveform the Deep Radio is transmitting. The captures are saved as `.npy` files and can be copied to a PC with an SFTP client such as FileZilla.
+The receiver captures the training and testing data with the command below. When prompted, enter the class name that matches the waveform the Deep Radio<sup>®</sup> is transmitting. The captures are saved as `.npy` files and can be copied to a PC with an SFTP client such as FileZilla.
 
 ```bash
 $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sampling_rate 2400000 -sdr 1
 ```
 
-## Method 1: Using Deep Radio and Wi-Guy
+## Method 1: Using Deep Radio<sup>®</sup> and Wi-Guy
 
-**Required hardware:** Deep Radio, Wi-Guy
+**Required hardware:** Deep Radio<sup>®</sup>, Wi-Guy
 
 **Required software:** Python
 
 ### I. Dataset Preparation
 
-1.  Switch on the Deep Radio and Wi-Guy.
+1.  Switch on the Deep Radio<sup>®</sup> and Wi-Guy.
 
-2.  Open the Deep Radio Forge window.
+2.  Open the Deep Radio<sup>®</sup> Forge window.
 
 3.  Open and run the BPSK modulation flowgraph from the directory `Desktop/ML`.
 
@@ -77,7 +77,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 7.  When prompted **Enter class name:**, enter `BPSK`. The BPSK samples are captured and saved in `.npy` format. Collection ends when the number of testing samples set in the code is reached. The program then asks for a class name again.
 
-8.  In the Deep Radio Forge window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from `Desktop/ML`.
+8.  In the Deep Radio<sup>®</sup> Forge window, stop the BPSK transmission. Open and run the QPSK modulation flowgraph from `Desktop/ML`.
 
 9.  On the Wi-Guy, enter `QPSK` as the class name.
 
@@ -129,7 +129,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 ### IV. Model Prediction
 
-1.  Switch on the Deep Radio and open the Deep Radio Forge window.
+1.  Switch on the Deep Radio<sup>®</sup> and open the Deep Radio<sup>®</sup> Forge window.
 
 2.  Open and run the BPSK modulation flowgraph from `Desktop/ML`.
 
@@ -153,7 +153,7 @@ $ sudo python3 prepare_data_deep-radio_train_and_test.py -decimation_rate 12 -sa
 
 8.  The predicted class and the prediction accuracy are displayed.
 
-9.  Stop the BPSK transmission on the Deep Radio and run the flowgraph of another modulation type (for example QPSK). Check the new prediction on the Wi-Guy.
+9.  Stop the BPSK transmission on the Deep Radio<sup>®</sup> and run the flowgraph of another modulation type (for example QPSK). Check the new prediction on the Wi-Guy.
 
 ## Method 2: Using the Kaggle Platform (Real-Time Samples)
 
@@ -235,40 +235,40 @@ $ rx_sdr -f 810000000 -g 40 -s 2400000 -n 1221376 BPSK_1.dat
 
 6.  Run the notebook. The model prediction results are displayed.
 
-## Method 3: Using Deep Radio Forge (Real Time)
+## Method 3: Using Deep Radio<sup>®</sup> Forge (Real Time)
 
-In this method the whole workflow runs inside Deep Radio Forge. Custom **Embedded Python Blocks** (see [Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)) read the receiver SDR, build the dataset, train the CNN and classify live signals. Four flowgraphs are used, one for each stage:
+In this method the whole workflow runs inside Deep Radio<sup>®</sup> Forge. Custom **Embedded Python Blocks** (see [Experiment 1](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)) read the receiver SDR, build the dataset, train the CNN and classify live signals. Four flowgraphs are used, one for each stage:
 
 **Flowgraphs used in Method 3**
 
 | **Stage**                 | **Flowgraph**                                | **Embedded blocks**                              | **Result**                                      |
 |:--------------------------|:---------------------------------------------|:-------------------------------------------------|:------------------------------------------------|
-| I. Collect the dataset    | `embeddedPythonBlockDeepRadioSource.grc`     | Deep Radio Source → Deep Radio Dataset Collector | Training and testing `.npy` files for one class |
-| II\. Check a capture      | `embeddedPythonBlockDeepRadioProcessing.grc` | File Source → Throttle → Deep Radio IQ Display   | Plots of the I/Q samples and the 28 × 28 images |
-| III\. Train the CNN       | `embeddedPythonBlockDeepRadioTrain.grc`      | Deep Radio CNN Trainer                           | Trained model, plots, report and settings       |
-| IV\. Predict in real time | `embeddedPythonBlockDeepRadioPrediction.grc` | Deep Radio Source → Deep Radio CNN Predictor     | Live modulation class and confidence            |
+| I. Collect the dataset    | `embeddedPythonBlockDeepRadioSource.grc`     | Deep Radio<sup>®</sup> Source → Deep Radio<sup>®</sup> Dataset Collector | Training and testing `.npy` files for one class |
+| II\. Check a capture      | `embeddedPythonBlockDeepRadioProcessing.grc` | File Source → Throttle → Deep Radio<sup>®</sup> IQ Display   | Plots of the I/Q samples and the 28 × 28 images |
+| III\. Train the CNN       | `embeddedPythonBlockDeepRadioTrain.grc`      | Deep Radio<sup>®</sup> CNN Trainer                           | Trained model, plots, report and settings       |
+| IV\. Predict in real time | `embeddedPythonBlockDeepRadioPrediction.grc` | Deep Radio<sup>®</sup> Source → Deep Radio<sup>®</sup> CNN Predictor     | Live modulation class and confidence            |
 
-**Required hardware:** Deep Radio (transmitter) and the Deep Radio Receiver
+**Required hardware:** Deep Radio<sup>®</sup> (transmitter) and the Deep Radio<sup>®</sup> Receiver
 
-**Required software:** Deep Radio Forge, Python with an SDR library (such as `SoapySDR`), SciPy, TensorFlow/Keras, scikit-learn and Matplotlib
+**Required software:** Deep Radio<sup>®</sup> Forge, Python with an SDR library (such as `SoapySDR`), SciPy, TensorFlow/Keras, scikit-learn and Matplotlib
 
 ### I. Dataset collection
 
-1.  On the Deep Radio, open and run the BPSK flowgraph from `Desktop/ML` (as in Method 1), so that BPSK is transmitted at 810 MHz.
+1.  On the Deep Radio<sup>®</sup>, open and run the BPSK flowgraph from `Desktop/ML` (as in Method 1), so that BPSK is transmitted at 810 MHz.
 
-2.  On the receiver, open `embeddedPythonBlockDeepRadioSource.grc` in Deep Radio Forge (Figure 34.11).
+2.  On the receiver, open `embeddedPythonBlockDeepRadioSource.grc` in Deep Radio<sup>®</sup> Forge (Figure 34.11).
 
-3.  Double-click **Deep Radio Source** and check: **freq** 810000000, **sample_rate** 2400000, **gain** 40.
+3.  Double-click **Deep Radio<sup>®</sup> Source** and check: **freq** 810000000, **sample_rate** 2400000, **gain** 40.
 
-4.  Double-click **Deep Radio Dataset Collector** and set the parameters in the table below. Set **classname** to the modulation being transmitted, for example `’BPSK’`.
+4.  Double-click **Deep Radio<sup>®</sup> Dataset Collector** and set the parameters in the table below. Set **classname** to the modulation being transmitted, for example `’BPSK’`.
 
 5.  Run the flowgraph. The terminal shows the settings, then a message for every capture saved, for example `CAPTURE SAVED SUCCESSFULLY`, `Dataset: TRAIN` and `Capture: 12 / 500`. The frequency plot shows the received spectrum.
 
 6.  When `DATASET COLLECTION COMPLETED` appears, close the window.
 
-7.  On the Deep Radio, stop BPSK and start the next modulation (for example QPSK). Change **classname** to match and run the flowgraph again. Repeat for every class.
+7.  On the Deep Radio<sup>®</sup>, stop BPSK and start the next modulation (for example QPSK). Change **classname** to match and run the flowgraph again. Repeat for every class.
 
-**Deep Radio Dataset Collector parameters**
+**Deep Radio<sup>®</sup> Dataset Collector parameters**
 
 | **Parameter**       | **Value to use**          | **Meaning**                                                                                   |
 |:--------------------|:--------------------------|:----------------------------------------------------------------------------------------------|
@@ -285,13 +285,13 @@ In this method the whole workflow runs inside Deep Radio Forge. Custom **Embedde
 <figcaption>Figure 34.11: Dataset collection flowgraph (embeddedPythonBlockDeepRadioSource.grc)</figcaption>
 </figure>
 
-**How it works.** The **Deep Radio Source** block controls the receiver SDR directly through its Python library. Like `read_samples_sdr()` in the training notebook, it tunes 250 kHz below the wanted frequency to keep the receiver SDR’s DC spike off the signal, then shifts the samples back with a software oscillator (NCO). The oscillator phase is carried from one read to the next, so the shift is continuous:
+**How it works.** The **Deep Radio<sup>®</sup> Source** block controls the receiver SDR directly through its Python library. Like `read_samples_sdr()` in the training notebook, it tunes 250 kHz below the wanted frequency to keep the receiver SDR’s DC spike off the signal, then shifts the samples back with a software oscillator (NCO). The oscillator phase is carried from one read to the next, so the shift is continuous:
 
 $$y[n] = x[n] \cdot  \exp ( -j 2π f_{\mathrm{offset}} n / f_{s} ),\qquad f_{\mathrm{offset}} = 250 \mathrm{kHz}$$
 
-It reads 16,384 samples at a time and passes exactly as many as Deep Radio Forge asks for, keeping the rest for the next call. The crystal error correction is set to 56 ppm; change it to suit your dongle.
+It reads 16,384 samples at a time and passes exactly as many as Deep Radio<sup>®</sup> Forge asks for, keeping the rest for the next call. The crystal error correction is set to 56 ppm; change it to suit your dongle.
 
-The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them for invalid values (NaN or Inf), and decimates them by 12 with a zero-phase FIR anti-aliasing filter (`scipy.signal.decimate`), giving 50,000 samples. Before collection starts, it builds a shuffled list containing “train” 375 times and “test” 125 times (for 500 captures), so each capture is sent to `training_data/<class>` or `testing_data/<class>` at random in a 75:25 ratio. Each capture is saved as `samples-<random id>.npy`, read back to check it, and counted. When all captures are done, it ignores further samples until the flowgraph is closed.
+The **Deep Radio<sup>®</sup> Dataset Collector** block collects 600,000 samples, checks them for invalid values (NaN or Inf), and decimates them by 12 with a zero-phase FIR anti-aliasing filter (`scipy.signal.decimate`), giving 50,000 samples. Before collection starts, it builds a shuffled list containing “train” 375 times and “test” 125 times (for 500 captures), so each capture is sent to `training_data/<class>` or `testing_data/<class>` at random in a 75:25 ratio. Each capture is saved as `samples-<random id>.npy`, read back to check it, and counted. When all captures are done, it ignores further samples until the flowgraph is closed.
 
 ### II. Checking a capture
 
@@ -308,11 +308,11 @@ The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them
 <figcaption>Figure 34.12: Capture-checking flowgraph (embeddedPythonBlockDeepRadioProcessing.grc)</figcaption>
 </figure>
 
-**How it works.** The File Source reads the `.npy` file as raw bytes, and the **Throttle** block passes them at 1 million bytes per second. The **Deep Radio IQ Display** block stores all the bytes. When the flowgraph stops, it rebuilds the NumPy array from them (`np.load` on the stored bytes), prints the minimum, maximum, mean and standard deviation of I and Q, and takes the first 28 × 28 = 784 samples. It saves five plots: the I waveform, the Q waveform, the interleaved IQ samples, and the I and Q channels of the 28 × 28 × 2 image (`I_waveform.png`, `Q_waveform.png`, `IQ_combined.png`, `I_image.png`, `Q_image.png`). These are the same views as Figures 34.7 to 34.9.
+**How it works.** The File Source reads the `.npy` file as raw bytes, and the **Throttle** block passes them at 1 million bytes per second. The **Deep Radio<sup>®</sup> IQ Display** block stores all the bytes. When the flowgraph stops, it rebuilds the NumPy array from them (`np.load` on the stored bytes), prints the minimum, maximum, mean and standard deviation of I and Q, and takes the first 28 × 28 = 784 samples. It saves five plots: the I waveform, the Q waveform, the interleaved IQ samples, and the I and Q channels of the 28 × 28 × 2 image (`I_waveform.png`, `Q_waveform.png`, `IQ_combined.png`, `I_image.png`, `Q_image.png`). These are the same views as Figures 34.7 to 34.9.
 
 ### III. Training the CNN
 
-1.  Open `embeddedPythonBlockDeepRadioTrain.grc`. It contains a single block, **Deep Radio CNN Trainer**, with no connections (Figure 34.13).
+1.  Open `embeddedPythonBlockDeepRadioTrain.grc`. It contains a single block, **Deep Radio<sup>®</sup> CNN Trainer**, with no connections (Figure 34.13).
 
 2.  Set its parameters: **training_dir** `"/home/chandharlabs/training_data"`, **testing_dir** `"/home/chandharlabs/testing_data"`, **output_dir** (for example `"/home/chandharlabs/modelfile"`), **epochs** 70 and **batch_size** 128.
 
@@ -325,7 +325,7 @@ The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them
 <figcaption>Figure 34.13: Training flowgraph (embeddedPythonBlockDeepRadioTrain.grc)</figcaption>
 </figure>
 
-**How it works.** The block trains in a separate thread, so the Deep Radio Forge window stays responsive. Its steps are:
+**How it works.** The block trains in a separate thread, so the Deep Radio<sup>®</sup> Forge window stays responsive. Its steps are:
 
 -   **Classes.** It uses the class folders found in *both* the training and testing directories, in alphabetical order (for example BPSK, GMSK, QPSK). At least two classes are needed.
 
@@ -354,9 +354,9 @@ The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them
 
 ### IV. Real-time prediction
 
-1.  Transmit a modulated signal from the Deep Radio, or choose a live signal (for example a GSM carrier).
+1.  Transmit a modulated signal from the Deep Radio<sup>®</sup>, or choose a live signal (for example a GSM carrier).
 
-2.  Open `embeddedPythonBlockDeepRadioPrediction.grc` (Figure 34.14). Set **freq** in the **Deep Radio Source** block to the signal’s frequency (810 MHz for the Deep Radio test signals).
+2.  Open `embeddedPythonBlockDeepRadioPrediction.grc` (Figure 34.14). Set **freq** in the **Deep Radio<sup>®</sup> Source** block to the signal’s frequency (810 MHz for the Deep Radio<sup>®</sup> test signals).
 
 3.  Copy the trained model to the path the predictor loads, `/home/chandharlabs/Downloads/cnnmodel.keras`, or change **Model_Path** in the block’s code.
 
@@ -367,7 +367,7 @@ The **Deep Radio Dataset Collector** block collects 600,000 samples, checks them
 <figcaption>Figure 34.14: Real-time prediction flowgraph (embeddedPythonBlockDeepRadioPrediction.grc)</figcaption>
 </figure>
 
-**How it works.** The **Deep Radio CNN Predictor** block collects 600,000 samples, checks them, and puts them in a queue. A separate prediction thread takes each capture, decimates it by 12, interleaves I and Q, keeps the first 1,568 values, reshapes them into 28 × 28 × 2, and runs the CNN. The class with the highest softmax probability is reported. If predictions fall behind, up to 10 captures wait in the queue; further captures are dropped and counted.
+**How it works.** The **Deep Radio<sup>®</sup> CNN Predictor** block collects 600,000 samples, checks them, and puts them in a queue. A separate prediction thread takes each capture, decimates it by 12, interleaves I and Q, keeps the first 1,568 values, reshapes them into 28 × 28 × 2, and runs the CNN. The class with the highest softmax probability is reported. If predictions fall behind, up to 10 captures wait in the queue; further captures are dropped and counted.
 
 Example of the output (your values will differ):
 
@@ -453,4 +453,4 @@ The trained model can classify real signals from nearby cellular base stations. 
 
 ## Summary
 
-Modulation classification identifies how a signal was modulated from its IQ samples alone. With Deep Radio, BPSK, QPSK and GMSK waveforms are transmitted at 810 MHz, and the received samples are decimated and reshaped into 28 × 28 × 2 images. A CNN with three convolution layers and 244,739 parameters then classifies them. At test position 1 it reached 99.5% accuracy, and it also recognises the GMSK modulation of live GSM base stations.
+Modulation classification identifies how a signal was modulated from its IQ samples alone. With Deep Radio<sup>®</sup>, BPSK, QPSK and GMSK waveforms are transmitted at 810 MHz, and the received samples are decimated and reshaped into 28 × 28 × 2 images. A CNN with three convolution layers and 244,739 parameters then classifies them. At test position 1 it reached 99.5% accuracy, and it also recognises the GMSK modulation of live GSM base stations.

@@ -2,7 +2,7 @@
 
 ## Aim
 
-To scan the radio spectrum from 50 MHz to 3.8 GHz with the Deep Radio Source in Deep Radio Forge, and to identify the active 2G, 4G, 5G and Wi-Fi (WLAN) bands by comparing the measured spectrum with the band allotment in India and with the information shown by a smartphone app.
+To scan the radio spectrum from 50 MHz to 3.8 GHz with the Deep Radio<sup>®</sup> Source in Deep Radio<sup>®</sup> Forge, and to identify the active 2G, 4G, 5G and Wi-Fi (WLAN) bands by comparing the measured spectrum with the band allotment in India and with the information shown by a smartphone app.
 
 ## What you will learn
 
@@ -10,7 +10,7 @@ To scan the radio spectrum from 50 MHz to 3.8 GHz with the Deep Radio Source in 
 
 -   How a wide frequency range is covered by retuning the SDR in steps and joining the captures
 
--   How to control a Deep Radio Forge flowgraph from a Python script
+-   How to control a Deep Radio<sup>®</sup> Forge flowgraph from a Python script
 
 -   Which frequency bands are used for 2G, 4G and 5G in India
 
@@ -18,9 +18,9 @@ To scan the radio spectrum from 50 MHz to 3.8 GHz with the Deep Radio Source in 
 
 -   How to confirm the bands with a smartphone cell-information app
 
-**Hardware:** Deep Radio Transmitter unit (its SDR receives from 50 MHz to 6 GHz) with a wideband antenna. The Deep Radio Receiver covers only up to 1.76 GHz, so it can be used for the lower part of the scan only. **Software:** Deep Radio Forge with the **Deep Radio Source** block, Python 3 with NumPy and Matplotlib. **Optional:** an Android or iOS smartphone.
+**Hardware:** Deep Radio<sup>®</sup> Transmitter unit (its SDR receives from 50 MHz to 6 GHz) with a wideband antenna. The Deep Radio<sup>®</sup> Receiver covers only up to 1.76 GHz, so it can be used for the lower part of the scan only. **Software:** Deep Radio<sup>®</sup> Forge with the **Deep Radio<sup>®</sup> Source** block, Python 3 with NumPy and Matplotlib. **Optional:** an Android or iOS smartphone.
 
-## Part A: Live band viewing in Deep Radio Forge
+## Part A: Live band viewing in Deep Radio<sup>®</sup> Forge
 
 This first flowgraph shows a live spectrum and waterfall around any frequency from 50 MHz to 3.8 GHz. It is used to look at each band in detail.
 
@@ -29,19 +29,19 @@ This first flowgraph shows a live spectrum and waterfall around any frequency fr
 <figcaption>Figure 8.2: Flowgraph for live band viewing</figcaption>
 </figure>
 
-1.  Open Deep Radio Forge and create a new flowgraph. In the **Options** block, set **ID** to `band_viewer` and **Generate Options** to *QT GUI*.
+1.  Open Deep Radio<sup>®</sup> Forge and create a new flowgraph. In the **Options** block, set **ID** to `band_viewer` and **Generate Options** to *QT GUI*.
 
 2.  Add the variables as GUI controls: **samp_rate**: a **QT GUI Chooser** with the options 10e6, 20e6, 40e6 and 56e6 (default 20e6).
 
     **center_freq**: a **QT GUI Range** from 50e6 to 3.8e9, step 100e3, default 942.5e6. Its widget lets you drag the slider or type a value.
 
-    **gain**: a **QT GUI Range** from 0 to the maximum gain of the Deep Radio Source, default 30.
+    **gain**: a **QT GUI Range** from 0 to the maximum gain of the Deep Radio<sup>®</sup> Source, default 30.
 
-3.  Add the **Deep Radio Source** and set **Sample Rate** to `samp_rate`, **Center Frequency** to `center_freq` and **Gain** to `gain`.
+3.  Add the **Deep Radio<sup>®</sup> Source** and set **Sample Rate** to `samp_rate`, **Center Frequency** to `center_freq` and **Gain** to `gain`.
 
 4.  Add a **QT GUI Frequency Sink**: FFT Size 4096, Center Frequency `center_freq`, Bandwidth `samp_rate`, Average 0.2. Enable **Max Hold** in its control panel to keep the peaks visible.
 
-5.  Add a **QT GUI Waterfall Sink** with the same Center Frequency and Bandwidth. Connect the output of the Deep Radio Source to both sinks.
+5.  Add a **QT GUI Waterfall Sink** with the same Center Frequency and Bandwidth. Connect the output of the Deep Radio<sup>®</sup> Source to both sinks.
 
 6.  Run the flowgraph. Type each centre frequency from the table below, look at the spectrum and waterfall, and fill in the observation table. At 20 MS/s one view is 20 MHz wide; use 56 MS/s for the wide bands, and step through the 2300 MHz, 2500 MHz and n78 bands in several views.
 
@@ -64,7 +64,7 @@ This first flowgraph shows a live spectrum and waterfall around any frequency fr
 
 ## Part B: Automatic sweep from 50 MHz to 3.8 GHz
 
-The second flowgraph computes an averaged spectrum and makes it available to a Python script, which retunes the Deep Radio Source step by step and joins the results (Figure 8.3).
+The second flowgraph computes an averaged spectrum and makes it available to a Python script, which retunes the Deep Radio<sup>®</sup> Source step by step and joins the results (Figure 8.3).
 
 <figure markdown>
 ![Flowgraph spectrum_sweep.grc used by the sweep script](images/exp08-fig2.webp)
@@ -81,14 +81,14 @@ The second flowgraph computes an averaged spectrum and makes it available to a P
 
 | **Block**           | **Settings**                                                                     | **Purpose**                                              |
 |:--------------------|:---------------------------------------------------------------------------------|:---------------------------------------------------------|
-| Deep Radio Source   | Sample Rate `samp_rate`, Center Frequency `center_freq`, Gain `gain`             | Complex samples from the SDR                             |
+| Deep Radio<sup>®</sup> Source   | Sample Rate `samp_rate`, Center Frequency `center_freq`, Gain `gain`             | Complex samples from the SDR                             |
 | Stream to Vector    | Num Items `fft_len`                                                              | Groups the samples into blocks of N                      |
 | FFT                 | FFT Size `fft_len`, Forward, Window `window.blackmanharris(fft_len)`, Shift: Yes | Spectrum of each block, with 0 Hz in the middle          |
 | Complex to Mag\^2   | Vec Length `fft_len`                                                             | Power \|X(k)\|² of each bin                              |
 | Integrate           | Type float, Decimation `n_avg`, Vec Length `fft_len`                             | Adds n_avg spectra: one averaged spectrum per n_avg FFTs |
 | Probe Signal Vector | ID `probe`, Type float, Vec Length `fft_len`                                     | Holds the latest averaged spectrum for the script        |
 
-1.  Click **Generate** (not Run). Deep Radio Forge writes `spectrum_sweep_fg.py`, which contains a class `spectrum_sweep_fg`. For every variable, Deep Radio Forge also creates methods such as `set_center_freq()` and `get_fft_len()`; calling `set_center_freq()` retunes the Deep Radio Source exactly as moving the slider did in Part A.
+1.  Click **Generate** (not Run). Deep Radio<sup>®</sup> Forge writes `spectrum_sweep_fg.py`, which contains a class `spectrum_sweep_fg`. For every variable, Deep Radio<sup>®</sup> Forge also creates methods such as `set_center_freq()` and `get_fft_len()`; calling `set_center_freq()` retunes the Deep Radio<sup>®</sup> Source exactly as moving the slider did in Part A.
 
 2.  Save the sweep script below as `sweep_50M_3G8.py` in the same folder, and run it:
 
@@ -226,4 +226,4 @@ A smartphone always knows which cell, band and channel it is connected to. Cell-
 
 ## Conclusion
 
-The Deep Radio Source in Deep Radio Forge scanned the spectrum from 50 MHz to 3.8 GHz by retuning in steps of 0.8 *f*~s~ and joining the averaged captures. Comparing the occupied ranges with the Indian band allotment, and recognising the shapes of GSM, LTE and 5G NR signals, identified the active 2G, 4G and 5G bands. A smartphone cell-information app confirmed the bands and channels in use.
+The Deep Radio<sup>®</sup> Source in Deep Radio<sup>®</sup> Forge scanned the spectrum from 50 MHz to 3.8 GHz by retuning in steps of 0.8 *f*~s~ and joining the averaged captures. Comparing the occupied ranges with the Indian band allotment, and recognising the shapes of GSM, LTE and 5G NR signals, identified the active 2G, 4G and 5G bands. A smartphone cell-information app confirmed the bands and channels in use.

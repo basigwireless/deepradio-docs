@@ -2,7 +2,7 @@
 
 ## Aim
 
-To capture the noise of the Deep Radio Receiver with no signal present, and to verify the properties of the additive white Gaussian noise (AWGN) channel model: a Gaussian amplitude distribution, a flat power spectrum and an autocorrelation that is zero for every non-zero time offset.
+To capture the noise of the Deep Radio<sup>®</sup> Receiver with no signal present, and to verify the properties of the additive white Gaussian noise (AWGN) channel model: a Gaussian amplitude distribution, a flat power spectrum and an autocorrelation that is zero for every non-zero time offset.
 
 ## What you will learn
 
@@ -16,11 +16,11 @@ To capture the noise of the Deep Radio Receiver with no signal present, and to v
 
 -   Why the noise of a real receiver is close to, but not exactly, white
 
-**Hardware:** the Deep Radio Receiver. The antenna can be removed, or the receiver tuned to a frequency with no transmission, so that only the receiver’s own noise is captured. **Software:** Python 3 with NumPy and Matplotlib, and the `read_samples()` function from the Introduction.
+**Hardware:** the Deep Radio<sup>®</sup> Receiver. The antenna can be removed, or the receiver tuned to a frequency with no transmission, so that only the receiver’s own noise is captured. **Software:** Python 3 with NumPy and Matplotlib, and the `read_samples()` function from the Introduction.
 
 ## Procedure
 
-1.  On the Deep Radio Receiver, remove the antenna or choose a centre frequency with no transmission. The program uses 400 MHz with a receive gain of 0 dB. Check with GQRX ([Experiment 4](exp04-spectrum-analysis-using-gqrx.md)) that the band is empty if you are unsure.
+1.  On the Deep Radio<sup>®</sup> Receiver, remove the antenna or choose a centre frequency with no transmission. The program uses 400 MHz with a receive gain of 0 dB. Check with GQRX ([Experiment 4](exp04-spectrum-analysis-using-gqrx.md)) that the band is empty if you are unsure.
 
 2.  Save the program below as `awgn.py` in the same folder as the `read_samples()` function from the Introduction, and run it with `python3 awgn.py`. It captures the noise samples and saves four plots.
 
@@ -107,4 +107,4 @@ plt.close()
 
 ## Conclusion
 
-The noise captured by the Deep Radio Receiver with no signal present follows the AWGN model closely. Its amplitude has a Gaussian distribution, its power spectrum is nearly flat across the band, and its autocorrelation is zero for every non-zero delay. The departures from the ideal model (the filter roll-off at the band edges, the DC offset, the spurious tones and the coarse 8-bit levels) come from the receiver hardware, and they show where the AWGN model of a real receiver stops being exact.
+The noise captured by the Deep Radio<sup>®</sup> Receiver with no signal present follows the AWGN model closely. Its amplitude has a Gaussian distribution, its power spectrum is nearly flat across the band, and its autocorrelation is zero for every non-zero delay. The departures from the ideal model (the filter roll-off at the band edges, the DC offset, the spurious tones and the coarse 8-bit levels) come from the receiver hardware, and they show where the AWGN model of a real receiver stops being exact.

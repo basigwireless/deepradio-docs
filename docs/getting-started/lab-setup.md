@@ -1,14 +1,14 @@
 # Lab Setup
 
-The Deep Radio Transmitter and the Deep Radio Receiver are two separate computers, each with its own SDR. A Wi-Fi router connects them to a small local network, so files such as recordings, trained models and flowgraphs can be copied between them, and either unit can be operated remotely from a laptop. This chapter describes the network, explains how to log in with SSH, and gives step-by-step instructions for transferring files with FileZilla.
+The Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver are two separate computers, each with its own SDR. A Wi-Fi router connects them to a small local network, so files such as recordings, trained models and flowgraphs can be copied between them, and either unit can be operated remotely from a laptop. This chapter describes the network, explains how to log in with SSH, and gives step-by-step instructions for transferring files with FileZilla.
 
 ## Network overview
 
-Figure L.1 shows the set-up. The router creates the Wi-Fi network *Deep Radio*. The transmitter and the receiver each connect to it through a USB Wi-Fi dongle and always use the same (static) IP address, so they can always be found at the same address. A laptop can join the same network to control both units. The Wi-Fi network is only used for control and file transfer; the experiments themselves use the separate over-the-air RF link between the two SDRs.
+Figure L.1 shows the set-up. The router creates the Wi-Fi network *Deep Radio<sup>®</sup>*. The transmitter and the receiver each connect to it through a USB Wi-Fi dongle and always use the same (static) IP address, so they can always be found at the same address. A laptop can join the same network to control both units. The Wi-Fi network is only used for control and file transfer; the experiments themselves use the separate over-the-air RF link between the two SDRs.
 
 <figure markdown>
-![Deep Radio lab network](images/lab-fig1.webp)
-<figcaption>Figure L.1: Deep Radio lab network</figcaption>
+![Deep Radio® lab network](images/lab-fig1.webp)
+<figcaption>Figure L.1: Deep Radio<sup>®</sup> lab network</figcaption>
 </figure>
 
 **Network settings and login details**
@@ -17,8 +17,8 @@ Figure L.1 shows the set-up. The router creates the Wi-Fi network *Deep Radio*. 
 |:-----------------------|:-------------------------|:-------------------|:-------------|:------------------------------------------|
 | Wi-Fi router           | `192.168.0.1`            | –                  | see manual  | Admin page at http://192.168.0.1          |
 | Wi-Fi network          | –                        | SSID: `Deep Radio` | see manual  | Joined by both units and by laptops       |
-| Deep Radio Transmitter | `192.168.0.150` (static) | `deepradio`        | see manual  | SSH and FileZilla installed               |
-| Deep Radio Receiver    | `192.168.0.160` (static) | `deepradio`        | see manual  | Receiver SDR; SSH and FileZilla installed |
+| Deep Radio<sup>®</sup> Transmitter | `192.168.0.150` (static) | `deepradio`        | see manual  | SSH and FileZilla installed               |
+| Deep Radio<sup>®</sup> Receiver    | `192.168.0.160` (static) | `deepradio`        | see manual  | Receiver SDR; SSH and FileZilla installed |
 | Laptop (optional)      | automatic (DHCP)         | –                  | –            | Needs an SSH client and FileZilla         |
 
 Both units run an SSH server, which allows remote login and secure file transfer (SFTP) on port 22, and both have the FileZilla client installed.
@@ -29,9 +29,9 @@ Both units run an SSH server, which allows remote login and secure file transfer
 
 1.  Switch on the router and wait about a minute for the Wi-Fi network to appear.
 
-2.  Switch on the transmitter and the receiver. They join the *Deep Radio* network automatically when they start.
+2.  Switch on the transmitter and the receiver. They join the *Deep Radio<sup>®</sup>* network automatically when they start.
 
-3.  To use a laptop, connect it to the Wi-Fi network **Deep Radio** with the Wi-Fi password given in the printed manual. The router gives it an address automatically.
+3.  To use a laptop, connect it to the Wi-Fi network **Deep Radio<sup>®</sup>** with the Wi-Fi password given in the printed manual. The router gives it an address automatically.
 
 4.  Check that each unit can be reached. On Linux or macOS open a terminal, and on Windows open Command Prompt or PowerShell, and type:
 
@@ -71,7 +71,7 @@ SSH (Secure Shell) opens a terminal on a remote computer over the network. All c
 
 6.  Type `exit` to close the connection.
 
-Programs with windows, such as Deep Radio Forge, need a graphical connection. On Linux, connect with `ssh -X deepradio@192.168.0.150` and start the program from that terminal; its window then opens on the laptop. For regular work with graphical tools, it is simpler to sit at the unit itself.
+Programs with windows, such as Deep Radio<sup>®</sup> Forge, need a graphical connection. On Linux, connect with `ssh -X deepradio@192.168.0.150` and start the program from that terminal; its window then opens on the laptop. For regular work with graphical tools, it is simpler to sit at the unit itself.
 
 Single files can also be copied from the command line with `scp`. For example, to copy a recording from the receiver to the transmitter, run on the receiver:
 
@@ -132,13 +132,13 @@ FileZilla is a graphical file-transfer program. It shows the files on the local 
 
 Instead of typing the details each time, save both units once in the Site Manager:
 
-1.  Click **File › Site Manager** and then **New site**. Name it *Deep Radio Transmitter*.
+1.  Click **File › Site Manager** and then **New site**. Name it *Deep Radio<sup>®</sup> Transmitter*.
 
 2.  Set **Protocol** to *SFTP – SSH File Transfer Protocol*, **Host** to `192.168.0.150` and **Port** to `22`.
 
 3.  Set **Logon Type** to *Normal*, **User** to `deepradio` and **Password** to the unit password.
 
-4.  Click **New site** again and add *Deep Radio Receiver* with the host `192.168.0.160` and the same settings.
+4.  Click **New site** again and add *Deep Radio<sup>®</sup> Receiver* with the host `192.168.0.160` and the same settings.
 
 5.  Click **OK** to save. From then on, open the Site Manager, choose a unit and click **Connect**.
 
@@ -162,7 +162,7 @@ Captures recorded on the receiver (for example in Experiments 6, 10 or 12) are o
 
 | **Problem**                                              | **What to check**                                                                                                                                                                               |
 |:---------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `ping` gets no reply                                     | Is the computer connected to the ‘Deep Radio’ Wi-Fi network? Is the Wi-Fi dongle plugged in to the unit? Is the router switched on? Check the unit’s address with `hostname -I`.                |
+| `ping` gets no reply                                     | Is the computer connected to the ‘Deep Radio<sup>®</sup>’ Wi-Fi network? Is the Wi-Fi dongle plugged in to the unit? Is the router switched on? Check the unit’s address with `hostname -I`.                |
 | `Connection refused` (SSH or FileZilla)                  | The SSH server is not running on the unit. On the unit, run `sudo systemctl start ssh` (and `sudo systemctl enable ssh` to start it automatically).                                             |
 | FileZilla: ‘Connection timed out’ or ‘could not connect’ | Use the `sftp://` prefix or choose SFTP in the Site Manager, and port 22. Check the IP address and that `ping` works.                                                                           |
 | ‘Authentication failed’ or ‘Permission denied’           | Check the username (`deepradio`, lower case) and the unit password. Passwords are case-sensitive.                                                                                                        |

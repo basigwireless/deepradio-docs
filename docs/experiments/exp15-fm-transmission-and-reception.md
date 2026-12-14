@@ -2,9 +2,9 @@
 
 ## Aim
 
-To frequency-modulate an audio file in Deep Radio Forge and transmit it with the Deep Radio Transmitter, and to receive and demodulate it both with GQRX and with a Deep Radio Forge receiver using the Deep Radio Receiver.
+To frequency-modulate an audio file in Deep Radio<sup>®</sup> Forge and transmit it with the Deep Radio<sup>®</sup> Transmitter, and to receive and demodulate it both with GQRX and with a Deep Radio<sup>®</sup> Forge receiver using the Deep Radio<sup>®</sup> Receiver.
 
-**Hardware:** Deep Radio Transmitter and Deep Radio Receiver. **Software:** Deep Radio Forge, GQRX.
+**Hardware:** Deep Radio<sup>®</sup> Transmitter and Deep Radio<sup>®</sup> Receiver. **Software:** Deep Radio<sup>®</sup> Forge, GQRX.
 
 ## Procedure
 
@@ -12,11 +12,11 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 
 1.  Open **Files** and go to the Documents-CRL folder.
 
-2.  Open `FM_Tx.grc` with Deep Radio Forge (Figure 15.1).
+2.  Open `FM_Tx.grc` with Deep Radio<sup>®</sup> Forge (Figure 15.1).
 
 3.  Double-click the **Wav File Source** block, select the audio file to transmit and set **Repeat** as required (Figure 15.2). Use a mono WAV file sampled at 48 kHz; see the notes below.
 
-4.  Double-click the **Deep Radio Sink** block and set the **Center Freq** to the frequency you will use (98.3 MHz in the saved flowgraph) and a low transmit gain. Read the note on choosing the frequency first.
+4.  Double-click the **Deep Radio<sup>®</sup> Sink** block and set the **Center Freq** to the frequency you will use (98.3 MHz in the saved flowgraph) and a low transmit gain. Read the note on choosing the frequency first.
 
 5.  Run the flowgraph. The QT GUI Sink shows the spectrum, waterfall, time signal and constellation of the transmitted signal.
 
@@ -39,7 +39,7 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 | Low Pass Filter    | Decimation 6, sample rate 50k, cut-off 20 kHz            | Limits the audio bandwidth and divides the rate by 6      | kS/s            |
 | WBFM Transmit      | Audio 48k, quadrature 96k, τ 75 µs, max deviation 50 kHz | Pre-emphasis and FM modulation; doubles the rate          | kS/s            |
 | Rational Resampler | Interpolation 10000, decimation 20                       | Raises the rate by 500 to the SDR rate                    | MS/s            |
-| Deep Radio Sink    | 8 MS/s, 98.3 MHz                                         | Transmits the signal                                      | MS/s            |
+| Deep Radio<sup>®</sup> Sink    | 8 MS/s, 98.3 MHz                                         | Transmits the signal                                      | MS/s            |
 | QT GUI Sink        | Bandwidth 8 MHz                                          | Displays the transmitted signal                           | MS/s            |
 
 ### Part B: FM reception with GQRX
@@ -55,9 +55,9 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 <figcaption>Figure 15.3: GQRX tuned to the FM signal</figcaption>
 </figure>
 
-### Part C: FM reception with Deep Radio Forge
+### Part C: FM reception with Deep Radio<sup>®</sup> Forge
 
-1.  Open `FM_RX_WiGuy.grc` with Deep Radio Forge (Figure 15.4).
+1.  Open `FM_RX_WiGuy.grc` with Deep Radio<sup>®</sup> Forge (Figure 15.4).
 
 2.  Double-click the **osmocom Source** block and set **Ch0: Frequency** to the transmitting frequency. (The saved flowgraph uses 700 MHz, so it must be changed to match the transmitter.) Adjust the RF, IF and BB gains if the signal is weak or overloads.
 
@@ -86,8 +86,8 @@ To frequency-modulate an audio file in Deep Radio Forge and transmit it with the
 
 3.  **Corrected settings.** Apply the recommended transmitter settings from the notes and compare the bandwidth and audio quality before and after.
 
-4.  **Two receivers.** Compare the audio received with GQRX and with the Deep Radio Forge receiver.
+4.  **Two receivers.** Compare the audio received with GQRX and with the Deep Radio<sup>®</sup> Forge receiver.
 
 ## Description
 
-This experiment builds a complete FM link. In Deep Radio Forge, an audio file is filtered, pre-emphasised, frequency-modulated, resampled to 8 MS/s and transmitted by the Deep Radio Transmitter. The signal is received with the Deep Radio Receiver and demodulated both by GQRX and by a Deep Radio Forge receiver that filters one channel, demodulates it, applies de-emphasis and resamples the audio for the sound card.
+This experiment builds a complete FM link. In Deep Radio<sup>®</sup> Forge, an audio file is filtered, pre-emphasised, frequency-modulated, resampled to 8 MS/s and transmitted by the Deep Radio<sup>®</sup> Transmitter. The signal is received with the Deep Radio<sup>®</sup> Receiver and demodulated both by GQRX and by a Deep Radio<sup>®</sup> Forge receiver that filters one channel, demodulates it, applies de-emphasis and resamples the audio for the sound card.

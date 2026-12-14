@@ -2,7 +2,7 @@
 
 ## Aim
 
-To transmit single BPSK symbols with a chosen pulse shape from the Deep Radio Transmitter, receive them with the Deep Radio Source, and detect each bit with a matched filter, a pilot-based phase reference and a sign decision, observing how the choice of receive filter affects the signal-to-noise ratio at the sampling instant.
+To transmit single BPSK symbols with a chosen pulse shape from the Deep Radio<sup>®</sup> Transmitter, receive them with the Deep Radio<sup>®</sup> Source, and detect each bit with a matched filter, a pilot-based phase reference and a sign decision, observing how the choice of receive filter affects the signal-to-noise ratio at the sampling instant.
 
 ## What you will learn
 
@@ -18,7 +18,7 @@ To transmit single BPSK symbols with a chosen pulse shape from the Deep Radio Tr
 
 -   How to measure and correct the frequency offset between the transmitter and the receiver
 
-**Hardware:** the Deep Radio Transmitter and a receiving SDR (the Deep Radio Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio Forge with the Deep Radio blocks, and the two flowgraphs `BPSK_MF_TX.grc` and `BPSK_MF_RX.grc`. Both use a shared Python Module block, `bpsk_pulses`, which defines the pulse shapes and the receive filters.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** Deep Radio<sup>®</sup> Forge with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `BPSK_MF_TX.grc` and `BPSK_MF_RX.grc`. Both use a shared Python Module block, `bpsk_pulses`, which defines the pulse shapes and the receive filters.
 
 ## Procedure
 

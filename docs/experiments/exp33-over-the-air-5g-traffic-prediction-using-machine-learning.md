@@ -2,9 +2,9 @@
 
 ## Aim
 
-To monitor RF spectrum activity with the Deep Radio Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model.
+To monitor RF spectrum activity with the Deep Radio<sup>®</sup> Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model.
 
-**Hardware:** the Deep Radio Transmitter
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter
 
 ## Procedure
 
@@ -123,6 +123,6 @@ To monitor RF spectrum activity with the Deep Radio Transmitter, build a spectru
 
 ## Description
 
-This experiment combines SDR-based spectrum monitoring with machine learning classification. The Spectrum Activity Analyzer monitors the selected bands with the Deep Radio Transmitter and records spectrum occupancy to a CSV file, which forms the dataset.
+This experiment combines SDR-based spectrum monitoring with machine learning classification. The Spectrum Activity Analyzer monitors the selected bands with the Deep Radio<sup>®</sup> Transmitter and records spectrum occupancy to a CSV file, which forms the dataset.
 
 The classifier extracts statistical features (mean, standard deviation, trend, maximum, minimum and activity ratio) and trains a Random Forest model to identify wireless usage scenarios from the observed spectrum behaviour.

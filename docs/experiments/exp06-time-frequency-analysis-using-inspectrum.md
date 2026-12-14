@@ -4,7 +4,7 @@
 
 To display recorded IQ signals as spectrograms with Inspectrum, to understand the trade-off between time and frequency resolution, and to measure the bandwidth, duration and symbol rate of real signals.
 
-**Hardware:** Deep Radio Receiver (to make recordings). **Software:** Inspectrum, `rx_sdr` (optional).
+**Hardware:** Deep Radio<sup>®</sup> Receiver (to make recordings). **Software:** Inspectrum, `rx_sdr` (optional).
 
 ## Procedure
 
@@ -78,7 +78,7 @@ Use any of these sources, and note the centre frequency and sample rate:
 
 4.  **5G NR frame.** Open a file from [Experiment 28](exp28-5g-signal-generation-and-transmission.md) with the correct sample rate. Identify the PSS, SSS, PDCCH and PDSCH and check their positions against the configuration.
 
-5.  **Symbol rate.** Record the BPSK or QPSK signal transmitted by the Deep Radio at 810 MHz. Add an amplitude or phase plot and use the cursors to measure the symbol rate.
+5.  **Symbol rate.** Record the BPSK or QPSK signal transmitted by the Deep Radio<sup>®</sup> at 810 MHz. Add an amplitude or phase plot and use the cursors to measure the symbol rate.
 
 **Observations**
 
