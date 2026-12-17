@@ -25,6 +25,7 @@ See [Editions](editions.md) for the differences between **Deep Radio<sup>®</sup
 
 ## Next Steps
 
-1. Compare the two [editions](editions.md).
-2. Connect the two units and learn remote login and file transfer in [Lab Setup](lab-setup.md).
-3. Try the [experiments](../experiments/index.md), starting with [Experiment 1: Your First Flowgraph](../experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md), and read the [Introduction](introduction.md) first.
+1. Read the [Introduction to Deep Radio<sup>®</sup>](introduction.md) and the [Introduction to YESDR Studio](yesdr-studio.md).
+2. Compare the two [editions](editions.md).
+3. Connect the two units and learn remote login and file transfer in [Lab Setup](lab-setup.md).
+4. Try the [experiments](../experiments/index.md), starting with [Experiment 1: Your First Flowgraph](../experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md).
