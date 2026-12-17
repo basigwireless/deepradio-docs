@@ -68,4 +68,4 @@ The platform supports the following kinds of experiment:
 
 - Integration with the YESDR framework ([yesdr-standard.org](https://yesdr-standard.org))
 
-The experiments run in **YESDR Studio**, the lab software installed on both units, together with GQRX, Inspectrum and Python scripts where an experiment names them. Start YESDR Studio from the applications menu or with `yesdr-studio` in a terminal. The [Experiments](../experiments/index.md) page lists all 57 experiments of the book by part.
+The experiments run in **YESDR Studio**, the lab software installed on both units: see [Introduction to YESDR Studio](yesdr-studio.md). The [Experiments](../experiments/index.md) page lists all 57 experiments of the book by part.
