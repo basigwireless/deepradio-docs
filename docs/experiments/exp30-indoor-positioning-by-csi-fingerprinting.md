@@ -19,17 +19,17 @@ To locate a receiver indoors, where satellite positioning does not reach, from t
 
 -   How people moving in a room spoil fingerprints recorded when it was empty
 
-**Hardware:** the Deep Radio<sup>®</sup> Receiver (RTL-SDR) and one to four transmitters as anchors (HackRF, or the transmitters of neighbouring benches), placed near the corners of a room; or nothing for the simulation. **Software:** YESDR Studio with the flowgraphs `POS_TX.grc`, `POS_RX.grc` and `POS_SIM.grc`, and the script `positioning.py`. Use only 865–867 MHz and a low TX gain.
+**Hardware:** the Deep Radio<sup>®</sup> Receiver and one to four transmitters as anchors (or the transmitters of neighbouring benches), placed near the corners of a room; or nothing for the simulation. **Software:** YESDR Studio with the flowgraphs `POS_TX.grc`, `POS_RX.grc` and `POS_SIM.grc`, and the script `positioning.py`. Use only 865–867 MHz and a low TX gain.
 
 ## The flowgraphs
 
 ### Anchor: POS_TX
 
-The **Positioning Anchor (Sounder)**, an Embedded Python block, repeats the 512 samples of the sounder of the chosen **Anchor number** at 2 MS/s into the **Deep Radio<sup>®</sup> Sink** (HackRF). Run one copy on every transmitter, each with its own number, at the same centre frequency.
+The **Positioning Anchor (Sounder)**, an Embedded Python block, repeats the 512 samples of the sounder of the chosen **Anchor number** at 2 MS/s into the **Deep Radio<sup>®</sup> Sink**. Run one copy on every transmitter, each with its own number, at the same centre frequency.
 
 ### Receiver: POS_RX
 
-**Deep Radio<sup>®</sup> Source** (RTL-SDR, 1.92 MS/s) and a **Rational Resampler** (25/24, to 2 MS/s) feed the **CSI Fingerprint Locator**, an Embedded Python block. Every 0.13 s it measures a fingerprint (Equation 30.2) and then, depending on the **Mode**:
+**Deep Radio<sup>®</sup> Source** (1.92 MS/s) and a **Rational Resampler** (25/24, to 2 MS/s) feed the **CSI Fingerprint Locator**, an Embedded Python block. Every 0.13 s it measures a fingerprint (Equation 30.2) and then, depending on the **Mode**:
 
 -   **Record fingerprints here:** adds the fingerprint, with the place **This spot: x, y** in metres, as a line of the CSV file named in **Fingerprint file**;
 
@@ -59,8 +59,8 @@ The **Positioning Room Simulator** replaces the radios: an 8 m × 6 m room (Figu
 
 | **Flowgraph, file or control**       | **What it does**                                                                         |
 |:-------------------------------------|:-----------------------------------------------------------------------------------------|
-| `POS_TX.grc`                         | Sounder of one anchor, Deep Radio<sup>®</sup> Sink (HackRF), spectrum, status                        |
-| `POS_RX.grc`                         | RTL-SDR, Rational Resampler, CSI Fingerprint Locator, fingerprint, map, status, location |
+| `POS_TX.grc`                         | Sounder of one anchor, Deep Radio<sup>®</sup> Sink, spectrum, status                        |
+| `POS_RX.grc`                         | Deep Radio<sup>®</sup> Receiver, Rational Resampler, CSI Fingerprint Locator, fingerprint, map, status, location |
 | `POS_SIM.grc`                        | Room simulator and the same locator; no radios                                           |
 | `positioning.py`                     | Evaluation of a fingerprint file; the simulation study                                   |
 | Anchor number                        | Slot and code of this transmitter (1–4); every anchor its own                            |
@@ -86,7 +86,7 @@ The **Positioning Room Simulator** replaces the radios: an 8 m × 6 m room (Figu
 
 ### Part B: With the radios
 
-1.  Place the anchors near the corners of the room, 1–2 m high, each running `POS_TX.grc` with its own number at 866 MHz and a low gain. Run `POS_RX.grc` on a laptop with the RTL-SDR. All anchors should be heard (the status shows their levels and frequency offsets); fix the RX gain so that the strongest stays below overload.
+1.  Place the anchors near the corners of the room, 1–2 m high, each running `POS_TX.grc` with its own number at 866 MHz and a low gain. Run `POS_RX.grc` on a laptop with the Deep Radio<sup>®</sup> Receiver. All anchors should be heard (the status shows their levels and frequency offsets); fix the RX gain so that the strongest stays below overload.
 
 2.  Mark 9–16 spots on the floor 1 m apart with tape and measure their x, y. At every spot: put the receiver on the mark (always the same way round), enter x, y, record for 5 s (about 40 fingerprints), stop.
 

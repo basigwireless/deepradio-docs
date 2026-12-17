@@ -21,7 +21,7 @@ To transmit single rectangular pulses and pairs of pulses sent one after the oth
 
 -   How the pulse width, the gap and the channel together set the fastest rate at which pulses can be sent
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and SciPy, and the flowgraphs `PULSE_TX.grc` and `PULSE_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Pulse Pattern Generator** at the transmitter and the **Pulse Timing Analyzer** at the receiver. This experiment looks at one or two pulses at a time; [Experiment 16](exp16-pulse-shaping-and-eye-diagrams.md) continues with long streams of symbols, pulse shaping and eye diagrams.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and SciPy, and the flowgraphs `PULSE_TX.grc` and `PULSE_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Pulse Pattern Generator** at the transmitter and the **Pulse Timing Analyzer** at the receiver. This experiment looks at one or two pulses at a time; [Experiment 16](exp16-pulse-shaping-and-eye-diagrams.md) continues with long streams of symbols, pulse shaping and eye diagrams.
 
 ## The flowgraphs
 

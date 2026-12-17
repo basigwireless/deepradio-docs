@@ -255,7 +255,7 @@ In this method the whole workflow runs in YESDR Studio, with no separate scripts
 | IV\. Predict in real time | `MODCLS_PREDICT.grc` | Deep Radio<sup>®</sup> Source → Frequency Xlating FIR Filter → Rational Resampler → CNN Predictor     | Live class, confidence and probabilities                      |
 | No radios                 | `MODCLS_SIM.grc`     | Modulation Generator → Throttle → Rotator → + Noise → Dataset Collector and CNN Predictor | Stages I and IV with simulated signals                        |
 
-**Required hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (an RTL-SDR, the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. `MODCLS_CHECK`, `MODCLS_TRAIN` and `MODCLS_SIM` need no radio.
+**Required hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Receiver, the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. `MODCLS_CHECK`, `MODCLS_TRAIN` and `MODCLS_SIM` need no radio.
 
 **Required software:** YESDR Studio, and in the same Python: TensorFlow (Keras), scikit-learn, SciPy and Matplotlib:
 
@@ -291,7 +291,7 @@ $$x[n] = \sum _{k} a_{k} p[n - kN],\qquad x_{\mathrm{FSK}}[n] = \exp ( j\varphi 
 
 1.  On the Deep Radio<sup>®</sup>, open `MODCLS_TX.grc` and run it: carrier 866 MHz, TX VGA gain about 30 dB, **Modulation** 2 BPSK.
 
-2.  On the receiver, open `MODCLS_COLLECT.grc` and run it at the same carrier. Set **RTL-SDR gain** so that the signal in the **Received band** display is 20–30 dB above the noise, at 0 Hz. If it is off centre, move **Fine tune** (in 100 Hz steps) until it is centred: the frequency offset that remains should be below about 500 Hz, because a rotating constellation is much harder to classify (see the results below). Note the Fine tune value and use it again in `MODCLS_PREDICT`.
+2.  On the receiver, open `MODCLS_COLLECT.grc` and run it at the same carrier. Set **Deep Radio<sup>®</sup> Receiver gain** so that the signal in the **Received band** display is 20–30 dB above the noise, at 0 Hz. If it is off centre, move **Fine tune** (in 100 Hz steps) until it is centred: the frequency offset that remains should be below about 500 Hz, because a rotating constellation is much harder to classify (see the results below). Note the Fine tune value and use it again in `MODCLS_PREDICT`.
 
 3.  Set **Modulation being transmitted** to the same class (2 BPSK) and **Record captures** to On. The status line counts the captures, for example `Recording BPSK: 212 / 500 captures (160 training, 52 testing)`; 500 captures take about 2 minutes.
 
@@ -310,7 +310,7 @@ $$x[n] = \sum _{k} a_{k} p[n - kN],\qquad x_{\mathrm{FSK}}[n] = \exp ( j\varphi 
 | output_dir          | ’.’                        | Folder in which training_data and testing_data are made (the folder of the flowgraph)            |
 | record              | Record captures            | Off: nothing is saved (use it while tuning); On: captures are saved                              |
 
-**How it works.** The receiver SDR runs at *f*~s~ = 1.92 MS/s and is tuned 250 kHz below the carrier, to keep its DC spike off the signal. (The SoapyRTLSDR driver accepts only certain rates, among them 1.92, 2.048 and 2.56 MS/s but not 2.4 MS/s; none of them divides by a whole number to 200 kS/s, so the rate is changed in two steps.) The **Frequency Xlating FIR Filter** shifts the carrier to 0 Hz, low-pass filters it (90 kHz) and keeps one sample in 8, giving 240 kS/s; the **Rational Resampler** then multiplies the rate by 5/6, giving the 200 kS/s of Equation (44.4) and of the other methods. A capture of 50,000 samples is therefore still 0.25 s of signal. The filter is the anti-aliasing filter of the decimation, and because the same chain is used in `MODCLS_PREDICT`, the network sees the same kind of samples in training and in use.
+**How it works.** The receiver SDR runs at *f*~s~ = 1.92 MS/s and is tuned 250 kHz below the carrier, to keep its DC spike off the signal. (The receiver's driver accepts only certain rates, among them 1.92, 2.048 and 2.56 MS/s but not 2.4 MS/s; none of them divides by a whole number to 200 kS/s, so the rate is changed in two steps.) The **Frequency Xlating FIR Filter** shifts the carrier to 0 Hz, low-pass filters it (90 kHz) and keeps one sample in 8, giving 240 kS/s; the **Rational Resampler** then multiplies the rate by 5/6, giving the 200 kS/s of Equation (44.4) and of the other methods. A capture of 50,000 samples is therefore still 0.25 s of signal. The filter is the anti-aliasing filter of the decimation, and because the same chain is used in `MODCLS_PREDICT`, the network sees the same kind of samples in training and in use.
 
 The **Dataset Collector** block cuts the samples into captures of 50,000. It rejects a capture that holds NaN or Inf values or only zeros, and sends each capture to the training or the testing folder at random, but so that exactly 375 of the 500 go to training. The files are written by a background thread, so the flow of samples never waits for the disk. Files already in the folders are counted, so a class can be collected in several runs; once a class has 500 files, nothing more is saved for it. The file format, `samples-<random id>.npy` with 50,000 complex64 samples, is the same as in Methods 1 and 2, so the datasets of all methods can be mixed.
 
@@ -424,7 +424,7 @@ These flowgraphs replace `embeddedPythonBlockDeepRadioSource/Processing/Train/Pr
 
 -   **Trainer start.** The trainer had no ports, so in some versions it never started; it now has outputs that drive the progress displays.
 
--   **Settings and paths.** The SoapyRTLSDR driver refuses 2.4 MS/s; the receiver now runs at 1.92 MS/s and resamples to 200 kS/s. The frequency plot used a wrong sample rate (32 kHz), the printed frequency was only a label, and folders were fixed to `/home/chandharlabs`. All paths are now relative to the flowgraph folder, and all rates are set in one place.
+-   **Settings and paths.** The receiver's driver refuses 2.4 MS/s; the receiver now runs at 1.92 MS/s and resamples to 200 kS/s. The frequency plot used a wrong sample rate (32 kHz), the printed frequency was only a label, and folders were fixed to `/home/chandharlabs`. All paths are now relative to the flowgraph folder, and all rates are set in one place.
 
 #### Results in simulation
 

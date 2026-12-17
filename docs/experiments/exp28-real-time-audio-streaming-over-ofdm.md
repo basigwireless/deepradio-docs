@@ -19,7 +19,7 @@ To send sound, from a test tone, a microphone or a sound file, over the OFDM pac
 
 -   How a receiver hides a lost packet, and why two sound cards never run at exactly the same speed
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR) with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator; a microphone on the transmitting PC and a loudspeaker or headphones on the receiving PC. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, alsa-utils (`arecord` and `aplay`) on both PCs, FFmpeg on the transmitting PC for sound files other than 16-bit WAV, and the flowgraphs `AUDIO_TX.grc` and `AUDIO_RX.grc`. The OFDM packet is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md) (220 bytes, one slot every 1 ms); do [Experiment 26](exp26-live-video-streaming-over-ofdm.md) first.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator; a microphone on the transmitting PC and a loudspeaker or headphones on the receiving PC. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, alsa-utils (`arecord` and `aplay`) on both PCs, FFmpeg on the transmitting PC for sound files other than 16-bit WAV, and the flowgraphs `AUDIO_TX.grc` and `AUDIO_RX.grc`. The OFDM packet is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md) (220 bytes, one slot every 1 ms); do [Experiment 26](exp26-live-video-streaming-over-ofdm.md) first.
 
 ## The flowgraphs
 
@@ -48,18 +48,18 @@ with self._lock:
 
 ### Receiver: AUDIO_RX
 
-The front end is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md): the **Deep Radio<sup>®</sup> Source** (RTL-SDR, 1.92 MS/s), a **DC Blocker**, a **Multiply** by a tone at −(Coarse frequency correction), a **Rational Resampler** 25/24 to 2 MS/s and an **Add** of noise of adjustable amplitude. The **OFDM Sound Receiver** finds and decodes the packets exactly as the video receiver does, decodes the sound of each good packet and puts it into the jitter buffer, which a thread empties into `aplay` at the speed of the clock. The constellation, \|*H*(*k*)\| and the spectrum are shown as in [Experiment 26](exp26-live-video-streaming-over-ofdm.md). The **Received** box shows the quality, packets per second, the share of lost packets (filled in), the buffer, good packets and CRC errors, the frequency offset and the SNR. With **Record received sound** On, the sound of every good packet is written to `received_sound_<date>_<time>.wav`.
+The front end is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md): the **Deep Radio<sup>®</sup> Source** (1.92 MS/s), a **DC Blocker**, a **Multiply** by a tone at −(Coarse frequency correction), a **Rational Resampler** 25/24 to 2 MS/s and an **Add** of noise of adjustable amplitude. The **OFDM Sound Receiver** finds and decodes the packets exactly as the video receiver does, decodes the sound of each good packet and puts it into the jitter buffer, which a thread empties into `aplay` at the speed of the clock. The constellation, \|*H*(*k*)\| and the spectrum are shown as in [Experiment 26](exp26-live-video-streaming-over-ofdm.md). The **Received** box shows the quality, packets per second, the share of lost packets (filled in), the buffer, good packets and CRC errors, the frequency offset and the SNR. With **Record received sound** On, the sound of every good packet is written to `received_sound_<date>_<time>.wav`.
 
 **Table 28.3: Flowgraphs and controls**
 
 | **Flowgraph or control**                                                | **What it does**                                                                                        |
 |:------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|
-| `AUDIO_TX.grc`                                                          | OFDM Sound Sender, Deep Radio<sup>®</sup> Sink (HackRF), transmitted spectrum                                       |
+| `AUDIO_TX.grc`                                                          | OFDM Sound Sender, Deep Radio<sup>®</sup> Sink, transmitted spectrum                                       |
 | Sound                                                                   | Test tone, microphone or sound file (Table 28.2); press Enter                                           |
 | Sound quality                                                           | 8, 16 or 32 kHz ADPCM, or 48 kHz PCM (Table 28.1)                                                       |
 | Volume                                                                  | 0–4; keep the peak below 100 %                                                                          |
 | Transmit                                                                | On, or Off to pause                                                                                     |
-| `AUDIO_RX.grc`                                                          | RTL-SDR front end of [Experiment 26](exp26-live-video-streaming-over-ofdm.md), OFDM Sound Receiver, constellation, \|*H*(*k*)\|, received spectrum |
+| `AUDIO_RX.grc`                                                          | Deep Radio<sup>®</sup> Receiver front end of [Experiment 26](exp26-live-video-streaming-over-ofdm.md), OFDM Sound Receiver, constellation, \|*H*(*k*)\|, received spectrum |
 | Coarse frequency correction, Detection threshold, Added noise amplitude | As in [Experiment 26](exp26-live-video-streaming-over-ofdm.md)                                                                                     |
 | Speaker                                                                 | On, or Off                                                                                              |
 | Record received sound                                                   | Off, or On: save the received sound to a .wav file                                                      |

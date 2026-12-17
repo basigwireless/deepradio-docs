@@ -19,17 +19,17 @@ To build a direct-sequence code-division multiple-access (CDMA) downlink, in whi
 
 -   How much a narrowband jammer can be suppressed: the processing gain
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR) with antennas, or a cable with a 30–40 dB attenuator; or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `CDMA_TX.grc`, `CDMA_RX.grc` and `CDMA_SIM.grc`. Use only 865–867 MHz and a low TX gain.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver with antennas, or a cable with a 30–40 dB attenuator; or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `CDMA_TX.grc`, `CDMA_RX.grc` and `CDMA_SIM.grc`. Use only 865–867 MHz and a low TX gain.
 
 ## The flowgraphs
 
 ### Base station: CDMA_TX
 
-The **CDMA Base Station**, an Embedded Python block, builds each 16.4 ms frame: the pilot plus every user whose power (**User k power**, relative to the pilot; −40 dB = off) is on, each with 64 bits from its text (**Text of user k**); multiplies by the scrambling code; shapes with a root-raised cosine; and shifts the band by the **CDMA band centre** (default +300 kHz). The **Codes** chooser selects Walsh or random PN codes. A **Deep Radio<sup>®</sup> Sink** (HackRF, 2 MS/s) and a spectrum display follow: the spectrum is 340 kHz wide whatever the number of users.
+The **CDMA Base Station**, an Embedded Python block, builds each 16.4 ms frame: the pilot plus every user whose power (**User k power**, relative to the pilot; −40 dB = off) is on, each with 64 bits from its text (**Text of user k**); multiplies by the scrambling code; shapes with a root-raised cosine; and shifts the band by the **CDMA band centre** (default +300 kHz). The **Codes** chooser selects Walsh or random PN codes. A **Deep Radio<sup>®</sup> Sink** (2 MS/s) and a spectrum display follow: the spectrum is 340 kHz wide whatever the number of users.
 
 ### Receiver: CDMA_RX
 
-**Deep Radio<sup>®</sup> Source** (RTL-SDR, 1.92 MS/s), a **Frequency Xlating FIR Filter** (the band centre plus the **Coarse frequency correction** to 0 Hz, decimation by 2) and a **Rational Resampler** (25/24, to 1 MS/s) feed the **CDMA Receiver**, an Embedded Python block. It applies a matched filter, acquires the pilot (in a background thread, about 0.2 s per attempt, ±12 kHz), then decodes every frame: timing, frequency, paths and RAKE (**Paths**), despreading of all four users with the selected **Codes**, channel estimate from the pilot over 9 symbols, decisions and CRC-8. The displays show:
+**Deep Radio<sup>®</sup> Source** (1.92 MS/s), a **Frequency Xlating FIR Filter** (the band centre plus the **Coarse frequency correction** to 0 Hz, decimation by 2) and a **Rational Resampler** (25/24, to 1 MS/s) feed the **CDMA Receiver**, an Embedded Python block. It applies a matched filter, acquires the pilot (in a background thread, about 0.2 s per attempt, ±12 kHz), then decodes every frame: timing, frequency, paths and RAKE (**Paths**), despreading of all four users with the selected **Codes**, channel estimate from the pilot over 9 symbols, decisions and CRC-8. The displays show:
 
 -   the despread symbols of the **User shown** (a constellation; the pilot has amplitude 1);
 
@@ -59,8 +59,8 @@ The base station block, a channel of standard blocks and the receiver block: an 
 
 | **Flowgraph or control**                  | **What it does**                                                                                                                        |
 |:------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
-| `CDMA_TX.grc`                             | CDMA Base Station, Deep Radio<sup>®</sup> Sink (HackRF), spectrum, status                                                                           |
-| `CDMA_RX.grc`                             | RTL-SDR, Frequency Xlating FIR Filter, Rational Resampler, CDMA Receiver, constellation, Walsh energies, pilot correlation, SINR, texts |
+| `CDMA_TX.grc`                             | CDMA Base Station, Deep Radio<sup>®</sup> Sink, spectrum, status                                                                           |
+| `CDMA_RX.grc`                             | Deep Radio<sup>®</sup> Receiver, Frequency Xlating FIR Filter, Rational Resampler, CDMA Receiver, constellation, Walsh energies, pilot correlation, SINR, texts |
 | `CDMA_SIM.grc`                            | Base station, channel (echo, frequency offset, jammer, noise), receiver; no radios                                                      |
 | Codes                                     | Walsh-Hadamard (orthogonal) or random PN; the same at both ends                                                                         |
 | User k power                              | Amplitude of user k relative to the pilot, in dB; −40 dB switches the user off                                                          |

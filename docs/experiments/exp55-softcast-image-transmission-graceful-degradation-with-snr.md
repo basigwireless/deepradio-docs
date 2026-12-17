@@ -17,7 +17,7 @@ To send an image over the OFDM link in two ways and compare them as the SNR chan
 
 -   How the receiver estimates the coefficients with an MMSE estimator, and how PSNR measures image quality
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR); 865–867 MHz at low power or a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with `SEM1_SoftCast_TX.grc` and `SEM1_SoftCast_RX.grc`; the images open in separate windows. Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md), [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) and [47](exp47-deep-learning-ofdm-receiver.md) (OFDM) first.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver; 865–867 MHz at low power or a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with `SEM1_SoftCast_TX.grc` and `SEM1_SoftCast_RX.grc`; the images open in separate windows. Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md), [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) and [47](exp47-deep-learning-ofdm-receiver.md) (OFDM) first.
 
 ## The flowgraphs
 

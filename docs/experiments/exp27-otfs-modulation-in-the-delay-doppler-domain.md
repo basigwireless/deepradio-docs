@@ -19,7 +19,7 @@ To transmit coded data with OTFS (orthogonal time frequency space modulation), w
 
 -   Where a simple OTFS receiver reaches its limits
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR), over the air at 865–867 MHz at low power or through a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with `OTFS_TX_coded.grc` and `OTFS_RX_coded.grc`; [Experiment 20](exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md) (channel codes) and Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md), [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) and [47](exp47-deep-learning-ofdm-receiver.md) (OFDM) first.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver, over the air at 865–867 MHz at low power or through a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with `OTFS_TX_coded.grc` and `OTFS_RX_coded.grc`; [Experiment 20](exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md) (channel codes) and Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md), [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) and [47](exp47-deep-learning-ofdm-receiver.md) (OFDM) first.
 
 ## The flowgraphs
 
@@ -27,12 +27,12 @@ To transmit coded data with OTFS (orthogonal time frequency space modulation), w
 
 | **Flowgraph**       | **Blocks**                                                                                                                                                                                                                                                                                                                                                                                                             |
 |:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `OTFS_TX_coded.grc` | 1 payload builder (text or PRBS, CRC-16) → 2 channel encoder → 3 interleaver and scrambler → 4 mapper → 5 OTFS modulator (delay-Doppler grid, pilot, ISFFT, OFDM with CP, preamble) → 6 frame player (once per SEND or every 1 ms) → HackRF                                                                                                                                                                            |
-| `OTFS_RX_coded.grc` | RTL-SDR 1.92 MS/s → DC blocker, coarse frequency correction, ×25/24 → 1 frame detector → 2 synchronisation and Wigner transform (offset, *H*, noise, FFT) → 3 MMSE equaliser and SFFT → 4 delay-Doppler pilot tracking → 5 soft demapper → 6 descrambler and deinterleaver → 7 decoder → 8 CRC and text → 9 BER and FER. Displays: delay-Doppler constellation, delay profile \|*h*(τ)\|, Doppler profile of the pilot |
+| `OTFS_TX_coded.grc` | 1 payload builder (text or PRBS, CRC-16) → 2 channel encoder → 3 interleaver and scrambler → 4 mapper → 5 OTFS modulator (delay-Doppler grid, pilot, ISFFT, OFDM with CP, preamble) → 6 frame player (once per SEND or every 1 ms) → Deep Radio<sup>®</sup> Transmitter                                                                                                                                                                            |
+| `OTFS_RX_coded.grc` | Deep Radio<sup>®</sup> Receiver 1.92 MS/s → DC blocker, coarse frequency correction, ×25/24 → 1 frame detector → 2 synchronisation and Wigner transform (offset, *H*, noise, FFT) → 3 MMSE equaliser and SFFT → 4 delay-Doppler pilot tracking → 5 soft demapper → 6 descrambler and deinterleaver → 7 decoder → 8 CRC and text → 9 BER and FER. Displays: delay-Doppler constellation, delay profile \|*h*(τ)\|, Doppler profile of the pilot |
 
 ## Procedure
 
-1.  Run `OTFS_TX_coded.grc` (866 MHz, low gain, QPSK, uncoded, **Continuous**) and `OTFS_RX_coded.grc` with the same settings and the coarse frequency correction of your RTL-SDR (as in [Experiment 47](exp47-deep-learning-ofdm-receiver.md)). The text should appear with CRC OK.
+1.  Run `OTFS_TX_coded.grc` (866 MHz, low gain, QPSK, uncoded, **Continuous**) and `OTFS_RX_coded.grc` with the same settings and the coarse frequency correction of your Deep Radio<sup>®</sup> Receiver (as in [Experiment 47](exp47-deep-learning-ofdm-receiver.md)). The text should appear with CRC OK.
 
 2.  Look at the delay profile: how many paths can you see, and how far apart are they? Look at the Doppler profile of the pilot: is it one bin wide? Note the residual Doppler in the status line.
 

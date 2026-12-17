@@ -21,7 +21,7 @@ To type a text message, send it as one OFDM frame from the Deep Radio<sup>®</su
 
 -   How to read the receiver displays: the equalised constellation, \|H(k)\|, the received frame and the decoded text
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `OFDM_TX.grc` and `OFDM_RX.grc`. [Experiment 23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) introduced OFDM and its spectrum, and [Experiment 17](exp17-qpsk-link-synchronisation-and-ber-measurement.md) sent QPSK symbols over the air; this experiment puts the two together into a complete message link.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `OFDM_TX.grc` and `OFDM_RX.grc`. [Experiment 23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) introduced OFDM and its spectrum, and [Experiment 17](exp17-qpsk-link-synchronisation-and-ber-measurement.md) sent QPSK symbols over the air; this experiment puts the two together into a complete message link.
 
 ## The flowgraphs
 

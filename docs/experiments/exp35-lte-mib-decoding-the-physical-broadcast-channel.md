@@ -5,7 +5,7 @@
 
 ## Aim
 
-To put a standard master information block (MIB) on the PBCH of the LTE downlink of [Experiment 34](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md), and to decode it with an RTL-SDR: the cell’s bandwidth, PHICH configuration, system frame number and number of antenna ports, from the Deep Radio<sup>®</sup> Transmitter or from a real LTE cell.
+To put a standard master information block (MIB) on the PBCH of the LTE downlink of [Experiment 34](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md), and to decode it with the Deep Radio<sup>®</sup> Receiver: the cell’s bandwidth, PHICH configuration, system frame number and number of antenna ports, from the Deep Radio<sup>®</sup> Transmitter or from a real LTE cell.
 
 ## What you will learn
 
@@ -41,4 +41,4 @@ To put a standard master information block (MIB) on the PBCH of the LTE downlink
 
 ## Conclusion
 
-The MIB of an LTE cell was sent and decoded live: 24 bits, protected by a CRC whose mask tells the number of antenna ports, a tail-biting convolutional code and 16-fold repetition over 40 ms, sent with transmit diversity when the cell has 2 or 4 ports. An RTL-SDR at 1.92 MS/s read it down to about −6 dB SNR, and two recordings of real base stations showed that the decoder follows the standard.
+The MIB of an LTE cell was sent and decoded live: 24 bits, protected by a CRC whose mask tells the number of antenna ports, a tail-biting convolutional code and 16-fold repetition over 40 ms, sent with transmit diversity when the cell has 2 or 4 ports. The Deep Radio<sup>®</sup> Receiver at 1.92 MS/s read it down to about −6 dB SNR, and two recordings of real base stations showed that the decoder follows the standard.

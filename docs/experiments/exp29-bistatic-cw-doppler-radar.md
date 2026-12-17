@@ -19,17 +19,17 @@ To build a continuous-wave (CW) Doppler radar from two separate radios, a transm
 
 -   What a walking person, a rotating fan and a passing car look like on a Doppler spectrogram (micro-Doppler)
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR) with their antennas, 1–3 m apart; or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `DOPPLER_TX.grc`, `DOPPLER_RX.grc` and `DOPPLER_SIM.grc`. Use only 865–867 MHz and a low TX gain.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver with their antennas, 1–3 m apart; or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `DOPPLER_TX.grc`, `DOPPLER_RX.grc` and `DOPPLER_SIM.grc`. Use only 865–867 MHz and a low TX gain.
 
 ## The flowgraphs
 
 ### Transmitter: DOPPLER_TX
 
-A **Signal Source** makes one complex tone, **Tone offset** (default 100 kHz) from the centre frequency, away from the DC spike and LO leakage of both radios. A **Multiply Const** (0.7 × **Transmit**) and the **Deep Radio<sup>®</sup> Sink** (HackRF, 2 MS/s) follow, with a spectrum display.
+A **Signal Source** makes one complex tone, **Tone offset** (default 100 kHz) from the centre frequency, away from the DC spike and LO leakage of both radios. A **Multiply Const** (0.7 × **Transmit**) and the **Deep Radio<sup>®</sup> Sink** (2 MS/s) follow, with a spectrum display.
 
 ### Receiver: DOPPLER_RX
 
-The **Deep Radio<sup>®</sup> Source** (RTL-SDR, 1.92 MS/s) feeds a **Frequency Xlating FIR Filter**, which shifts the tone offset plus the **Coarse frequency correction** to 0 Hz, low-passes to ±16 kHz and decimates by 48 to 40 kHz. The **CW Doppler Radar Receiver**, an Embedded Python block, then:
+The **Deep Radio<sup>®</sup> Source** (1.92 MS/s) feeds a **Frequency Xlating FIR Filter**, which shifts the tone offset plus the **Coarse frequency correction** to 0 Hz, low-passes to ±16 kHz and decimates by 48 to 40 kHz. The **CW Doppler Radar Receiver**, an Embedded Python block, then:
 
 1.  **finds the direct path:** the strongest line in 1 s of input, which must stand 25 dB above the rest (it searches again if the line is lost);
 
@@ -63,8 +63,8 @@ The **CW Doppler Scene Simulator** replaces both radios. It computes, at 40 kHz,
 
 | **Flowgraph or control**                      | **What it does**                                                                                                                         |
 |:----------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|
-| `DOPPLER_TX.grc`                              | Signal Source (one tone), Deep Radio<sup>®</sup> Sink (HackRF), spectrum                                                                             |
-| `DOPPLER_RX.grc`                              | RTL-SDR, Frequency Xlating FIR Filter (to 40 kHz), CW Doppler Radar Receiver, spectrogram, numbers, Doppler plot, input spectrum, status |
+| `DOPPLER_TX.grc`                              | Signal Source (one tone), Deep Radio<sup>®</sup> Sink, spectrum                                                                             |
+| `DOPPLER_RX.grc`                              | Deep Radio<sup>®</sup> Receiver, Frequency Xlating FIR Filter (to 40 kHz), CW Doppler Radar Receiver, spectrogram, numbers, Doppler plot, input spectrum, status |
 | `DOPPLER_SIM.grc`                             | Scene simulator and the same receiver and displays, no radios                                                                            |
 | Tone offset                                   | Where the tone is, from the centre frequency; the same at both ends (default 100 kHz)                                                    |
 | Coarse frequency correction                   | Moves the receiver so that the tone lands within ±15 kHz of where it is expected                                                         |
@@ -92,7 +92,7 @@ The **CW Doppler Scene Simulator** replaces both radios. It computes, at 40 kHz,
 
 ### Part B: With the radios
 
-1.  Place the two antennas 1–3 m apart, both facing the room. Run `DOPPLER_TX.grc` and `DOPPLER_RX.grc` at 866 MHz with the same tone offset. Start with a TX gain of 0–10 dB and an RX gain of 20 dB: the direct path must not overload the RTL-SDR: keep the level that the status shows between about −40 and −10 dBFS. If the status keeps SEARCHING, set the coarse frequency correction so that the tone is in the middle of the input spectrum.
+1.  Place the two antennas 1–3 m apart, both facing the room. Run `DOPPLER_TX.grc` and `DOPPLER_RX.grc` at 866 MHz with the same tone offset. Start with a TX gain of 0–10 dB and an RX gain of 20 dB: the direct path must not overload the Deep Radio<sup>®</sup> Receiver: keep the level that the status shows between about −40 and −10 dBFS. If the status keeps SEARCHING, set the coarse frequency correction so that the tone is in the middle of the input spectrum.
 
 2.  Stand still 3 m in front of the antennas: the spectrogram should be empty apart from 0 Hz. Then walk towards the antennas and away. Note the Doppler shift, speed and level. Repeat at 1.5 m and 6 m.
 

@@ -19,7 +19,7 @@ To predict the received power of a fading channel a few milliseconds ahead with 
 
 -   How the prediction horizon and the Doppler shift limit what can be predicted, and which features the random forest relies on
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Part A needs no radio. **Software:** YESDR Studio, the flowgraphs `CHPRED_RX.grc` and `CHPRED_SIM.grc`, and `FADING_TX.grc` from [Experiment 11](exp11-small-scale-fading-rayleigh-and-rician-channels.md), in the `flowgraphs` folder of the course files. The predictor needs **scikit-learn** in the same Python as YESDR Studio (`python3 -m pip install scikit-learn`).
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Part A needs no radio. **Software:** YESDR Studio, the flowgraphs `CHPRED_RX.grc` and `CHPRED_SIM.grc`, and `FADING_TX.grc` from [Experiment 11](exp11-small-scale-fading-rayleigh-and-rician-channels.md), in the `flowgraphs` folder of the course files. The predictor needs **scikit-learn** in the same Python as YESDR Studio (`python3 -m pip install scikit-learn`).
 
 ## The flowgraphs
 
@@ -31,7 +31,7 @@ To predict the received power of a fading channel a few milliseconds ahead with 
 
 ### Receiver: CHPRED_RX
 
-**Step 1 – Capture and band selection.** The RTL-SDR is tuned 250 kHz below the carrier, away from its DC spike, and delivers IQ samples at 1.92 MS/s. A **Frequency Xlating FIR Filter** moves the carrier to 0 Hz (plus the Frequency offset correction), keeps ±100 kHz and decimates by 8 to 240 kS/s. An optional **Noise Source** lowers the SNR.
+**Step 1 – Capture and band selection.** The Deep Radio<sup>®</sup> Receiver is tuned 250 kHz below the carrier, away from its DC spike, and delivers IQ samples at 1.92 MS/s. A **Frequency Xlating FIR Filter** moves the carrier to 0 Hz (plus the Frequency offset correction), keeps ±100 kHz and decimates by 8 to 240 kS/s. An optional **Noise Source** lowers the SNR.
 
 **Step 2 – The Channel Power Predictor.** This Embedded Python block:
 

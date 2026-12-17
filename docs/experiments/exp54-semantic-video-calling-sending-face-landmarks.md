@@ -19,7 +19,7 @@ To make a video call over the OFDM link in which the pixels of the face are not 
 
 -   What such a call cannot show: anything that is not in the keyframe and not described by the landmarks
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and a receiving SDR (RTL-SDR), with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator; a USB camera on the transmitting PC. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, numpy, Pillow and OpenCV on both PCs, MediaPipe on the transmitting PC (`pip3 install mediapipe`), and the flowgraphs `SEMCALL_TX.grc` and `SEMCALL_RX.grc`. MediaPipe 0.10 has the face model built in; newer versions need the file `face_landmarker.task` in the folder of the flowgraph:
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver, with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator; a USB camera on the transmitting PC. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, numpy, Pillow and OpenCV on both PCs, MediaPipe on the transmitting PC (`pip3 install mediapipe`), and the flowgraphs `SEMCALL_TX.grc` and `SEMCALL_RX.grc`. MediaPipe 0.10 has the face model built in; newer versions need the file `face_landmarker.task` in the folder of the flowgraph:
 
 ```bash
 $ wget https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
@@ -52,13 +52,13 @@ The front end and the packet detection are those of Experiments [52](exp52-softc
 
 | **Flowgraph or control**                                                | **What it does**                                                                                                         |
 |:------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------|
-| `SEMCALL_TX.grc`                                                        | Semantic Video Call Sender, Image Viewer (camera with landmarks), Deep Radio<sup>®</sup> Sink (HackRF), transmitted spectrum         |
+| `SEMCALL_TX.grc`                                                        | Semantic Video Call Sender, Image Viewer (camera with landmarks), Deep Radio<sup>®</sup> Sink, transmitted spectrum         |
 | Video source                                                            | 0 = first USB camera (default); a video file with a face or a YouTube link, as in [Experiment 26](exp26-live-video-streaming-over-ofdm.md)                          |
 | Protection                                                              | Normal (7 packets of 55 bytes per frame) or strong (20 packets of 27 bytes)                                              |
 | Copies                                                                  | Each landmark packet sent 1 or 2 times                                                                                   |
 | New keyframe, Keyframe size, Send keyframe now                          | Every 5, 10 or 30 s, or only on the button; 320 or 160 pixels                                                            |
 | Landmark frames per second                                              | 1–25                                                                                                                     |
-| `SEMCALL_RX.grc`                                                        | RTL-SDR front end, Semantic Video Call Receiver, Image Viewer (the call), constellation, \|*H*(*k*)\|, received spectrum |
+| `SEMCALL_RX.grc`                                                        | Deep Radio<sup>®</sup> Receiver front end, Semantic Video Call Receiver, Image Viewer (the call), constellation, \|*H*(*k*)\|, received spectrum |
 | View                                                                    | Animated face, wireframe only, or both                                                                                   |
 | Coarse frequency correction, Detection threshold, Added noise amplitude | As in [Experiment 52](exp52-softcast-video-over-ofdm.md)                                                                                                      |
 

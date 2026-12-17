@@ -67,7 +67,7 @@ The signal is scaled by the **Signal level** control (0 dB is full scale), shift
 
 The receiver follows Figure 40.1 step by step.
 
-**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The RTL-SDR delivers IQ samples at 1.92 MS/s, centred on the chosen carrier frequency. The sensed band is centred 250 kHz above it, so to sense a carrier at *f*~c~ the Carrier frequency control is set to *f*~c~ − 0.25 MHz.
+**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The Deep Radio<sup>®</sup> Receiver delivers IQ samples at 1.92 MS/s, centred on the chosen carrier frequency. The sensed band is centred 250 kHz above it, so to sense a carrier at *f*~c~ the Carrier frequency control is set to *f*~c~ − 0.25 MHz.
 
 **Step 2 – Select the band (Frequency Xlating FIR Filter).** The filter shifts the band at 250 kHz plus the Frequency offset correction down to 0 Hz, keeps ±120 kHz with a low-pass filter, and decimates by 4 to 480 kS/s. The widest sensing band, 200 kHz (the default, matched to a GSM carrier), fits inside it.
 

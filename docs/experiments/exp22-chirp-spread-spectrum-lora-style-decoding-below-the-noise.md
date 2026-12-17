@@ -19,17 +19,17 @@ To build a LoRa-style chirp spread spectrum (CSS) link, to send text messages wi
 
 -   How Gray mapping, a Hamming code and a diagonal interleaver turn a wrong symbol into single bit errors that the code can correct
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR) with antennas, or a cable with a 30–40 dB attenuator, or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `CSS_TX.grc`, `CSS_RX.grc` and `CSS_SIM.grc`. Over the air, use only 865–867 MHz at low power. The link is LoRa-style: it uses the modulation and the ideas of LoRa, but its packet format is simpler, so it does not talk to commercial LoRa devices.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver with antennas, or a cable with a 30–40 dB attenuator, or nothing for the simulation. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and the flowgraphs `CSS_TX.grc`, `CSS_RX.grc` and `CSS_SIM.grc`. Over the air, use only 865–867 MHz at low power. The link is LoRa-style: it uses the modulation and the ideas of LoRa, but its packet format is simpler, so it does not talk to commercial LoRa devices.
 
 ## The flowgraphs
 
 ### Transmitter: CSS_TX
 
-The **Chirp Spread Spectrum Sender**, an Embedded Python block, builds a packet from the text of the **Message** box and a packet number, every **Pause between packets**. It computes the phase of each chirp exactly (the integral of Equation 22.2), so the symbols join without a phase jump, and moves the chirps to the **chirp band centre** (default +300 kHz), away from the DC spike of the receiver. A **Multiply Const** (0.7), the **Deep Radio<sup>®</sup> Sink** (HackRF, 2 MS/s), a spectrum and a waterfall complete it; on the waterfall each packet shows the preamble as a row of rising lines, the down-chirps as falling lines, and the data as rising lines that start at different heights.
+The **Chirp Spread Spectrum Sender**, an Embedded Python block, builds a packet from the text of the **Message** box and a packet number, every **Pause between packets**. It computes the phase of each chirp exactly (the integral of Equation 22.2), so the symbols join without a phase jump, and moves the chirps to the **chirp band centre** (default +300 kHz), away from the DC spike of the receiver. A **Multiply Const** (0.7), the **Deep Radio<sup>®</sup> Sink** (2 MS/s), a spectrum and a waterfall complete it; on the waterfall each packet shows the preamble as a row of rising lines, the down-chirps as falling lines, and the data as rising lines that start at different heights.
 
 ### Receiver: CSS_RX
 
-The front end is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md): **Deep Radio<sup>®</sup> Source** (RTL-SDR, 1.92 MS/s), **DC Blocker**, coarse frequency correction, **Rational Resampler** 25/24 to 2 MS/s and added noise. The **Chirp Spread Spectrum Receiver** shifts the chirp band to 0 Hz, filters and decimates it to 4 samples per chip, and runs the search, synchronisation and decoding described above. Its output is the dechirped spectrum of the newest symbol window in dB above its average bin, shown by a **QT GUI Vector Sink**: a single peak when a chirp is present, noise otherwise. The **Receiver** box shows the packets received and lost, and the SNR and frequency offset of the last packet; the **Received messages** box shows the last six messages.
+The front end is that of [Experiment 26](exp26-live-video-streaming-over-ofdm.md): **Deep Radio<sup>®</sup> Source** (1.92 MS/s), **DC Blocker**, coarse frequency correction, **Rational Resampler** 25/24 to 2 MS/s and added noise. The **Chirp Spread Spectrum Receiver** shifts the chirp band to 0 Hz, filters and decimates it to 4 samples per chip, and runs the search, synchronisation and decoding described above. Its output is the dechirped spectrum of the newest symbol window in dB above its average bin, shown by a **QT GUI Vector Sink**: a single peak when a chirp is present, noise otherwise. The **Receiver** box shows the packets received and lost, and the SNR and frequency offset of the last packet; the **Received messages** box shows the last six messages.
 
 The heart of the receiver, in short:
 
@@ -53,8 +53,8 @@ The transmitter block and the receiver block connected through a **Throttle**, a
 
 | **Flowgraph or control**    | **What it does**                                                                                                                             |
 |:----------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------|
-| `CSS_TX.grc`                | Chirp Spread Spectrum Sender, Deep Radio<sup>®</sup> Sink (HackRF), spectrum and waterfall                                                               |
-| `CSS_RX.grc`                | RTL-SDR front end of [Experiment 26](exp26-live-video-streaming-over-ofdm.md), Chirp Spread Spectrum Receiver, dechirped spectrum, received spectrum and waterfall, status and messages |
+| `CSS_TX.grc`                | Chirp Spread Spectrum Sender, Deep Radio<sup>®</sup> Sink, spectrum and waterfall                                                               |
+| `CSS_RX.grc`                | Deep Radio<sup>®</sup> Receiver front end of [Experiment 26](exp26-live-video-streaming-over-ofdm.md), Chirp Spread Spectrum Receiver, dechirped spectrum, received spectrum and waterfall, status and messages |
 | `CSS_SIM.grc`               | Sender and receiver with a simulated channel (frequency offset and noise), no radios                                                         |
 | Message                     | Text of the packets (TX, SIM); a packet number is added                                                                                      |
 | Spreading factor            | 7–12; must be the same at both ends                                                                                                          |
