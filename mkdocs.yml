@@ -72,10 +72,10 @@ nav:
       - Lab Setup: getting-started/lab-setup.md
       - Experiments:
           - experiments/index.md
-          - "Part I: Introduction to YESDR Studio":
+          - "Part II: Introduction to YESDR Studio":
               - "1. Your First Flowgraph: From a Test Tone to a Live FM Band": experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md
               - "2. Custom Signal-Processing Blocks in Python": experiments/exp02-custom-signal-processing-blocks-in-python.md
-          - "Part II: Signal Fundamentals":
+          - "Part III: Signal Fundamentals":
               - "3. Fundamental Signals and Orthogonality over the Air": experiments/exp03-fundamental-signals-and-orthogonality-over-the-air.md
               - "4. Sampling Rate, Bandwidth and Frequency Resolution": experiments/exp04-sampling-rate-bandwidth-and-frequency-resolution.md
               - "5. Spectrum Monitoring and Wideband Scanning (50 MHz – 6 GHz)": experiments/exp05-spectrum-monitoring-and-wideband-scanning-50-mhz-6-ghz.md
@@ -83,14 +83,14 @@ nav:
               - "7. FIR Filter Design and Analysis": experiments/exp07-fir-filter-design-and-analysis.md
               - "8. Occupied Bandwidth of a Transmitted Signal": experiments/exp08-occupied-bandwidth-of-a-transmitted-signal.md
               - "9. Spectrogram Art: Writing Text on the Waterfall": experiments/exp09-spectrogram-art-writing-text-on-the-waterfall.md
-          - "Part III: Channel Modeling":
+          - "Part IV: Channel Modeling":
               - "10. Receiver Noise and the AWGN Channel Model": experiments/exp10-receiver-noise-and-the-awgn-channel-model.md
               - "11. Small-Scale Fading: Rayleigh and Rician Channels": experiments/exp11-small-scale-fading-rayleigh-and-rician-channels.md
               - "12. Channel-Induced Intersymbol Interference": experiments/exp12-channel-induced-intersymbol-interference.md
-          - "Part IV: Analog Communications":
+          - "Part V: Analog Communications":
               - "13. FM Transmission and Reception": experiments/exp13-fm-transmission-and-reception.md
               - "14. AM Transmission and Reception": experiments/exp14-am-transmission-and-reception.md
-          - "Part V: Digital Communications":
+          - "Part VI: Digital Communications":
               - "15. Matched-Filter Detection of BPSK Symbols": experiments/exp15-matched-filter-detection-of-bpsk-symbols.md
               - "16. Pulse Shaping and Eye Diagrams": experiments/exp16-pulse-shaping-and-eye-diagrams.md
               - "17. QPSK Link: Synchronisation and BER Measurement": experiments/exp17-qpsk-link-synchronisation-and-ber-measurement.md
@@ -99,32 +99,32 @@ nav:
               - "20. Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes": experiments/exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md
               - "21. Jamming and Link Robustness in a Shielded Test Setup": experiments/exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md
               - "22. Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise": experiments/exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md
-          - "Part VI: Multicarrier Communications: OFDM and OTFS":
+          - "Part VII: Multicarrier Communications: OFDM and OTFS":
               - "23. OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix": experiments/exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md
               - "24. OFDM Receiver: Synchronisation, Channel Estimation and Equalisation": experiments/exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md
               - "25. Image Transmission over OFDM": experiments/exp25-image-transmission-over-ofdm.md
               - "26. Live Video Streaming over OFDM": experiments/exp26-live-video-streaming-over-ofdm.md
               - "27. OTFS: Modulation in the Delay–Doppler Domain": experiments/exp27-otfs-modulation-in-the-delay-doppler-domain.md
               - "28. Real-Time Audio Streaming over OFDM": experiments/exp28-real-time-audio-streaming-over-ofdm.md
-          - "Part VII: Radar and Wireless Sensing":
+          - "Part VIII: Radar and Wireless Sensing":
               - "29. Bistatic CW Doppler Radar": experiments/exp29-bistatic-cw-doppler-radar.md
               - "30. Indoor Positioning by CSI Fingerprinting": experiments/exp30-indoor-positioning-by-csi-fingerprinting.md
-          - "Part VIII: CDMA":
+          - "Part IX: CDMA":
               - "31. Direct-Sequence CDMA: Many Users on One Channel": experiments/exp31-direct-sequence-cdma-many-users-on-one-channel.md
-          - "Part IX: 2G GSM":
+          - "Part X: 2G GSM":
               - "32. GSM Cell Scanning and Frequency Correction": experiments/exp32-gsm-cell-scanning-and-frequency-correction.md
-          - "Part X: 4G LTE":
+          - "Part XI: 4G LTE":
               - "33. LTE Cell Detection with the PSS": experiments/exp33-lte-cell-detection-with-the-pss.md
               - "34. LTE Cell Search: PSS, SSS and the Physical Cell ID": experiments/exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md
               - "35. LTE MIB Decoding: the Physical Broadcast Channel": experiments/exp35-lte-mib-decoding-the-physical-broadcast-channel.md
-          - "Part XI: 5G NR":
+          - "Part XII: 5G NR":
               - "36. 5G NR Waveform Generation and Over-the-Air Transmission": experiments/exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md
               - "37. 5G NR Resource Grid: SSB, Data and Control Channels": experiments/exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md
               - "38. 5G NR Cell Search: PSS, SSS and the Physical Cell ID": experiments/exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md
               - "39. 5G NR MIB Decoding: the Physical Broadcast Channel": experiments/exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md
-          - "Part XII: Cognitive Radio":
+          - "Part XIII: Cognitive Radio":
               - "40. Spectrum Sensing by Energy Detection": experiments/exp40-spectrum-sensing-by-energy-detection.md
-          - "Part XIII: Machine Learning and Deep Learning":
+          - "Part XIV: Machine Learning and Deep Learning":
               - "41. Primary-User Activity Prediction with SVM, CNN and LSTM": experiments/exp41-primary-user-activity-prediction-with-svm-cnn-and-lstm.md
               - "42. Live Fading-Channel Prediction with Machine Learning": experiments/exp42-live-fading-channel-prediction-with-machine-learning.md
               - "43. Spectrum Activity Classification with Machine Learning": experiments/exp43-spectrum-activity-classification-with-machine-learning.md
@@ -135,7 +135,7 @@ nav:
               - "48. End-to-End Learned OFDM: Autoencoder Constellations": experiments/exp48-end-to-end-learned-ofdm-autoencoder-constellations.md
               - "49. Human Activity Recognition from OFDM CSI": experiments/exp49-human-activity-recognition-from-ofdm-csi.md
               - "50. Blind Recognition of Convolutional Codes": experiments/exp50-blind-recognition-of-convolutional-codes.md
-          - "Part XIV: Semantic Communications":
+          - "Part XV: Semantic Communications":
               - "51. Semantic versus Digital Image Transmission over OFDM": experiments/exp51-semantic-versus-digital-image-transmission-over-ofdm.md
               - "52. SoftCast Video over OFDM": experiments/exp52-softcast-video-over-ofdm.md
               - "53. Task-Oriented Video: Sending Detections, Not Pixels": experiments/exp53-task-oriented-video-sending-detections-not-pixels.md
