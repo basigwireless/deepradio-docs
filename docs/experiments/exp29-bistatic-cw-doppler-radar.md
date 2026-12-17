@@ -1,7 +1,7 @@
 # Experiment 29: Bistatic CW Doppler Radar
 
 !!! info "From the book"
-    Part VII, Radar and Wireless Sensing. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part VIII, Radar and Wireless Sensing. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

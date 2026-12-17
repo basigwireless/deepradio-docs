@@ -1,7 +1,7 @@
 # Experiment 10: Receiver Noise and the AWGN Channel Model
 
 !!! info "From the book"
-    Part III, Channel Modeling. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part IV, Channel Modeling. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 
