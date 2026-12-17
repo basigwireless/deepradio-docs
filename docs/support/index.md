@@ -48,19 +48,19 @@ The signal is probably too strong. Lower the **transmit gain** first, then the *
 
 ### A flowgraph does not run or shows a sink error
 
-- Open the `.grc` file named in the experiment with **Deep Radio<sup>®</sup> Forge**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
-- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 22](../experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md).
+- Open the `.grc` file named in the experiment with **YESDR Studio**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
+- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 17](../experiments/exp17-qpsk-link-synchronisation-and-ber-measurement.md).
 - After changing a block, save the flowgraph and run it again.
 
-### The WiGuy Launcher does not open
+### YESDR Studio does not open
 
-Most experiments start from the WiGuy Launcher. Open a terminal and run:
+YESDR Studio is already installed on the Deep Radio<sup>®</sup> units. Start it from the applications menu, or open a terminal and run:
 
 ```bash
-startWiGuy
+yesdr-studio
 ```
 
-Type the command exactly as shown; it is case-sensitive. If the terminal reports that the command is not found, contact technical support and include the terminal output.
+If the terminal reports that the command is not found, or the window does not appear, contact technical support and include the terminal output. To install YESDR Studio on another PC running Ubuntu 22.04, follow the steps in the book's *The Lab Software: YESDR Studio* section.
 
 ### A machine-learning notebook cannot find the model or data
 
@@ -68,12 +68,12 @@ Type the command exactly as shown; it is case-sensitive. If the terminal reports
 - In the code, check that `train_path` and `test_path` point to the `training_data` and `testing_data` folders.
 - Check that the order of the modulation types in the `classes` line matches the sub-folders.
 
-See [Experiment 34](../experiments/exp34-modulation-classification-using-cnn.md) for the full procedure.
+See [Experiment 44](../experiments/exp44-modulation-classification-with-deep-learning-cnn.md) for the full procedure.
 
 ## Frequently asked questions
 
 ??? question "Which experiment should I start with?"
-    Start with [Experiment 1: Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md). The full list is on the [Experiments](../experiments/index.md) page.
+    Start with [Experiment 1: Your First Flowgraph](../experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md). The full list is on the [Experiments](../experiments/index.md) page.
 
 ??? question "What is the difference between Deep Radio<sup>®</sup> and Deep Radio<sup>®</sup> Pro?"
     In both editions the transmitter station transmits and receives over 50 MHz – 6 GHz. The difference is the receiver station: on Deep Radio<sup>®</sup> it is receive-only, 50 MHz – 1.76 GHz, at up to 2.4 MS/s; on Deep Radio<sup>®</sup> Pro it transmits and receives over 50 MHz – 6 GHz at up to 20 MS/s. Pro also has more memory (16 GB RAM per station instead of 8 GB). See [Editions](../getting-started/editions.md).

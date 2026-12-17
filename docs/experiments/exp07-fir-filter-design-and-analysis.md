@@ -1,10 +1,19 @@
 # Experiment 7: FIR Filter Design and Analysis
 
+!!! info "From the book"
+    Part II, Signal Fundamentals. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+
 ## Aim
 
 To design and analyse Finite Impulse Response (FIR) filters for RF signal processing using the FIR Filter Analyzer in the WiGuy platform.
 
 **Hardware:** Deep Radio<sup>®</sup> Receiver
+
+## Overview
+
+This experiment performs FIR filter design and real-time RF signal filtering on samples captured from the receiver SDR. The selected filter is applied to the IQ samples and plots of the filter response and the signal spectrum are generated.
+
+Several filter types and window functions are supported, so their effect on signal processing behaviour can be compared.
 
 ## Procedure
 
@@ -16,10 +25,9 @@ To design and analyse Finite Impulse Response (FIR) filters for RF signal proces
 
 4.  The FIR Filter Analyzer window opens.
 
-<figure markdown>
 ![FIR Filter Analyzer window](images/exp07-fig1.webp)
-<figcaption>Figure 7.1: FIR Filter Analyzer window</figcaption>
-</figure>
+
+*Figure 7.1: FIR Filter Analyzer window*
 
 ### Using the FIR Filter Analyzer
 
@@ -66,9 +74,3 @@ To design and analyse Finite Impulse Response (FIR) filters for RF signal proces
 3.  The application captures RF samples with the receiver SDR and applies the selected filter.
 
 4.  The generated plots are displayed automatically.
-
-## Description
-
-This experiment performs FIR filter design and real-time RF signal filtering on samples captured from the receiver SDR. The selected filter is applied to the IQ samples and plots of the filter response and the signal spectrum are generated.
-
-Several filter types and window functions are supported, so their effect on signal processing behaviour can be compared.

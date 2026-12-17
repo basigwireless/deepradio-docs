@@ -27,4 +27,4 @@ See [Editions](editions.md) for the differences between **Deep Radio<sup>®</sup
 
 1. Compare the two [editions](editions.md).
 2. Connect the two units and learn remote login and file transfer in [Lab Setup](lab-setup.md).
-3. Try the [experiments](../experiments/index.md), starting with [Experiment 1: the Embedded Python Block](../experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md), and read the [Introduction](introduction.md) first.
+3. Try the [experiments](../experiments/index.md), starting with [Experiment 1: Your First Flowgraph](../experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md), and read the [Introduction](introduction.md) first.

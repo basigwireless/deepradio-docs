@@ -15,7 +15,7 @@ hide:
 
 <h1 class="bw-hero__title">Deep Radio<sup>®</sup> <span class="bw-grad">Documentation</span></h1>
 
-<p class="bw-hero__lead">Set up Deep Radio<sup>®</sup>, run 35 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
+<p class="bw-hero__lead">Set up Deep Radio<sup>®</sup>, run 57 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
 
 <div class="bw-hero__actions" markdown>
 [Get started :material-arrow-right:](getting-started/index.md){ .bw-btn .bw-btn--primary }
@@ -23,7 +23,7 @@ hide:
 </div>
 
 <ul class="bw-chips">
-<li>Deep Radio<sup>®</sup> Forge</li>
+<li>YESDR Studio</li>
 <li>Python</li>
 <li>50 MHz – 6 GHz</li>
 <li>5G NR</li>
@@ -36,7 +36,7 @@ hide:
 <section class="bw-section" markdown>
 
 <div class="bw-stats bw-stats--facts" markdown>
-<div><b>35</b><span>Lab experiments</span></div>
+<div><b>57</b><span>Lab experiments</span></div>
 <div><b>50 MHz – 6 GHz</b><span>Transmit range</span></div>
 <div><b>2</b><span>Stations per setup</span></div>
 <div><b>2</b><span>Editions</span></div>
@@ -50,7 +50,7 @@ hide:
 <div class="bw-steps" markdown>
 <a class="bw-step bw-reveal" href="getting-started/introduction/"><span class="bw-step__n">01</span><span class="bw-step__icon">:material-radio-tower:</span><strong>Meet Deep Radio<sup>®</sup></strong><span>What the platform is, what's in the box and what each station can do.</span></a>
 <a class="bw-step bw-reveal" href="getting-started/editions/"><span class="bw-step__n">02</span><span class="bw-step__icon">:material-compare-horizontal:</span><strong>Know your edition</strong><span>Deep Radio<sup>®</sup> or Deep Radio<sup>®</sup> Pro: frequency ranges, sampling rates and memory.</span></a>
-<a class="bw-step bw-reveal" href="experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open a terminal, run <code>startWiGuy</code> and build your first Deep Radio<sup>®</sup> Forge flowgraph.</span></a>
+<a class="bw-step bw-reveal" href="experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band/"><span class="bw-step__n">03</span><span class="bw-step__icon">:material-play-circle-outline:</span><strong>Run Experiment 1</strong><span>Open YESDR Studio and build your first flowgraph, from a test tone to the live FM band.</span></a>
 </div>
 
 </section>
@@ -60,92 +60,114 @@ hide:
 
 <div class="bw-section__head" markdown>
 <p class="bw-kicker">Experiments</p>
-<h2 class="bw-h2">35 labs, eight themes</h2>
+<h2 class="bw-h2">57 labs in fourteen parts</h2>
 </div>
 
 <div class="bw-grid bw-grid--themes" markdown>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-tools:</span>
-<span class="bw-panel__title">Getting started with the tools</span>
+<span class="bw-panel__title">Tools and signal fundamentals</span>
 
-- [1. Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](experiments/exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
-- [4. Spectrum Analysis using GQRX](experiments/exp04-spectrum-analysis-using-gqrx.md)
-- [5. Live Spectrum Monitoring using QSpectrumAnalyzer](experiments/exp05-live-spectrum-monitoring-using-qspectrumanalyzer.md)
-- [6. Time-Frequency Analysis using Inspectrum](experiments/exp06-time-frequency-analysis-using-inspectrum.md)
-</div>
-
-<div class="bw-panel bw-reveal" markdown>
-<span class="bw-panel__icon">:material-sine-wave:</span>
-<span class="bw-panel__title">Signals, sampling and filtering</span>
-
-- [2. Fundamental Signals and Orthogonality](experiments/exp02-fundamental-signals-and-orthogonality.md)
-- [3. Sampling Rate and Bandwidth Analysis](experiments/exp03-sampling-rate-and-bandwidth-analysis.md)
+- [1. Your First Flowgraph: From a Test Tone to a Live FM Band](experiments/exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md)
+- [2. Custom Signal-Processing Blocks in Python](experiments/exp02-custom-signal-processing-blocks-in-python.md)
+- [3. Fundamental Signals and Orthogonality over the Air](experiments/exp03-fundamental-signals-and-orthogonality-over-the-air.md)
+- [4. Sampling Rate, Bandwidth and Frequency Resolution](experiments/exp04-sampling-rate-bandwidth-and-frequency-resolution.md)
+- [5. Spectrum Monitoring and Wideband Scanning (50 MHz – 6 GHz)](experiments/exp05-spectrum-monitoring-and-wideband-scanning-50-mhz-6-ghz.md)
+- [6. Spectrograms and the Time–Frequency Trade-off](experiments/exp06-spectrograms-and-the-time-frequency-trade-off.md)
 - [7. FIR Filter Design and Analysis](experiments/exp07-fir-filter-design-and-analysis.md)
-- [16. Transmit Bandwidth and Occupied Spectrum](experiments/exp16-transmit-bandwidth-and-occupied-spectrum.md)
-</div>
-
-<div class="bw-panel bw-reveal" markdown>
-<span class="bw-panel__icon">:material-chart-bell-curve:</span>
-<span class="bw-panel__title">Spectrum and cellular signals</span>
-
-- [8. Wideband Spectrum Scanning and Identification of Cellular Bands](experiments/exp08-wideband-spectrum-scanning-and-identification-of-cellular-bands.md)
-- [26. Decoding GSM Control Signals](experiments/exp26-decoding-gsm-control-signals.md)
-- [27. Decoding LTE Control Signals](experiments/exp27-decoding-lte-control-signals.md)
-- [30. Energy Detection-Based Spectrum Sensing](experiments/exp30-energy-detection-based-spectrum-sensing.md)
-- [35. Wideband Jamming of a Test Link](experiments/exp35-wideband-jamming-of-a-test-link.md)
+- [8. Occupied Bandwidth of a Transmitted Signal](experiments/exp08-occupied-bandwidth-of-a-transmitted-signal.md)
+- [9. Spectrogram Art: Writing Text on the Waterfall](experiments/exp09-spectrogram-art-writing-text-on-the-waterfall.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-weather-windy:</span>
-<span class="bw-panel__title">Channels and fading</span>
+<span class="bw-panel__title">Channel modelling</span>
 
-- [9. Additive White Gaussian Noise (AWGN) Channel Modelling](experiments/exp09-additive-white-gaussian-noise-awgn-channel-modelling.md)
-- [10. Verification of the Rayleigh Fading Channel Model](experiments/exp10-verification-of-the-rayleigh-fading-channel-model.md)
-- [11. Real-Time Fading Distribution Analysis](experiments/exp11-real-time-fading-distribution-analysis.md)
+- [10. Receiver Noise and the AWGN Channel Model](experiments/exp10-receiver-noise-and-the-awgn-channel-model.md)
+- [11. Small-Scale Fading: Rayleigh and Rician Channels](experiments/exp11-small-scale-fading-rayleigh-and-rician-channels.md)
+- [12. Channel-Induced Intersymbol Interference](experiments/exp12-channel-induced-intersymbol-interference.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-radio:</span>
-<span class="bw-panel__title">Analog modulation</span>
+<span class="bw-panel__title">Analog and digital links</span>
 
-- [12. FM Demodulation](experiments/exp12-fm-demodulation.md)
-- [13. Decoding Commercial FM Signals: PSD and Decimation](experiments/exp13-decoding-commercial-fm-signals-psd-and-decimation.md)
+- [13. FM Transmission and Reception](experiments/exp13-fm-transmission-and-reception.md)
 - [14. AM Transmission and Reception](experiments/exp14-am-transmission-and-reception.md)
-- [15. FM Transmission and Reception](experiments/exp15-fm-transmission-and-reception.md)
+- [15. Matched-Filter Detection of BPSK Symbols](experiments/exp15-matched-filter-detection-of-bpsk-symbols.md)
+- [16. Pulse Shaping and Eye Diagrams](experiments/exp16-pulse-shaping-and-eye-diagrams.md)
+- [17. QPSK Link: Synchronisation and BER Measurement](experiments/exp17-qpsk-link-synchronisation-and-ber-measurement.md)
+- [18. BPSK Text Link over the Air](experiments/exp18-bpsk-text-link-over-the-air.md)
+- [19. Higher-Order QAM: 16- to 256-QAM](experiments/exp19-higher-order-qam-16-to-256-qam.md)
+- [20. Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](experiments/exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md)
+- [21. Jamming and Link Robustness in a Shielded Test Setup](experiments/exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md)
+- [22. Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](experiments/exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
-<span class="bw-panel__icon">:material-access-point:</span>
-<span class="bw-panel__title">Digital modulation and detection</span>
+<span class="bw-panel__icon">:material-view-grid-outline:</span>
+<span class="bw-panel__title">OFDM and OTFS</span>
 
-- [17. Matched Filtering and Detection of a BPSK Symbol](experiments/exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md)
-- [18. Matched Filtering and Detection of a QPSK Symbol](experiments/exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md)
-- [19. Intersymbol Interference, Pulse Shaping and Eye Diagrams](experiments/exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md)
-- [20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio<sup>®</sup> Forge Blocks](experiments/exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md)
-- [21. BPSK Transmission and Reception (Live Text)](experiments/exp21-bpsk-transmission-and-reception-live-text.md)
-- [22. QPSK Transmission, Reception and BER Analysis](experiments/exp22-qpsk-transmission-reception-and-ber-analysis.md)
+- [23. OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](experiments/exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md)
+- [24. OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](experiments/exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md)
+- [25. Image Transmission over OFDM](experiments/exp25-image-transmission-over-ofdm.md)
+- [26. Live Video Streaming over OFDM](experiments/exp26-live-video-streaming-over-ofdm.md)
+- [27. OTFS: Modulation in the Delay–Doppler Domain](experiments/exp27-otfs-modulation-in-the-delay-doppler-domain.md)
+- [28. Real-Time Audio Streaming over OFDM](experiments/exp28-real-time-audio-streaming-over-ofdm.md)
+</div>
+
+<div class="bw-panel bw-reveal" markdown>
+<span class="bw-panel__icon">:material-radar:</span>
+<span class="bw-panel__title">Sensing and CDMA</span>
+
+- [29. Bistatic CW Doppler Radar](experiments/exp29-bistatic-cw-doppler-radar.md)
+- [30. Indoor Positioning by CSI Fingerprinting](experiments/exp30-indoor-positioning-by-csi-fingerprinting.md)
+- [31. Direct-Sequence CDMA: Many Users on One Channel](experiments/exp31-direct-sequence-cdma-many-users-on-one-channel.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-signal-5g:</span>
-<span class="bw-panel__title">OFDM and 5G</span>
+<span class="bw-panel__title">GSM, LTE and 5G NR</span>
 
-- [23. OFDM Transmission and Spectrum Analysis](experiments/exp23-ofdm-transmission-and-spectrum-analysis.md)
-- [24. OFDM Text Transmission and Reception](experiments/exp24-ofdm-text-transmission-and-reception.md)
-- [25. Semantic (Analog) versus Digital Image Transmission](experiments/exp25-semantic-analog-versus-digital-image-transmission.md)
-- [28. 5G Signal Generation and Transmission](experiments/exp28-5g-signal-generation-and-transmission.md)
-- [29. 5G NR Downlink Signal Generation](experiments/exp29-5g-nr-downlink-signal-generation.md)
+- [32. GSM Cell Scanning and Frequency Correction](experiments/exp32-gsm-cell-scanning-and-frequency-correction.md)
+- [33. LTE Cell Detection with the PSS](experiments/exp33-lte-cell-detection-with-the-pss.md)
+- [34. LTE Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md)
+- [35. LTE MIB Decoding: the Physical Broadcast Channel](experiments/exp35-lte-mib-decoding-the-physical-broadcast-channel.md)
+- [36. 5G NR Waveform Generation and Over-the-Air Transmission](experiments/exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md)
+- [37. 5G NR Resource Grid: SSB, Data and Control Channels](experiments/exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md)
+- [38. 5G NR Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md)
+- [39. 5G NR MIB Decoding: the Physical Broadcast Channel](experiments/exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-brain:</span>
-<span class="bw-panel__title">Machine learning</span>
+<span class="bw-panel__title">Cognitive radio and machine learning</span>
 
-- [31. ON/OFF Activity Prediction using Machine Learning](experiments/exp31-on-off-activity-prediction-using-machine-learning.md)
-- [32. Live Channel Prediction using Machine Learning](experiments/exp32-live-channel-prediction-using-machine-learning.md)
-- [33. Over-the-Air 5G Traffic Prediction using Machine Learning](experiments/exp33-over-the-air-5g-traffic-prediction-using-machine-learning.md)
-- [34. Modulation Classification using CNN](experiments/exp34-modulation-classification-using-cnn.md)
+- [40. Spectrum Sensing by Energy Detection](experiments/exp40-spectrum-sensing-by-energy-detection.md)
+- [41. Primary-User Activity Prediction with SVM, CNN and LSTM](experiments/exp41-primary-user-activity-prediction-with-svm-cnn-and-lstm.md)
+- [42. Live Fading-Channel Prediction with Machine Learning](experiments/exp42-live-fading-channel-prediction-with-machine-learning.md)
+- [43. Spectrum Activity Classification with Machine Learning](experiments/exp43-spectrum-activity-classification-with-machine-learning.md)
+- [44. Modulation Classification with Deep Learning (CNN)](experiments/exp44-modulation-classification-with-deep-learning-cnn.md)
+- [45. Modulation Classification with Classical Machine Learning](experiments/exp45-modulation-classification-with-classical-machine-learning.md)
+- [46. Modulation Classification from Spectra of Signal Powers](experiments/exp46-modulation-classification-from-spectra-of-signal-powers.md)
+- [47. Deep-Learning OFDM Receiver](experiments/exp47-deep-learning-ofdm-receiver.md)
+- [48. End-to-End Learned OFDM: Autoencoder Constellations](experiments/exp48-end-to-end-learned-ofdm-autoencoder-constellations.md)
+- [49. Human Activity Recognition from OFDM CSI](experiments/exp49-human-activity-recognition-from-ofdm-csi.md)
+- [50. Blind Recognition of Convolutional Codes](experiments/exp50-blind-recognition-of-convolutional-codes.md)
+</div>
+
+<div class="bw-panel bw-reveal" markdown>
+<span class="bw-panel__icon">:material-message-text-outline:</span>
+<span class="bw-panel__title">Semantic communications</span>
+
+- [51. Semantic versus Digital Image Transmission over OFDM](experiments/exp51-semantic-versus-digital-image-transmission-over-ofdm.md)
+- [52. SoftCast Video over OFDM](experiments/exp52-softcast-video-over-ofdm.md)
+- [53. Task-Oriented Video: Sending Detections, Not Pixels](experiments/exp53-task-oriented-video-sending-detections-not-pixels.md)
+- [54. Semantic Video Calling: Sending Face Landmarks](experiments/exp54-semantic-video-calling-sending-face-landmarks.md)
+- [55. SoftCast Image Transmission: Graceful Degradation with SNR](experiments/exp55-softcast-image-transmission-graceful-degradation-with-snr.md)
+- [56. Deep Joint Source–Channel Coding (Deep JSCC)](experiments/exp56-deep-joint-source-channel-coding-deep-jscc.md)
+- [57. Task-Oriented Communication: Digit Recognition](experiments/exp57-task-oriented-communication-digit-recognition.md)
 </div>
 
 </div>
