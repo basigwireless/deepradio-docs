@@ -25,9 +25,10 @@ hide:
 <ul class="bw-chips">
 <li>YESDR Studio</li>
 <li>Python</li>
-<li>50 MHz – 6 GHz</li>
-<li>5G NR</li>
+<li>Real-time over the air</li>
+<li>GSM, LTE and 5G NR</li>
 <li>Machine learning</li>
+<li>Semantic communications</li>
 </ul>
 
 </div>
@@ -37,7 +38,7 @@ hide:
 
 <div class="bw-stats bw-stats--facts" markdown>
 <div><b>57</b><span>Lab experiments</span></div>
-<div><b>50 MHz – 6 GHz</b><span>Transmit range</span></div>
+<div><b>Real-time</b><span>Over-the-air experiments</span></div>
 <div><b>2</b><span>Stations per setup</span></div>
 <div><b>2</b><span>Editions</span></div>
 </div>
