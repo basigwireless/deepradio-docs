@@ -1,7 +1,7 @@
 # Experiment 32: GSM Cell Scanning and Frequency Correction
 
 !!! info "From the book"
-    Part IX, 2G GSM. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part X, 2G GSM. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

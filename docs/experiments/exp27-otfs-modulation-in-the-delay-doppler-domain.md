@@ -1,7 +1,7 @@
 # Experiment 27: OTFS: Modulation in the Delay–Doppler Domain
 
 !!! info "From the book"
-    Part VI, Multicarrier Communications: OFDM and OTFS. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part VII, Multicarrier Communications: OFDM and OTFS. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

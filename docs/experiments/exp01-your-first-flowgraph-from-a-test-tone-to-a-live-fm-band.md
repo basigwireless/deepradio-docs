@@ -1,7 +1,7 @@
 # Experiment 1: Your First Flowgraph: From a Test Tone to a Live FM Band
 
 !!! info "From the book"
-    Part I, Introduction to YESDR Studio. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part II, Introduction to YESDR Studio. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

@@ -1,7 +1,7 @@
 # Experiment 17: QPSK Link: Synchronisation and BER Measurement
 
 !!! info "From the book"
-    Part V, Digital Communications. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part VI, Digital Communications. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

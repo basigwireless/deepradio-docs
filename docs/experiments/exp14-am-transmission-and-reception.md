@@ -1,7 +1,7 @@
 # Experiment 14: AM Transmission and Reception
 
 !!! info "From the book"
-    Part IV, Analog Communications. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part V, Analog Communications. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

@@ -1,7 +1,7 @@
 # Experiment 34: LTE Cell Search: PSS, SSS and the Physical Cell ID
 
 !!! info "From the book"
-    Part X, 4G LTE. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part XI, 4G LTE. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 
