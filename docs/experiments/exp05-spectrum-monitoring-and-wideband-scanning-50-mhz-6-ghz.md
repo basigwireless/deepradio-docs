@@ -334,7 +334,7 @@ A smartphone always knows which cell, band and channel it is connected to. Cell-
 
 2.  Note the operator, the technology (2G/GSM, 4G/LTE or 5G/NR), the **band** (for example B3, B40 or n78) and the **channel number**: ARFCN for GSM, EARFCN for LTE and NR-ARFCN for 5G. Note also the signal strength (RSRP for LTE and NR).
 
-3.  Calculate the downlink frequency from the channel number. For GSM, use Table 32.1 ([Experiment 32](exp32-gsm-cell-scanning-and-frequency-correction.md)). For LTE: *F*~DL~ = *F*~DL,low~ + 0.1 × (*N*~DL~ − *N*~Offs,DL~) MHz, with the band constants in the table below. For example, EARFCN 1350 in band 3 gives 1805 + 0.1 × (1350 − 1200) = 1820 MHz.
+3.  Calculate the downlink frequency from the channel number. For GSM, use Table 33.1 ([Experiment 33](exp33-gsm-cell-scanning-and-frequency-correction.md)). For LTE: *F*~DL~ = *F*~DL,low~ + 0.1 × (*N*~DL~ − *N*~Offs,DL~) MHz, with the band constants in the table below. For example, EARFCN 1350 in band 3 gives 1805 + 0.1 × (1350 − 1200) = 1820 MHz.
 
 4.  For 5G NR, the NR-ARFCN *N* gives the frequency directly: *F* = 0.005 *N* MHz below 3 GHz, and *F* = 3000 + 0.015 × (*N* − 600000) MHz from 3 to 24.25 GHz. For example, NR-ARFCN 636666 is 3000 + 0.015 × 36666 ≈ 3550 MHz in band n78.
 

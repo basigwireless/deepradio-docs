@@ -1,6 +1,6 @@
 # Experiments
 
-All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form and grouped into the book's fifteen parts. Each page gives the aim, what you will learn, the flowgraphs and the procedure. The theory, results discussion and exercises are in the book, and the numbering here matches it.
+All 58 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form and grouped into the book's fifteen parts. Each page gives the aim, what you will learn, the flowgraphs and the procedure. The theory, results discussion and exercises are in the book, and the numbering here matches it.
 
 !!! tip "Before you start"
     The experiments run in **YESDR Studio**, which is already installed on the Deep Radio<sup>®</sup> units. Start it from the applications menu, or type `yesdr-studio` in a terminal, and open the `.grc` flowgraph named in the experiment. New to YESDR Studio? Begin with [Experiment 1: Your First Flowgraph](exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md).
@@ -59,113 +59,114 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 
 ## Part VI: Digital Communications
 
-*Experiments 15–22*
+*Experiments 15–23*
 
 | No. | Experiment | Aim |
 |---|---|---|
 | 15 | [Matched-Filter Detection of BPSK Symbols](exp15-matched-filter-detection-of-bpsk-symbols.md) | Transmit single BPSK symbols with a chosen pulse shape from the Deep Radio<sup>®</sup> Transmitter, receive them with the Deep Radio<sup>®</sup> Source, and detect each bit with a matched … |
 | 16 | [Pulse Shaping and Eye Diagrams](exp16-pulse-shaping-and-eye-diagrams.md) | Transmit a continuous stream of BPSK symbols over the air with different pulse shapes (square, sinc, raised cosine and root raised cosine), to observe intersymbol interference (ISI) at the … |
-| 17 | [QPSK Link: Synchronisation and BER Measurement](exp17-qpsk-link-synchronisation-and-ber-measurement.md) | Build a complete QPSK link over the air using the standard blocks supplied with YESDR Studio. |
-| 18 | [BPSK Text Link over the Air](exp18-bpsk-text-link-over-the-air.md) | Send a text file over the air with BPSK using the YESDR Studio flowgraphs `BPSK_TX.grc` and `BPSK_RX.grc`, to watch the text arrive at the receiver while it runs, to change the text while … |
-| 19 | [Higher-Order QAM: 16- to 256-QAM](exp19-higher-order-qam-16-to-256-qam.md) | Send a text file over the air with quadrature amplitude modulation (QAM) of order 16, 64, 128 and 256 using the YESDR Studio flowgraphs `QAM_TX.grc` and `QAM_RX.grc`, to see how the bit … |
-| 20 | [Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md) | Send a text file over a QPSK link protected by the four families of channel codes used in modern radio systems (convolutional, turbo, polar and LDPC codes) at code rates of 1/3, 1/2, 2/3 … |
-| 21 | [Jamming and Link Robustness in a Shielded Test Setup](exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md) | Understand how a wideband frequency-hopping jammer works, and to observe, inside a shielded enclosure, how it degrades a known test link that you set up yourself. |
-| 22 | [Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md) | Build a LoRa-style chirp spread spectrum (CSS) link, to send text messages with it at spreading factors 7 to 12, and to see how a receiver decodes packets whose power is far below the noise. |
+| 17 | [Carrier Recovery with the PLL and the Costas Loop](exp17-carrier-recovery-with-the-pll-and-the-costas-loop.md) | Build the two loops that every coherent receiver uses to find the carrier, a phase-locked loop (PLL) for an unmodulated carrier and a Costas loop for BPSK and QPSK, and study their lock range, noise and phase ambiguity … |
+| 18 | [QPSK Link: Synchronisation and BER Measurement](exp18-qpsk-link-synchronisation-and-ber-measurement.md) | Build a complete QPSK link over the air using the standard blocks supplied with YESDR Studio. |
+| 19 | [BPSK Text Link over the Air](exp19-bpsk-text-link-over-the-air.md) | Send a text file over the air with BPSK using the YESDR Studio flowgraphs `BPSK_TX.grc` and `BPSK_RX.grc`, to watch the text arrive at the receiver while it runs, to change the text while … |
+| 20 | [Higher-Order QAM: 16- to 256-QAM](exp20-higher-order-qam-16-to-256-qam.md) | Send a text file over the air with quadrature amplitude modulation (QAM) of order 16, 64, 128 and 256 using the YESDR Studio flowgraphs `QAM_TX.grc` and `QAM_RX.grc`, to see how the bit … |
+| 21 | [Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](exp21-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md) | Send a text file over a QPSK link protected by the four families of channel codes used in modern radio systems (convolutional, turbo, polar and LDPC codes) at code rates of 1/3, 1/2, 2/3 … |
+| 22 | [Jamming and Link Robustness in a Shielded Test Setup](exp22-jamming-and-link-robustness-in-a-shielded-test-setup.md) | Understand how a wideband frequency-hopping jammer works, and to observe, inside a shielded enclosure, how it degrades a known test link that you set up yourself. |
+| 23 | [Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](exp23-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md) | Build a LoRa-style chirp spread spectrum (CSS) link, to send text messages with it at spreading factors 7 to 12, and to see how a receiver decodes packets whose power is far below the noise. |
 
 ## Part VII: Multicarrier Communications: OFDM and OTFS
 
-*Experiments 23–28*
+*Experiments 24–29*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 23 | [OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) | Generate an OFDM signal on a chosen set of subcarriers with a flowgraph built only from default YESDR Studio blocks (OFDM Carrier Allocator, inverse FFT and Cyclic Prefixer), to transmit it … |
-| 24 | [OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) | Type a text message, send it as one OFDM frame from the Deep Radio<sup>®</sup> Transmitter, and receive and decode it with the Deep Radio<sup>®</sup> Source. |
-| 25 | [Image Transmission over OFDM](exp25-image-transmission-over-ofdm.md) | Send a colour or grayscale picture of any size over the OFDM link of Experiment 24. |
-| 26 | [Live Video Streaming over OFDM](exp26-live-video-streaming-over-ofdm.md) | Send live video over the OFDM link of Experiments 24 and 25, from a video file, a USB camera or a YouTube stream. |
-| 27 | [OTFS: Modulation in the Delay–Doppler Domain](exp27-otfs-modulation-in-the-delay-doppler-domain.md) | Transmit coded data with OTFS (orthogonal time frequency space modulation), which places the symbols on a delay-Doppler grid instead of on subcarriers and time slots, over the same radios … |
-| 28 | [Real-Time Audio Streaming over OFDM](exp28-real-time-audio-streaming-over-ofdm.md) | Send sound, from a test tone, a microphone or a sound file, over the OFDM packet link of Experiment 26, at four qualities from 8 kHz ADPCM to 48 kHz uncompressed PCM, and to play it at the … |
+| 24 | [OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](exp24-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) | Generate an OFDM signal on a chosen set of subcarriers with a flowgraph built only from default YESDR Studio blocks (OFDM Carrier Allocator, inverse FFT and Cyclic Prefixer), to transmit it … |
+| 25 | [OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](exp25-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) | Type a text message, send it as one OFDM frame from the Deep Radio<sup>®</sup> Transmitter, and receive and decode it with the Deep Radio<sup>®</sup> Source. |
+| 26 | [Image Transmission over OFDM](exp26-image-transmission-over-ofdm.md) | Send a colour or grayscale picture of any size over the OFDM link of Experiment 25. |
+| 27 | [Live Video Streaming over OFDM](exp27-live-video-streaming-over-ofdm.md) | Send live video over the OFDM link of Experiments 25 and 26, from a video file, a USB camera or a YouTube stream. |
+| 28 | [OTFS: Modulation in the Delay–Doppler Domain](exp28-otfs-modulation-in-the-delay-doppler-domain.md) | Transmit coded data with OTFS (orthogonal time frequency space modulation), which places the symbols on a delay-Doppler grid instead of on subcarriers and time slots, over the same radios … |
+| 29 | [Real-Time Audio Streaming over OFDM](exp29-real-time-audio-streaming-over-ofdm.md) | Send sound, from a test tone, a microphone or a sound file, over the OFDM packet link of Experiment 27, at four qualities from 8 kHz ADPCM to 48 kHz uncompressed PCM, and to play it at the … |
 
 ## Part VIII: Radar and Wireless Sensing
 
-*Experiments 29–30*
+*Experiments 30–31*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 29 | [Bistatic CW Doppler Radar](exp29-bistatic-cw-doppler-radar.md) | Build a continuous-wave (CW) Doppler radar from two separate radios, a transmitter that sends one steady tone and a receiver a few metres away, and to see people, a fan and cars move on a … |
-| 30 | [Indoor Positioning by CSI Fingerprinting](exp30-indoor-positioning-by-csi-fingerprinting.md) | Locate a receiver indoors, where satellite positioning does not reach, from the radio channel itself. |
+| 30 | [Bistatic CW Doppler Radar](exp30-bistatic-cw-doppler-radar.md) | Build a continuous-wave (CW) Doppler radar from two separate radios, a transmitter that sends one steady tone and a receiver a few metres away, and to see people, a fan and cars move on a … |
+| 31 | [Indoor Positioning by CSI Fingerprinting](exp31-indoor-positioning-by-csi-fingerprinting.md) | Locate a receiver indoors, where satellite positioning does not reach, from the radio channel itself. |
 
 ## Part IX: CDMA
-
-*Experiment 31*
-
-| No. | Experiment | Aim |
-|---|---|---|
-| 31 | [Direct-Sequence CDMA: Many Users on One Channel](exp31-direct-sequence-cdma-many-users-on-one-channel.md) | Build a direct-sequence code-division multiple-access (CDMA) downlink, in which one transmitter (the base station) sends a pilot and four users at the same time on the same frequency, and a … |
-
-## Part X: 2G GSM
 
 *Experiment 32*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 32 | [GSM Cell Scanning and Frequency Correction](exp32-gsm-cell-scanning-and-frequency-correction.md) | Scan the GSM-900 band for active base stations, measure the frequency error of the receiver SDR from the frequency correction bursts, and list the identities of the cells received. |
+| 32 | [Direct-Sequence CDMA: Many Users on One Channel](exp32-direct-sequence-cdma-many-users-on-one-channel.md) | Build a direct-sequence code-division multiple-access (CDMA) downlink, in which one transmitter (the base station) sends a pilot and four users at the same time on the same frequency, and a … |
+
+## Part X: 2G GSM
+
+*Experiment 33*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 33 | [GSM Cell Scanning and Frequency Correction](exp33-gsm-cell-scanning-and-frequency-correction.md) | Scan the GSM-900 band for active base stations, measure the frequency error of the receiver SDR from the frequency correction bursts, and list the identities of the cells received. |
 
 ## Part XI: 4G LTE
 
-*Experiments 33–35*
+*Experiments 34–36*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 33 | [LTE Cell Detection with the PSS](exp33-lte-cell-detection-with-the-pss.md) | Find an active LTE cell, view its synchronisation signals in a spectrogram, and detect its primary synchronisation signal (PSS) by correlating the received samples with Zadoff–Chu sequences. |
-| 34 | [LTE Cell Search: PSS, SSS and the Physical Cell ID](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md) | Send an LTE downlink with standard synchronisation and reference signals from the Deep Radio<sup>®</sup> Transmitter, and to find its physical cell ID, frame timing and frequency offset … |
-| 35 | [LTE MIB Decoding: the Physical Broadcast Channel](exp35-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 34, and to decode it with the Deep Radio<sup>®</sup> Receiver: the cell’s bandwidth, PHICH configuration, system frame … |
+| 34 | [LTE Cell Detection with the PSS](exp34-lte-cell-detection-with-the-pss.md) | Find an active LTE cell, view its synchronisation signals in a spectrogram, and detect its primary synchronisation signal (PSS) by correlating the received samples with Zadoff–Chu sequences. |
+| 35 | [LTE Cell Search: PSS, SSS and the Physical Cell ID](exp35-lte-cell-search-pss-sss-and-the-physical-cell-id.md) | Send an LTE downlink with standard synchronisation and reference signals from the Deep Radio<sup>®</sup> Transmitter, and to find its physical cell ID, frame timing and frequency offset … |
+| 36 | [LTE MIB Decoding: the Physical Broadcast Channel](exp36-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 35, and to decode it with the Deep Radio<sup>®</sup> Receiver: the cell’s bandwidth, PHICH configuration, system frame … |
 
 ## Part XII: 5G NR
 
-*Experiments 36–39*
+*Experiments 37–40*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 36 | [5G NR Waveform Generation and Over-the-Air Transmission](exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md) | Generate a 5G New Radio (NR) downlink waveform with a chosen numerology, bandwidth and resource allocation, examine it in Inspectrum, and transmit it over the air with an SDR. |
-| 37 | [5G NR Resource Grid: SSB, Data and Control Channels](exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md) | Build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in … |
-| 38 | [5G NR Cell Search: PSS, SSS and the Physical Cell ID](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) | Build the 5G NR downlink of Experiment 37 in YESDR Studio with the standard PSS and SSS, send it from the Deep Radio<sup>®</sup> Transmitter, and find its physical cell ID, timing and … |
-| 39 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 38, and to decode it with the Deep Radio<sup>®</sup> Receiver: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
+| 37 | [5G NR Waveform Generation and Over-the-Air Transmission](exp37-5g-nr-waveform-generation-and-over-the-air-transmission.md) | Generate a 5G New Radio (NR) downlink waveform with a chosen numerology, bandwidth and resource allocation, examine it in Inspectrum, and transmit it over the air with an SDR. |
+| 38 | [5G NR Resource Grid: SSB, Data and Control Channels](exp38-5g-nr-resource-grid-ssb-data-and-control-channels.md) | Build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in … |
+| 39 | [5G NR Cell Search: PSS, SSS and the Physical Cell ID](exp39-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) | Build the 5G NR downlink of Experiment 38 in YESDR Studio with the standard PSS and SSS, send it from the Deep Radio<sup>®</sup> Transmitter, and find its physical cell ID, timing and … |
+| 40 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp40-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 39, and to decode it with the Deep Radio<sup>®</sup> Receiver: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
 
 ## Part XIII: Cognitive Radio
 
-*Experiment 40*
+*Experiment 41*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 40 | [Spectrum Sensing by Energy Detection](exp40-spectrum-sensing-by-energy-detection.md) | Decide whether a frequency band is occupied by measuring the energy of the received signal and comparing it with a threshold, using a primary-user transmitter flowgraph (ED_TX) that sends … |
+| 41 | [Spectrum Sensing by Energy Detection](exp41-spectrum-sensing-by-energy-detection.md) | Decide whether a frequency band is occupied by measuring the energy of the received signal and comparing it with a threshold, using a primary-user transmitter flowgraph (ED_TX) that sends … |
 
 ## Part XIV: Machine Learning and Deep Learning
 
-*Experiments 41–50*
+*Experiments 42–51*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 41 | [Primary-User Activity Prediction with SVM, CNN and LSTM](exp41-primary-user-activity-prediction-with-svm-cnn-and-lstm.md) | Detect and predict the ON/OFF activity of a primary user with an energy detector and three machine-learning models, a support vector machine (SVM), a one-dimensional convolutional neural … |
-| 42 | [Live Fading-Channel Prediction with Machine Learning](exp42-live-fading-channel-prediction-with-machine-learning.md) | Predict the received power of a fading channel a few milliseconds ahead with machine learning, live, in a YESDR Studio flowgraph. |
-| 43 | [Spectrum Activity Classification with Machine Learning](exp43-spectrum-activity-classification-with-machine-learning.md) | Monitor RF spectrum activity with the Deep Radio<sup>®</sup> Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
-| 44 | [Modulation Classification with Deep Learning (CNN)](exp44-modulation-classification-with-deep-learning-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. |
-| 45 | [Modulation Classification with Classical Machine Learning](exp45-modulation-classification-with-classical-machine-learning.md) | Classify the seven modulations of Experiment 44 (16QAM, 64QAM, BPSK, CPFSK, GFSK, GMSK and QPSK) with five classical machine-learning classifiers (decision tree, k-nearest neighbours, naive … |
-| 46 | [Modulation Classification from Spectra of Signal Powers](exp46-modulation-classification-from-spectra-of-signal-powers.md) | Classify modulations from FFT (Welch power spectrum) features with five classical classifiers, to show why the spectrum of the received signal alone cannot tell BPSK, QPSK, 16QAM and 64QAM … |
-| 47 | [Deep-Learning OFDM Receiver](exp47-deep-learning-ofdm-receiver.md) | Replace the channel estimation, equalisation and demapping of an over-the-air OFDM receiver with a deep neural network (DNN), following Ye, Li and Juang (2018), and to compare the DNN … |
-| 48 | [End-to-End Learned OFDM: Autoencoder Constellations](exp48-end-to-end-learned-ofdm-autoencoder-constellations.md) | Let a neural network design the transmitter as well as the receiver of the coded OFDM link of Experiment 47. |
-| 49 | [Human Activity Recognition from OFDM CSI](exp49-human-activity-recognition-from-ofdm-csi.md) | Use the OFDM link of Experiments 47 and 48 as a sensor. |
-| 50 | [Blind Recognition of Convolutional Codes](exp50-blind-recognition-of-convolutional-codes.md) | Find out, from the received signal alone, which of seven convolutional encoders a QPSK transmitter is using, with the YESDR Studio flowgraphs `CC_TX.grc` and `CC_RX.grc`; to measure the … |
+| 42 | [Primary-User Activity Prediction with SVM, CNN and LSTM](exp42-primary-user-activity-prediction-with-svm-cnn-and-lstm.md) | Detect and predict the ON/OFF activity of a primary user with an energy detector and three machine-learning models, a support vector machine (SVM), a one-dimensional convolutional neural … |
+| 43 | [Live Fading-Channel Prediction with Machine Learning](exp43-live-fading-channel-prediction-with-machine-learning.md) | Predict the received power of a fading channel a few milliseconds ahead with machine learning, live, in a YESDR Studio flowgraph. |
+| 44 | [Spectrum Activity Classification with Machine Learning](exp44-spectrum-activity-classification-with-machine-learning.md) | Monitor RF spectrum activity with the Deep Radio<sup>®</sup> Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
+| 45 | [Modulation Classification with Deep Learning (CNN)](exp45-modulation-classification-with-deep-learning-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. |
+| 46 | [Modulation Classification with Classical Machine Learning](exp46-modulation-classification-with-classical-machine-learning.md) | Classify the seven modulations of Experiment 45 (16QAM, 64QAM, BPSK, CPFSK, GFSK, GMSK and QPSK) with five classical machine-learning classifiers (decision tree, k-nearest neighbours, naive … |
+| 47 | [Modulation Classification from Spectra of Signal Powers](exp47-modulation-classification-from-spectra-of-signal-powers.md) | Classify modulations from FFT (Welch power spectrum) features with five classical classifiers, to show why the spectrum of the received signal alone cannot tell BPSK, QPSK, 16QAM and 64QAM … |
+| 48 | [Deep-Learning OFDM Receiver](exp48-deep-learning-ofdm-receiver.md) | Replace the channel estimation, equalisation and demapping of an over-the-air OFDM receiver with a deep neural network (DNN), following Ye, Li and Juang (2018), and to compare the DNN … |
+| 49 | [End-to-End Learned OFDM: Autoencoder Constellations](exp49-end-to-end-learned-ofdm-autoencoder-constellations.md) | Let a neural network design the transmitter as well as the receiver of the coded OFDM link of Experiment 48. |
+| 50 | [Human Activity Recognition from OFDM CSI](exp50-human-activity-recognition-from-ofdm-csi.md) | Use the OFDM link of Experiments 48 and 49 as a sensor. |
+| 51 | [Blind Recognition of Convolutional Codes](exp51-blind-recognition-of-convolutional-codes.md) | Find out, from the received signal alone, which of seven convolutional encoders a QPSK transmitter is using, with the YESDR Studio flowgraphs `CC_TX.grc` and `CC_RX.grc`; to measure the … |
 
 ## Part XV: Semantic Communications
 
-*Experiments 51–57*
+*Experiments 52–58*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 51 | [Semantic versus Digital Image Transmission over OFDM](exp51-semantic-versus-digital-image-transmission-over-ofdm.md) | Send the same picture over the same OFDM radio link in two ways, as ordinary digital data (bytes, CRC and QPSK) and as analog “semantic” values (the DCT of the picture placed directly on … |
-| 52 | [SoftCast Video over OFDM](exp52-softcast-video-over-ofdm.md) | Send live video over the OFDM link as analog values instead of bits, in the manner of SoftCast. |
-| 53 | [Task-Oriented Video: Sending Detections, Not Pixels](exp53-task-oriented-video-sending-detections-not-pixels.md) | Send, instead of the video, only what a receiver needs for its task. |
-| 54 | [Semantic Video Calling: Sending Face Landmarks](exp54-semantic-video-calling-sending-face-landmarks.md) | Make a video call over the OFDM link in which the pixels of the face are not sent at all. |
-| 55 | [SoftCast Image Transmission: Graceful Degradation with SNR](exp55-softcast-image-transmission-graceful-degradation-with-snr.md) | Send an image over the OFDM link in two ways and compare them as the SNR changes. |
-| 56 | [Deep Joint Source–Channel Coding (Deep JSCC)](exp56-deep-joint-source-channel-coding-deep-jscc.md) | Send images with a learned encoder and decoder (deep joint source-channel coding, Deep JSCC). |
-| 57 | [Task-Oriented Communication: Digit Recognition](exp57-task-oriented-communication-digit-recognition.md) | Send handwritten digits to a receiver whose task is to recognise them, not to display them. |
+| 52 | [Semantic versus Digital Image Transmission over OFDM](exp52-semantic-versus-digital-image-transmission-over-ofdm.md) | Send the same picture over the same OFDM radio link in two ways, as ordinary digital data (bytes, CRC and QPSK) and as analog “semantic” values (the DCT of the picture placed directly on … |
+| 53 | [SoftCast Video over OFDM](exp53-softcast-video-over-ofdm.md) | Send live video over the OFDM link as analog values instead of bits, in the manner of SoftCast. |
+| 54 | [Task-Oriented Video: Sending Detections, Not Pixels](exp54-task-oriented-video-sending-detections-not-pixels.md) | Send, instead of the video, only what a receiver needs for its task. |
+| 55 | [Semantic Video Calling: Sending Face Landmarks](exp55-semantic-video-calling-sending-face-landmarks.md) | Make a video call over the OFDM link in which the pixels of the face are not sent at all. |
+| 56 | [SoftCast Image Transmission: Graceful Degradation with SNR](exp56-softcast-image-transmission-graceful-degradation-with-snr.md) | Send an image over the OFDM link in two ways and compare them as the SNR changes. |
+| 57 | [Deep Joint Source–Channel Coding (Deep JSCC)](exp57-deep-joint-source-channel-coding-deep-jscc.md) | Send images with a learned encoder and decoder (deep joint source-channel coding, Deep JSCC). |
+| 58 | [Task-Oriented Communication: Digit Recognition](exp58-task-oriented-communication-digit-recognition.md) | Send handwritten digits to a receiver whose task is to recognise them, not to display them. |
