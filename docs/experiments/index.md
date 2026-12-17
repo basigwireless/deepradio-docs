@@ -118,7 +118,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 |---|---|---|
 | 33 | [LTE Cell Detection with the PSS](exp33-lte-cell-detection-with-the-pss.md) | Find an active LTE cell, view its synchronisation signals in a spectrogram, and detect its primary synchronisation signal (PSS) by correlating the received samples with Zadoff–Chu sequences. |
 | 34 | [LTE Cell Search: PSS, SSS and the Physical Cell ID](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md) | Send an LTE downlink with standard synchronisation and reference signals from the Deep Radio<sup>®</sup> Transmitter, and to find its physical cell ID, frame timing and frequency offset … |
-| 35 | [LTE MIB Decoding: the Physical Broadcast Channel](exp35-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 34, and to decode it with an RTL-SDR: the cell’s bandwidth, PHICH configuration, system frame … |
+| 35 | [LTE MIB Decoding: the Physical Broadcast Channel](exp35-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 34, and to decode it with the Deep Radio<sup>®</sup> Receiver: the cell’s bandwidth, PHICH configuration, system frame … |
 
 ## Part XII: 5G NR
 
@@ -129,7 +129,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 36 | [5G NR Waveform Generation and Over-the-Air Transmission](exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md) | Generate a 5G New Radio (NR) downlink waveform with a chosen numerology, bandwidth and resource allocation, examine it in Inspectrum, and transmit it over the air with an SDR. |
 | 37 | [5G NR Resource Grid: SSB, Data and Control Channels](exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md) | Build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in … |
 | 38 | [5G NR Cell Search: PSS, SSS and the Physical Cell ID](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) | Build the 5G NR downlink of Experiment 37 in YESDR Studio with the standard PSS and SSS, send it from the Deep Radio<sup>®</sup> Transmitter, and find its physical cell ID, timing and … |
-| 39 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 38, and to decode it with an RTL-SDR: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
+| 39 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 38, and to decode it with the Deep Radio<sup>®</sup> Receiver: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
 
 ## Part XIII: Cognitive Radio
 

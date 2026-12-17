@@ -21,7 +21,7 @@ To replace the channel estimation, equalisation and demapping of an over-the-air
 
 -   How to compare two receivers by bit error rate (BER) and frame error rate (FER)
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks; the flowgraphs `OFDM_TX_coded_v4.grc` and `OFDM_RX_coded_dnn.grc`; the trained weights `dnn_ofdm_rx.npz`; and the scripts `train_dnn_ofdm.py` and `finetune_dnn_ota.py`, which need only Python and NumPy. Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) and [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) (OFDM) and 30 (deep learning) should be done first.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks; the flowgraphs `OFDM_TX_coded_v4.grc` and `OFDM_RX_coded_dnn.grc`; the trained weights `dnn_ofdm_rx.npz`; and the scripts `train_dnn_ofdm.py` and `finetune_dnn_ota.py`, which need only Python and NumPy. Experiments [23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) and [24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) (OFDM) and 30 (deep learning) should be done first.
 
 ## The flowgraphs
 

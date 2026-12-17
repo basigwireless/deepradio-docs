@@ -52,7 +52,7 @@ Two flowgraphs are used. They are in the `flowgraphs` folder of the course files
 
 ### Receiver: AM_RX
 
-**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The RTL-SDR is tuned 250 kHz below the station and delivers 1.92 MS/s. The first Frequency Sink shows the captured band, with the station 250 kHz right of centre.
+**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The Deep Radio<sup>®</sup> Receiver is tuned 250 kHz below the station and delivers 1.92 MS/s. The first Frequency Sink shows the captured band, with the station 250 kHz right of centre.
 
 **Step 2 – Channel selection (Frequency Xlating FIR Filter, Low Pass Filter).** The Frequency Xlating FIR Filter shifts the station (plus the Frequency offset correction) to 0 Hz, keeps ±60 kHz and decimates by 8 to 240 kS/s. The Low Pass Filter then keeps the channel, ±3, ±5 or ±10 kHz as chosen, and decimates by 5 to 48 kS/s. The second Frequency Sink shows the channel, with the carrier and both sidebands.
 

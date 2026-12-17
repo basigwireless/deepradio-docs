@@ -5,7 +5,7 @@
 
 ## Aim
 
-To put a standard MIB on the PBCH of the 5G NR downlink of [Experiment 38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md), and to decode it with an RTL-SDR: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 are.
+To put a standard MIB on the PBCH of the 5G NR downlink of [Experiment 38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md), and to decode it with the Deep Radio<sup>®</sup> Receiver: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 are.
 
 ## Overview
 
@@ -33,4 +33,4 @@ The PCI of [Experiment 38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell
 
 ## Conclusion
 
-The receiver of [Experiment 38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) went one step further and decoded the MIB from the PBCH: a polar-coded block of 56 bits, spread over 3.6 MHz, of which an RTL-SDR at 2.4 MS/s sees little more than half. The list decoder recovers it all the same, and the MIB gives the SFN and where CORESET#0 and SIB1 are, the next steps of a phone.
+The receiver of [Experiment 38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) went one step further and decoded the MIB from the PBCH: a polar-coded block of 56 bits, spread over 3.6 MHz, of which the Deep Radio<sup>®</sup> Receiver at 2.4 MS/s sees little more than half. The list decoder recovers it all the same, and the MIB gives the SFN and where CORESET#0 and SIB1 are, the next steps of a phone.

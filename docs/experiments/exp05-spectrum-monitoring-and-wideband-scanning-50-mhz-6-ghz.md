@@ -21,7 +21,7 @@ To observe the radio spectrum with a software-defined radio, live and over wide 
 
 -   Which frequency bands are used for 2G, 4G and 5G in India, how to recognise GSM, LTE, 5G NR and Wi-Fi signals and FDD and TDD operation, and how to confirm them with a smartphone app
 
-**Hardware:** Deep Radio<sup>®</sup> Receiver (50 MHz – 1.7 GHz, up to 2.4 MS/s) for the bands below 1.7 GHz; the Deep Radio<sup>®</sup> Transmitter unit (its SDR receives from 50 MHz to 6 GHz, at up to 20 MS/s) for the full range up to 6 GHz, or a LimeSDR (up to 3.8 GHz); a wideband antenna. **Software:** YESDR Studio, GQRX, Python 3 with NumPy and Matplotlib. **Optional:** an Android or iOS smartphone.
+**Hardware:** Deep Radio<sup>®</sup> Receiver (50 MHz – 1.7 GHz, up to 2.4 MS/s) for the bands below 1.7 GHz; the Deep Radio<sup>®</sup> Transmitter unit (its SDR receives from 50 MHz to 6 GHz, at up to 20 MS/s) for the full range up to 6 GHz; a wideband antenna. **Software:** YESDR Studio, GQRX, Python 3 with NumPy and Matplotlib. **Optional:** an Android or iOS smartphone.
 
 ## Procedure
 
@@ -68,21 +68,9 @@ This first flowgraph shows a live spectrum and waterfall around any frequency fr
 | 3300 MHz (n78)       | 3310 to 3660 MHz in 20 MHz steps | 20 MS/s         | Wide 5G NR blocks                       |
 | Wi-Fi 2.4 GHz (WLAN) | 2412, 2437 and 2462 MHz          | 20 MS/s         | Wi-Fi channels 1, 6, 11; Bluetooth dots |
 
-#### With a LimeSDR: LIME_BAND_VIEWER.grc
-
-Parts A, B and C can also be done with a **LimeSDR** (LimeSDR-USB or LimeSDR Mini) in place of the Deep Radio<sup>®</sup> Source, using two ready-made flowgraphs in the `flowgraphs` folder of the course files. Both carry the YESDR Studio banner and use the **LimeSDR Source** block of YESDR Studio (SoapySDR with the LimeSuite driver). The LimeSDR-USB receives from 100 kHz to 3.8 GHz and the LimeSDR Mini from 10 MHz to 3.5 GHz, so the Mini cannot reach the top of the n78 band. The LimeSDR Mini samples at up to 30.72 MS/s; the LimeSDR-USB reaches 56 MS/s or more, but only on a USB 3 port. The block’s analogue filter bandwidth is set equal to the sample rate, and its gain runs from −12 to 61 dB.
-
-This flowgraph replaces the one built by hand in Part A. A **Band preset** chooser tunes straight to the downlink of each Indian band of the table “Mobile bands used in India” (FM, B28, B5, B8, B3, B1, B40, Wi-Fi 2.4 GHz, B41 and three views of n78), and a label shows the band’s allotment; with the preset set to *Manual*, the slider tunes anywhere from 50 MHz to 3.8 GHz. A Frequency Sink (FFT size 4096) and a Waterfall Sink with fixed scales show the band; enable **Max Hold** in the Frequency Sink’s control panel to keep the peaks visible. The sample rate chooser sets the width of the view (5 to 56 MS/s).
-
-1.  Connect the LimeSDR and a wideband antenna, open `LIME_BAND_VIEWER.grc` and run it.
-
-2.  Step through the band presets, at 20 MS/s for the narrower bands and at the highest rate your LimeSDR and USB port allow for the wide ones, and note what you see in each band, as in the steps above. The same viewer can be used for Part B.
-
-3.  If the terminal prints the letter **O** repeatedly, samples are being lost: choose a lower sample rate.
-
 ### Part B: Signal level, SNR, frequency error and trace modes
 
-Use the live band viewer of Part A (with the Deep Radio<sup>®</sup> Source, the Deep Radio<sup>®</sup> Receiver or the LimeSDR).
+Use the live band viewer of Part A (with the Deep Radio<sup>®</sup> Source or the Deep Radio<sup>®</sup> Receiver).
 
 1.  **Gain and SNR.** Tune to a strong FM station. Read the signal peak and the noise floor next to it on the Frequency Sink at three gain settings, calculate the SNR with Equation (5.3), and fill in the observation table. Find the gain that gives the best SNR without overload: when the receiver overloads, the noise floor rises and false copies of strong signals appear.
 
@@ -222,40 +210,6 @@ plt.tight_layout(); plt.savefig('sweep.png', dpi=150); plt.show()
 6.  **Results.** All captures are joined, saved to `sweep.csv`, and neighbouring occupied bins are merged into frequency ranges, which are printed together with the matching Indian band. Finally the spectrum is plotted with the bands shaded and saved as `sweep.png`.
 
 **Notes.** If the terminal shows the letter **O** repeatedly, samples are being lost (overflow) because the computer or the USB connection cannot keep up with 20 MS/s: reduce `FS` to 10e6. The levels are relative (dB with respect to the ADC full scale) and depend on the gain and the antenna; most small telescopic antennas work well up to about 1 GHz and poorly at 3.5 GHz, so use a wideband antenna for the upper bands.
-
-#### With a LimeSDR: LIME_SWEEP.grc, the whole sweep inside the flowgraph
-
-This flowgraph does the work of the sweep script without a separate program. The LimeSDR samples pass through **Stream to Vector**, **FFT** (size `fft_len` = 1024, Blackman–Harris window, shifted), **Complex to Mag\^2** and **Integrate** (`n_avg` = 100), as in Figure 4.3. The averaged spectra go to the **Sweep Controller**, an Embedded Python block that does what the sweep script does:
-
-1.  it retunes the LimeSDR by sending a message {`’freq’`: *f*~c~} to the source’s **cmd** message port;
-
-2.  it throws away the spectra already waiting and those of the next `settle` seconds (50 ms), which may still hold samples from before the retune;
-
-3.  it keeps the central 80 % of the next spectrum, without the bins around DC, and moves on by 0.8 *f*~s~ (Equation 5.5);
-
-4.  after the last step it prints the occupied frequency ranges, with the Indian band of each, in the terminal, and writes `sweep.csv`.
-
-A bin counts as occupied when it is more than the chosen threshold (10 dB) above the noise floor. The floor is taken as the lowest 10th percentile of the capture and of its three neighbours on each side, so that a capture completely filled by one wide signal, such as a 100 MHz n78 carrier, is still measured against the real noise floor. A Vector Sink shows the joined spectrum from the start to the stop frequency, building up step by step as the sweep goes on, together with the detection threshold; a Number Sink shows the current centre frequency, the progress of the sweep and the duration of the last sweep, and a Frequency Sink shows the current capture. With the Sweep Controller connected to a simulated radio, a test spectrum containing an FM station, a GSM carrier, LTE blocks of 9 and 18 MHz and a 100 MHz 5G block was swept in 235 steps at 20 MS/s and 153 steps at 30.72 MS/s, and every signal was reported in the right band with its correct width, including the whole 100 MHz block.
-
-1.  Open `LIME_SWEEP.grc` and run it. Set the sample rate (20 MS/s is safe on any LimeSDR and USB port) and the gain.
-
-2.  Watch the joined spectrum build up. A full sweep from 50 MHz to 3.8 GHz takes about 235 steps at 20 MS/s; with the 50 ms settling time this is about 15 s (Equation 5.6).
-
-3.  When a sweep finishes, read the list of occupied ranges in the terminal and compare it with Figure 5.6 and the band table. The next sweep starts at once; `sweep.csv` always holds the last complete sweep.
-
-4.  To look at one band more closely, set the sweep start and stop around it, for example 1800 to 1900 MHz.
-
-**Controls of the LimeSDR flowgraphs**
-
-| **Control**                      | **Options / range**                                   | **Meaning**                                                         |
-|:---------------------------------|:------------------------------------------------------|:--------------------------------------------------------------------|
-| Sample rate (both)               | 5, 10, 20, 30.72, 40, 56 MS/s (20)                    | Width of each capture; 40 and 56 MS/s need a LimeSDR-USB on USB 3.  |
-| LimeSDR gain (both)              | −12 to 61 dB (30)                                     | Receive gain; reduce it if the noise floor rises with it.           |
-| Band preset (viewer)             | Manual, FM, B28, B5, B8, B3, B1, B40, Wi-Fi, B41, n78 | Tunes to the downlink of the band.                                  |
-| Manual centre frequency (viewer) | 50 – 3800 MHz (942.5)                                 | Used when the preset is Manual.                                     |
-| Sweep start and stop (sweep)     | 50 – 3800 MHz (50 and 3800)                           | Frequency range of the sweep.                                       |
-| Threshold (sweep)                | 3 – 30 dB (10)                                        | How far above the noise floor a bin must be to count as occupied.   |
-| Wait after each retune (sweep)   | 0.01 – 0.5 s (0.05)                                   | Settling time; increase it if the edges of the captures look wrong. |
 
 #### Effect of the FFT size and the crop
 

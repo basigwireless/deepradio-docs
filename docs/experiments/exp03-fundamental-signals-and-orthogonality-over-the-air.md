@@ -21,7 +21,7 @@ To transmit the fundamental signals of signal processing (the impulse, step, rec
 
 -   How a phase or frequency error at the receiver destroys orthogonality and causes crosstalk, and how a pilot removes it
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, and the two flowgraphs `FSO_TX.grc` and `FSO_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Fundamental Signal Generator** at the transmitter and the **Orthogonality Analyzer** at the receiver.
 
 ## The flowgraphs
 
@@ -59,7 +59,7 @@ Figure 3.5 shows the transmitter. The **Fundamental Signal Generator** (Embedded
 
 ### Receiver: FSO_RX
 
-Figure 3.6 shows the receiver. The **Deep Radio<sup>®</sup> Source** receives 1.92 MS/s at 866 MHz (the RTL-SDR accepts only certain rates, such as 1.92 and 2.048 MS/s, but not 2 MS/s); a raw **Frequency Sink** shows the whole 1.92 MHz band, with the signal 250 kHz above the centre and the DC spike at the centre. The **Frequency Xlating FIR Filter** shifts the signal down by 250 kHz plus the frequency offset correction, low-pass filters it to 60 kHz and decimates by 8 to 240 kS/s. The **Orthogonality Analyzer** (Embedded Python block) then does the analysis chosen by the Analysis control, passes the signal to a Time Sink and a Frequency Sink, and puts four readings on a **Number Sink**.
+Figure 3.6 shows the receiver. The **Deep Radio<sup>®</sup> Source** receives 1.92 MS/s at 866 MHz (the Deep Radio<sup>®</sup> Receiver accepts only certain rates, such as 1.92 and 2.048 MS/s, but not 2 MS/s); a raw **Frequency Sink** shows the whole 1.92 MHz band, with the signal 250 kHz above the centre and the DC spike at the centre. The **Frequency Xlating FIR Filter** shifts the signal down by 250 kHz plus the frequency offset correction, low-pass filters it to 60 kHz and decimates by 8 to 240 kS/s. The **Orthogonality Analyzer** (Embedded Python block) then does the analysis chosen by the Analysis control, passes the signal to a Time Sink and a Frequency Sink, and puts four readings on a **Number Sink**.
 
 ![Receiver flowgraph FSO_RX (block diagram)](images/exp03-fig2.webp)
 

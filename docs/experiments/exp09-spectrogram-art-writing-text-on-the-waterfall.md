@@ -19,13 +19,13 @@ To write text into the radio spectrum: to build a transmitter whose signal, seen
 
 -   What intermodulation is, and why a signal made of hundreds of tones shows it at once when an amplifier is driven too hard
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter (HackRF) and Receiver (RTL-SDR) with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, Pillow (for drawing the text), and the flowgraphs `WFTEXT_TX.grc` and `WFTEXT_RX.grc`. The Deep Radio<sup>®</sup> app can also show the text on its waterfall.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and Receiver with antennas at 865–867 MHz at low power, or a cable with a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, Pillow (for drawing the text), and the flowgraphs `WFTEXT_TX.grc` and `WFTEXT_RX.grc`. The Deep Radio<sup>®</sup> app can also show the text on its waterfall.
 
 ## The flowgraphs
 
 ### Transmitter: WFTEXT_TX
 
-The **Waterfall Text Sender**, an Embedded Python block, draws the text typed in the **Text** box (a **QT GUI Message Edit Box** connected to its `text` port) with Pillow, turns each row into the amplitudes of the 4096 tones, and produces the signal one hop at a time. A **Multiply Const** (0.7) sets the level for the **Deep Radio<sup>®</sup> Sink** (HackRF, 2 MS/s, TX VGA gain slider), and a **QT GUI Frequency Sink** shows the transmitted spectrum. The `image` port shows the text picture in the **Image Viewer** window with the row on the air in red, and the `info` port writes the size of the text in pixels and kHz, its position, the time per pass and the number of passes sent.
+The **Waterfall Text Sender**, an Embedded Python block, draws the text typed in the **Text** box (a **QT GUI Message Edit Box** connected to its `text` port) with Pillow, turns each row into the amplitudes of the 4096 tones, and produces the signal one hop at a time. A **Multiply Const** (0.7) sets the level for the **Deep Radio<sup>®</sup> Sink** (2 MS/s, TX VGA gain slider), and a **QT GUI Frequency Sink** shows the transmitted spectrum. The `image` port shows the text picture in the **Image Viewer** window with the row on the air in red, and the `info` port writes the size of the text in pixels and kHz, its position, the time per pass and the number of passes sent.
 
 ```python
 def _next_frame(self):                       # one hop of 2048 samples (1 ms)
@@ -44,13 +44,13 @@ def _next_frame(self):                       # one hop of 2048 samples (1 ms)
 
 ### Receiver: WFTEXT_RX
 
-The receiver is the simplest of the book: the **Deep Radio<sup>®</sup> Source** (RTL-SDR) at 2.048 MS/s feeds a **QT GUI Waterfall Sink** (FFT size 2048, update time 0.03 s, Blackman–Harris window) and a **QT GUI Frequency Sink**. Two sliders set the colour scale of the waterfall: the level below which it is dark and the level above which it is bright.
+The receiver is the simplest of the book: the **Deep Radio<sup>®</sup> Source** at 2.048 MS/s feeds a **QT GUI Waterfall Sink** (FFT size 2048, update time 0.03 s, Blackman–Harris window) and a **QT GUI Frequency Sink**. Two sliders set the colour scale of the waterfall: the level below which it is dark and the level above which it is bright.
 
 **Table 9.1: Flowgraphs and controls**
 
 | **Flowgraph or control**            | **What it does**                                                                                                                            |
 |:------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-| `WFTEXT_TX.grc`                     | Waterfall Text Sender, Image Viewer (text picture, row on the air in red), Deep Radio<sup>®</sup> Sink (HackRF), transmitted spectrum                   |
+| `WFTEXT_TX.grc`                     | Waterfall Text Sender, Image Viewer (text picture, row on the air in red), Deep Radio<sup>®</sup> Sink, transmitted spectrum                   |
 | Text                                | The message; `|` starts a new line, long lines are wrapped to fit the band. Press Enter                                                     |
 | Letter width                        | Bandwidth of one pixel column: 3, 5 or 8 kHz (8 kHz for the coarser waterfall of the Deep Radio<sup>®</sup> app)                                        |
 | Letter height                       | Height of the letters in pixel rows: 12, 16 or 24                                                                                           |
@@ -59,7 +59,7 @@ The receiver is the simplest of the book: the **Deep Radio<sup>®</sup> Source**
 | Repeat                              | Send the text again and again, with a gap, or once                                                                                          |
 | Receiver waterfall                  | Order of the rows: YESDR Studio (newest line at the bottom: top row first) or the Deep Radio<sup>®</sup> app (newest line at the top: bottom row first) |
 | Transmit                            | On, or Off to pause                                                                                                                         |
-| `WFTEXT_RX.grc`                     | RTL-SDR at 2.048 MS/s, waterfall and spectrum                                                                                               |
+| `WFTEXT_RX.grc`                     | Deep Radio<sup>®</sup> Receiver at 2.048 MS/s, waterfall and spectrum                                                                                               |
 | Waterfall: dark below, bright above | Colour scale of the waterfall in dB; raise the first until the noise is dark                                                                |
 
 ## Procedure
@@ -90,7 +90,7 @@ The receiver is the simplest of the book: the **Deep Radio<sup>®</sup> Source**
 
 ### Part D: The phone
 
-1.  Open the Deep Radio<sup>®</sup> app with the RTL-SDR on the phone at the same frequency. Set **Receiver waterfall** to the Deep Radio<sup>®</sup> app and **Letter width** to 8 kHz. Can you read the text on the phone?
+1.  Open the Deep Radio<sup>®</sup> app with a receiver SDR on the phone at the same frequency. Set **Receiver waterfall** to the Deep Radio<sup>®</sup> app and **Letter width** to 8 kHz. Can you read the text on the phone?
 
 **Table 9.2: Your observations**
 

@@ -18,8 +18,8 @@ YESDR Studio version 2.0.0 runs on Ubuntu 22.04. In Python code its package is i
 
 | Deep Radio block | What it does |
 |---|---|
-| Deep Radio Receiver (Deep Radio Source) | Receives with the receiver SDR. It tunes 250 kHz off-centre and shifts the signal back in software, so the DC spike never sits on the signal. It has a carrier-offset correction and an optional channel filter, and the frequency, gain and offset can be changed while it runs. |
-| Deep Radio Transmitter (Deep Radio Sink) | Transmits with the transmitter SDR, with a *Transmit* on/off switch and IF gain and RF amplifier settings. Use whole-MHz sample rates, such as 2 MS/s. |
+| Deep Radio<sup>®</sup> Receiver (Deep Radio Source) | Receives with the receiver SDR. It tunes 250 kHz off-centre and shifts the signal back in software, so the DC spike never sits on the signal. It has a carrier-offset correction and an optional channel filter, and the frequency, gain and offset can be changed while it runs. |
+| Deep Radio<sup>®</sup> Transmitter (Deep Radio Sink) | Transmits with the transmitter SDR, with a *Transmit* on/off switch and IF gain and RF amplifier settings. Use whole-MHz sample rates, such as 2 MS/s. |
 | Deep Radio Lab Header | A banner across the top of an experiment window that shows the experiment title. |
 
 ## Starting and updating

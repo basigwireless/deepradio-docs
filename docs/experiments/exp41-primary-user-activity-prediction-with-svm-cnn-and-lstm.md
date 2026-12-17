@@ -21,7 +21,7 @@ To detect and predict the ON/OFF activity of a primary user with an energy detec
 
 -   How to train, save, reload and run a model inside a running flowgraph
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Part A needs no radio. **Software:** YESDR Studio and the three flowgraphs `ONOFF_TX.grc`, `ONOFF_RX.grc` and `ONOFF_SIM.grc` in the `flowgraphs` folder of the course files. The learner needs **scikit-learn** (SVM) and **TensorFlow** with Keras (CNN and LSTM) installed in the same Python as YESDR Studio, for example with `python3 -m pip install scikit-learn tensorflow`. If one of them is missing, the flowgraph still runs and the status line says which model cannot be used.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Part A needs no radio. **Software:** YESDR Studio and the three flowgraphs `ONOFF_TX.grc`, `ONOFF_RX.grc` and `ONOFF_SIM.grc` in the `flowgraphs` folder of the course files. The learner needs **scikit-learn** (SVM) and **TensorFlow** with Keras (CNN and LSTM) installed in the same Python as YESDR Studio, for example with `python3 -m pip install scikit-learn tensorflow`. If one of them is missing, the flowgraph still runs and the status line says which model cannot be used.
 
 ## The flowgraphs
 
@@ -35,7 +35,7 @@ Three flowgraphs are used. All carry the YESDR Studio banner and keep every disp
 
 ### Receiver: ONOFF_RX
 
-**Step 1 – Capture and band selection.** The RTL-SDR delivers IQ samples at 1.92 MS/s. A **Frequency Xlating FIR Filter** shifts the primary user from 250 kHz to 0 Hz (plus the Frequency offset correction), keeps ±100 kHz and decimates by 8, giving 240 kS/s, the rate of Equation (41.2). An optional **Noise Source** lowers the SNR. A **Constant Source** of −1 tells the learner that the true state is unknown.
+**Step 1 – Capture and band selection.** The Deep Radio<sup>®</sup> Receiver delivers IQ samples at 1.92 MS/s. A **Frequency Xlating FIR Filter** shifts the primary user from 250 kHz to 0 Hz (plus the Frequency offset correction), keeps ±100 kHz and decimates by 8, giving 240 kS/s, the rate of Equation (41.2). An optional **Noise Source** lowers the SNR. A **Constant Source** of −1 tells the learner that the true state is unknown.
 
 **Step 2 – The ON/OFF Learner.** This Embedded Python block cuts the samples into windows of *N* = 200 and, for each window, computes *E*~k~ (Equation 41.1) and the energy-detector decision (Equation 41.3). It also:
 

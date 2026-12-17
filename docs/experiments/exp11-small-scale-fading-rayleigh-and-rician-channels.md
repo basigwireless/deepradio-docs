@@ -44,7 +44,7 @@ if model == 2:
 
 ### Receiver: FADING_RX
 
-**Step 1 – Capture and channel selection (Deep Radio<sup>®</sup> Source, Frequency Xlating FIR Filter, Low Pass Filter).** The RTL-SDR delivers 1.92 MS/s. The Frequency Xlating FIR Filter shifts the tone (plus the Frequency offset correction) to 0 Hz, keeps ±10 kHz and decimates by 40 to 48 kS/s; the Low Pass Filter keeps ±1.5 kHz and decimates by 12 to 4 kS/s. The narrow channel removes most of the receiver noise (a 3 kHz band out of 1.92 MHz, about 28 dB less noise), which matters because noise also has a Rayleigh envelope and would make any weak signal look like Rayleigh fading. The Doppler spread of at most ±200 Hz fits easily inside it.
+**Step 1 – Capture and channel selection (Deep Radio<sup>®</sup> Source, Frequency Xlating FIR Filter, Low Pass Filter).** The Deep Radio<sup>®</sup> Receiver delivers 1.92 MS/s. The Frequency Xlating FIR Filter shifts the tone (plus the Frequency offset correction) to 0 Hz, keeps ±10 kHz and decimates by 40 to 48 kS/s; the Low Pass Filter keeps ±1.5 kHz and decimates by 12 to 4 kS/s. The narrow channel removes most of the receiver noise (a 3 kHz band out of 1.92 MHz, about 28 dB less noise), which matters because noise also has a Rayleigh envelope and would make any weak signal look like Rayleigh fading. The Doppler spread of at most ±200 Hz fits easily inside it.
 
 **Step 2 – Coarse offset (AM Meter).** The same block as in AM_RX ([Experiment 14](exp14-am-transmission-and-reception.md)) measures the frequency offset of the tone at 48 kS/s, over ±10 kHz. The two radios’ oscillators may differ by several kilohertz; add the reading to the Frequency offset correction until the tone is inside the ±1.5 kHz channel.
 

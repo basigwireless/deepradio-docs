@@ -23,7 +23,7 @@ To transmit a continuous stream of BPSK symbols over the air with different puls
 
 -   How truncating a pulse to a finite number of symbols brings back some ISI
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and SciPy, and the two flowgraphs `ISI_TX.grc` and `ISI_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Pulse-Shaped Symbol Generator** at the transmitter and the **Eye and ISI Analyzer** at the receiver. [Experiment 15](exp15-matched-filter-detection-of-bpsk-symbols.md) looked at a single symbol on its own; this experiment sends symbols back to back, which is where ISI appears.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks and SciPy, and the two flowgraphs `ISI_TX.grc` and `ISI_RX.grc`. Each contains one Embedded Python block ([Experiment 2](exp02-custom-signal-processing-blocks-in-python.md)): the **Pulse-Shaped Symbol Generator** at the transmitter and the **Eye and ISI Analyzer** at the receiver. [Experiment 15](exp15-matched-filter-detection-of-bpsk-symbols.md) looked at a single symbol on its own; this experiment sends symbols back to back, which is where ISI appears.
 
 ## The flowgraphs
 
@@ -106,7 +106,7 @@ $$r = \frac{1 - (1 - 2P_{b})^{3}}{2} \quad \Rightarrow \quad P_{b} = \frac{1 - (
 
 4.  If the eye is a tangle of curves instead of an eye, check first that the **Symbol rate** is the same on both flowgraphs: the two flowgraphs run on different machines and their controls are not linked. Reading 4 is a quick check: with RRC and α = 0.35 it should be about 1.16*R*~s~ (11.6 kHz at 10 kBd); about 23 kHz or 5.8 kHz means the transmitter is at 20 or 5 kBd. Then check that the pulse, α and span match, that Reading 5 is well inside ±10 kHz (if not, repeat step 2), and that the signal is centred in the 240 kS/s spectrum.
 
-5.  The flowgraph `ISI_LOOPBACK.grc` joins the same two Embedded Python blocks through a simulated channel (frequency offset, noise and the 2 to 1.92 MS/s rate change) with no radios. It shows what the eye should look like, and is useful for preparing the experiment. A message such as `[R82XX] PLL not locked!` from the RTL-SDR means that its tuner did not lock to the requested frequency; restart the receiver or tune a little away from 866 MHz on both radios.
+5.  The flowgraph `ISI_LOOPBACK.grc` joins the same two Embedded Python blocks through a simulated channel (frequency offset, noise and the 2 to 1.92 MS/s rate change) with no radios. It shows what the eye should look like, and is useful for preparing the experiment. A message such as `[R82XX] PLL not locked!` from the Deep Radio<sup>®</sup> Receiver means that its tuner did not lock to the requested frequency; restart the receiver or tune a little away from 866 MHz on both radios.
 
 ### Part B: Pulse shapes, bandwidth and the eye
 

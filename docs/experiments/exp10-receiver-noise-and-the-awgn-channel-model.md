@@ -25,7 +25,7 @@ To observe the noise of the Deep Radio<sup>®</sup> Receiver with no signal pres
 
 The flowgraph is in the `flowgraphs` folder of the course files as `AWGN_RX.grc` (Deep Radio<sup>®</sup> Receiver). It carries the YESDR Studio banner.
 
-**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The RTL-SDR delivers IQ samples at 1.92 MS/s at the chosen centre frequency and gain (400 MHz and 0 dB by default).
+**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The Deep Radio<sup>®</sup> Receiver delivers IQ samples at 1.92 MS/s at the chosen centre frequency and gain (400 MHz and 0 dB by default).
 
 **Step 2 – Optional test signals (Multiply Const, Signal Source, Noise Source, Add).** Three signals are added, which is Equation (10.1): the receiver samples (which can be switched off), a complex test tone *x*(*t*) of chosen amplitude and frequency, and ideal complex Gaussian noise generated in software with a chosen σ per component. Both test signals are off by default. The tone shows what happens when a signal is added to the noise; the simulated noise is a reference that follows the AWGN model exactly.
 

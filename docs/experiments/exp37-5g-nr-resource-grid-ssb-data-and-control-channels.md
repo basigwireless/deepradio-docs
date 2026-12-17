@@ -5,7 +5,7 @@
 
 ## Aim
 
-To build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in the time and frequency domains, and to save it for transmission over the air. Experiments [38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) and [39](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) then build the same downlink in YESDR Studio and receive it with an RTL-SDR, as a phone does.
+To build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in the time and frequency domains, and to save it for transmission over the air. Experiments [38](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) and [39](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) then build the same downlink in YESDR Studio and receive it with the Deep Radio<sup>®</sup> Receiver, as a phone does.
 
 ## What you will learn
 

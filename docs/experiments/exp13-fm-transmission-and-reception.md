@@ -53,7 +53,7 @@ Two flowgraphs are used. They are in the `flowgraphs` folder of the course files
 
 ### Receiver: FM_RX
 
-**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The RTL-SDR is tuned 250 kHz below the station and delivers complex samples at 1.92 MS/s, covering ±0.96 MHz. The first Frequency Sink shows this whole captured band: the wanted station 250 kHz right of centre, the neighbouring stations, and the receiver’s DC spike at the centre, away from the station.
+**Step 1 – Capture (Deep Radio<sup>®</sup> Source).** The Deep Radio<sup>®</sup> Receiver is tuned 250 kHz below the station and delivers complex samples at 1.92 MS/s, covering ±0.96 MHz. The first Frequency Sink shows this whole captured band: the wanted station 250 kHz right of centre, the neighbouring stations, and the receiver’s DC spike at the centre, away from the station.
 
 **Step 2 – Channel selection and decimation (Frequency Xlating FIR Filter).** The filter shifts the station (plus the Frequency offset correction) to 0 Hz, keeps ±100 kHz with a 20 kHz transition, and decimates by 8, so the rest of the receiver runs at 240 kS/s. By Carson’s rule (Equation 13.3) a mono broadcast signal needs about 180 kHz, so the ±100 kHz pass band keeps the whole signal, and the neighbouring stations, 200 kHz away, are removed before they can alias. The second Frequency Sink shows the station after filtering and decimation.
 

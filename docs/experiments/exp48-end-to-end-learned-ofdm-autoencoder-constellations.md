@@ -19,7 +19,7 @@ To let a neural network design the transmitter as well as the receiver of the co
 
 -   Where end-to-end learning gains and where it cannot: shaping gain, channel estimation errors and the power amplifier in OFDM
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Parts A and B need no radio. **Software:** YESDR Studio with the flowgraphs `AE_OFDM_TX.grc`, `AE_OFDM_RX.grc` and `AE_OFDM_SIM.grc`; the files `ae_ofdm.npz` (trained autoencoder) and `dnn_ofdm_rx.npz` (the receiver of [Experiment 47](exp47-deep-learning-ofdm-receiver.md)); the scripts `train_autoencoder_ofdm.py` (needs TensorFlow), `finetune_ae_ota.py`, `train_dnn_ofdm.py` and `finetune_dnn_ota.py`. All are in the `flowgraphs` folder. [Experiment 47](exp47-deep-learning-ofdm-receiver.md) is the background: read it first.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator; Parts A and B need no radio. **Software:** YESDR Studio with the flowgraphs `AE_OFDM_TX.grc`, `AE_OFDM_RX.grc` and `AE_OFDM_SIM.grc`; the files `ae_ofdm.npz` (trained autoencoder) and `dnn_ofdm_rx.npz` (the receiver of [Experiment 47](exp47-deep-learning-ofdm-receiver.md)); the scripts `train_autoencoder_ofdm.py` (needs TensorFlow), `finetune_ae_ota.py`, `train_dnn_ofdm.py` and `finetune_dnn_ota.py`. All are in the `flowgraphs` folder. [Experiment 47](exp47-deep-learning-ofdm-receiver.md) is the background: read it first.
 
 ## The flowgraphs
 

@@ -21,7 +21,7 @@ To send the same picture over the same OFDM radio link in two ways, as ordinary 
 
 -   How to read the receiver: the two image windows, the PSNR, the constellation of analog values, and the number of packets
 
-**Hardware:** the Deep Radio<sup>®</sup> Transmitter and a receiving SDR (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, the Python packages numpy and Pillow, and the two flowgraphs `SEM_TX.grc` and `SEM_RX.grc`. The OFDM numbers (64-point FFT, 16-sample prefix, 48 used subcarriers, 2 MS/s) are those of [Experiment 24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md), which should be done first; this experiment replaces the text message by a picture.
+**Hardware:** the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver (the Deep Radio<sup>®</sup> Source), with antennas or a cable and a 30–40 dB attenuator. **Software:** YESDR Studio with the Deep Radio<sup>®</sup> blocks, the Python packages numpy and Pillow, and the two flowgraphs `SEM_TX.grc` and `SEM_RX.grc`. The OFDM numbers (64-point FFT, 16-sample prefix, 48 used subcarriers, 2 MS/s) are those of [Experiment 24](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md), which should be done first; this experiment replaces the text message by a picture.
 
 ## The flowgraphs
 
