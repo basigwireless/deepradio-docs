@@ -1,135 +1,164 @@
 # Experiments
 
-The 35 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form. Each page gives the aim, what you will learn, the procedure and the conclusion. The full theory, derivations, results discussion and exercises are in the book, and the numbering here matches it.
+All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form and grouped into the book's fourteen parts. Each page gives the aim, what you will learn, the flowgraphs and the procedure. The theory, results discussion and exercises are in the book, and the numbering here matches it.
 
 !!! tip "Before you start"
-    Most experiments start from the **WiGuy Launcher**: open a terminal and run `startWiGuy`.
+    The experiments run in **YESDR Studio**, which is already installed on the Deep Radio<sup>®</sup> units. Start it from the applications menu, or type `yesdr-studio` in a terminal, and open the `.grc` flowgraph named in the experiment. New to YESDR Studio? Begin with [Experiment 1: Your First Flowgraph](exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md).
 
 !!! warning "Transmit only where you are allowed to"
-    Several experiments transmit over the air. Before you run them, set the centre frequency to a band your institution is permitted to use and keep the transmit gain low. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default used in some flowgraphs may need changing. Where possible, connect the transmitter and receiver with a cable and attenuator instead of antennas.
+    Several experiments transmit over the air. Before you run them, set the centre frequency to a band your institution is permitted to use and keep the transmit gain low. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default used in some flowgraphs may need changing. Where possible, connect the transmitter and receiver with a cable and attenuator instead of antennas. Run the jamming experiment only inside a shielded enclosure.
 
-## By topic
+## Part I: Introduction to YESDR Studio
 
-<div class="grid cards" markdown>
-
--   :material-tools: **Getting started with the tools**
-
-    ---
-
-    - [1. Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](exp01-using-the-embedded-python-block-in-deep-radio-forge.md)
-    - [4. Spectrum Analysis using GQRX](exp04-spectrum-analysis-using-gqrx.md)
-    - [5. Live Spectrum Monitoring using QSpectrumAnalyzer](exp05-live-spectrum-monitoring-using-qspectrumanalyzer.md)
-    - [6. Time-Frequency Analysis using Inspectrum](exp06-time-frequency-analysis-using-inspectrum.md)
-
--   :material-sine-wave: **Signals, sampling and filtering**
-
-    ---
-
-    - [2. Fundamental Signals and Orthogonality](exp02-fundamental-signals-and-orthogonality.md)
-    - [3. Sampling Rate and Bandwidth Analysis](exp03-sampling-rate-and-bandwidth-analysis.md)
-    - [7. FIR Filter Design and Analysis](exp07-fir-filter-design-and-analysis.md)
-    - [16. Transmit Bandwidth and Occupied Spectrum](exp16-transmit-bandwidth-and-occupied-spectrum.md)
-
--   :material-chart-bell-curve: **Spectrum and cellular signals**
-
-    ---
-
-    - [8. Wideband Spectrum Scanning and Identification of Cellular Bands](exp08-wideband-spectrum-scanning-and-identification-of-cellular-bands.md)
-    - [26. Decoding GSM Control Signals](exp26-decoding-gsm-control-signals.md)
-    - [27. Decoding LTE Control Signals](exp27-decoding-lte-control-signals.md)
-    - [30. Energy Detection-Based Spectrum Sensing](exp30-energy-detection-based-spectrum-sensing.md)
-
--   :material-weather-windy: **Channels and fading**
-
-    ---
-
-    - [9. Additive White Gaussian Noise (AWGN) Channel Modelling](exp09-additive-white-gaussian-noise-awgn-channel-modelling.md)
-    - [10. Verification of the Rayleigh Fading Channel Model](exp10-verification-of-the-rayleigh-fading-channel-model.md)
-    - [11. Real-Time Fading Distribution Analysis](exp11-real-time-fading-distribution-analysis.md)
-
--   :material-radio: **Analog modulation**
-
-    ---
-
-    - [12. FM Demodulation](exp12-fm-demodulation.md)
-    - [13. Decoding Commercial FM Signals: PSD and Decimation](exp13-decoding-commercial-fm-signals-psd-and-decimation.md)
-    - [14. AM Transmission and Reception](exp14-am-transmission-and-reception.md)
-    - [15. FM Transmission and Reception](exp15-fm-transmission-and-reception.md)
-
--   :material-access-point: **Digital modulation and detection**
-
-    ---
-
-    - [17. Matched Filtering and Detection of a BPSK Symbol](exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md)
-    - [18. Matched Filtering and Detection of a QPSK Symbol](exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md)
-    - [19. Intersymbol Interference, Pulse Shaping and Eye Diagrams](exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md)
-    - [20. QPSK Over-the-Air Transmission and Reception using Default Deep Radio<sup>®</sup> Forge Blocks](exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md)
-    - [21. BPSK Transmission and Reception (Live Text)](exp21-bpsk-transmission-and-reception-live-text.md)
-    - [22. QPSK Transmission, Reception and BER Analysis](exp22-qpsk-transmission-reception-and-ber-analysis.md)
-
--   :material-signal-5g: **OFDM and 5G**
-
-    ---
-
-    - [23. OFDM Transmission and Spectrum Analysis](exp23-ofdm-transmission-and-spectrum-analysis.md)
-    - [24. OFDM Text Transmission and Reception](exp24-ofdm-text-transmission-and-reception.md)
-    - [25. Semantic (Analog) versus Digital Image Transmission](exp25-semantic-analog-versus-digital-image-transmission.md)
-    - [28. 5G Signal Generation and Transmission](exp28-5g-signal-generation-and-transmission.md)
-    - [29. 5G NR Downlink Signal Generation](exp29-5g-nr-downlink-signal-generation.md)
-
--   :material-brain: **Machine learning**
-
-    ---
-
-    - [31. ON/OFF Activity Prediction using Machine Learning](exp31-on-off-activity-prediction-using-machine-learning.md)
-    - [32. Live Channel Prediction using Machine Learning](exp32-live-channel-prediction-using-machine-learning.md)
-    - [33. Over-the-Air 5G Traffic Prediction using Machine Learning](exp33-over-the-air-5g-traffic-prediction-using-machine-learning.md)
-    - [34. Modulation Classification using CNN](exp34-modulation-classification-using-cnn.md)
-
--   :material-shield-alert-outline: **Jamming (shielded only)**
-
-    ---
-
-    - [35. Wideband Jamming of a Test Link](exp35-wideband-jamming-of-a-test-link.md)
-
-</div>
-
-## All experiments
+*Experiments 1–2*
 
 | No. | Experiment | Aim |
 |---|---|---|
-| 1 | [Using the Embedded Python Block in Deep Radio<sup>®</sup> Forge](exp01-using-the-embedded-python-block-in-deep-radio-forge.md) | Create a custom signal processing block in Python using the Embedded Python Block in Deep Radio<sup>®</sup> Forge, and to use it to add or multiply two signals. |
-| 2 | [Fundamental Signals and Orthogonality](exp02-fundamental-signals-and-orthogonality.md) | Transmit the fundamental signals of signal processing (the impulse, step, rectangular pulse, cosine, complex exponential and noise) over the air with the Deep Radio<sup>®</sup> Transmitter, to observe their time and frequency pictures at the receiver, and to show that orthogonal signals sent together in the same band can be separated exactly by inner products: two tones on a frequency grid of 1/*T*, and two signals sharing one carrier on the I and Q branches. |
-| 3 | [Sampling Rate and Bandwidth Analysis](exp03-sampling-rate-and-bandwidth-analysis.md) | Understand the relationship between the sampling rate, the observable bandwidth and the frequency resolution of a spectrum measured with the Deep Radio<sup>®</sup> Receiver. |
-| 4 | [Spectrum Analysis using GQRX](exp04-spectrum-analysis-using-gqrx.md) | Monitor the radio spectrum in real time with GQRX and a receiver SDR, to listen to broadcast signals, and to measure signal bandwidth, signal-to-noise ratio and the receiver’s frequency error. |
-| 5 | [Live Spectrum Monitoring using QSpectrumAnalyzer](exp05-live-spectrum-monitoring-using-qspectrumanalyzer.md) | Monitor wide bands of the radio spectrum in real time with QSpectrumAnalyzer, to identify the signals present, and to study how the bin size, gain, crop, averaging and peak-hold settings affect the measurement. |
-| 6 | [Time-Frequency Analysis using Inspectrum](exp06-time-frequency-analysis-using-inspectrum.md) | Display recorded IQ signals as spectrograms with Inspectrum, to understand the trade-off between time and frequency resolution, and to measure the bandwidth, duration and symbol rate of real signals. |
+| 1 | [Your First Flowgraph: From a Test Tone to a Live FM Band](exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md) | Build and run a first flowgraph in YESDR Studio. |
+| 2 | [Custom Signal-Processing Blocks in Python](exp02-custom-signal-processing-blocks-in-python.md) | Create a custom signal processing block in Python using the Embedded Python Block in YESDR Studio, and to use it to add or multiply two signals. |
+
+## Part II: Signal Fundamentals
+
+*Experiments 3–9*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 3 | [Fundamental Signals and Orthogonality over the Air](exp03-fundamental-signals-and-orthogonality-over-the-air.md) | Transmit the fundamental signals of signal processing (the impulse, step, rectangular pulse, cosine, complex exponential and noise) over the air with the Deep Radio<sup>®</sup> Transmitter … |
+| 4 | [Sampling Rate, Bandwidth and Frequency Resolution](exp04-sampling-rate-bandwidth-and-frequency-resolution.md) | Understand the relationship between the sampling rate, the observable bandwidth and the frequency resolution of a spectrum measured with the Deep Radio<sup>®</sup> Receiver. |
+| 5 | [Spectrum Monitoring and Wideband Scanning (50 MHz – 6 GHz)](exp05-spectrum-monitoring-and-wideband-scanning-50-mhz-6-ghz.md) | Observe the radio spectrum with a software-defined radio, live and over wide ranges. |
+| 6 | [Spectrograms and the Time–Frequency Trade-off](exp06-spectrograms-and-the-time-frequency-trade-off.md) | Display recorded IQ signals as spectrograms with Inspectrum, to understand the trade-off between time and frequency resolution, and to measure the bandwidth, duration and symbol rate of … |
 | 7 | [FIR Filter Design and Analysis](exp07-fir-filter-design-and-analysis.md) | Design and analyse Finite Impulse Response (FIR) filters for RF signal processing using the FIR Filter Analyzer in the WiGuy platform. |
-| 8 | [Wideband Spectrum Scanning and Identification of Cellular Bands](exp08-wideband-spectrum-scanning-and-identification-of-cellular-bands.md) | Scan the radio spectrum from 50 MHz to 3.8 GHz with the Deep Radio<sup>®</sup> Source in Deep Radio<sup>®</sup> Forge, and to identify the active 2G, 4G, 5G and Wi-Fi (WLAN) bands by comparing the measured spectrum with the band allotment in India and with the information shown by a smartphone app. |
-| 9 | [Additive White Gaussian Noise (AWGN) Channel Modelling](exp09-additive-white-gaussian-noise-awgn-channel-modelling.md) | Capture the noise of the Deep Radio<sup>®</sup> Receiver with no signal present, and to verify the properties of the additive white Gaussian noise (AWGN) channel model: a Gaussian amplitude distribution, a flat power spectrum and an autocorrelation that is zero for every non-zero time offset. |
-| 10 | [Verification of the Rayleigh Fading Channel Model](exp10-verification-of-the-rayleigh-fading-channel-model.md) | Capture real signals from a cellular base station with the receiver SDR and compare the distribution and autocorrelation of the received envelope with the Rayleigh fading model. |
-| 11 | [Real-Time Fading Distribution Analysis](exp11-real-time-fading-distribution-analysis.md) | Capture a signal with the Deep Radio<sup>®</sup> Source in Deep Radio<sup>®</sup> Forge and classify its small-scale fading in real time as Rayleigh or Rician, estimating the Rician K-factor and the Nakagami-m parameter from the amplitude distribution, and relating it to the channel autocorrelation and coherence time. |
-| 12 | [FM Demodulation](exp12-fm-demodulation.md) | Receive and demodulate an FM signal using the receiver SDR and analyse the recovered audio with the FM Demodulator tool in the WiGuy platform. |
-| 13 | [Decoding Commercial FM Signals: PSD and Decimation](exp13-decoding-commercial-fm-signals-psd-and-decimation.md) | Capture a commercial FM broadcast station, examine its power spectral density (PSD) before and after decimation, and demodulate it to an audio file with Python. |
-| 14 | [AM Transmission and Reception](exp14-am-transmission-and-reception.md) | Transmit an audio file using Amplitude Modulation (AM) and receive it with GQRX. |
-| 15 | [FM Transmission and Reception](exp15-fm-transmission-and-reception.md) | Frequency-modulate an audio file in Deep Radio<sup>®</sup> Forge and transmit it with the Deep Radio<sup>®</sup> Transmitter, and to receive and demodulate it both with GQRX and with a Deep Radio<sup>®</sup> Forge receiver using the Deep Radio<sup>®</sup> Receiver. |
-| 16 | [Transmit Bandwidth and Occupied Spectrum](exp16-transmit-bandwidth-and-occupied-spectrum.md) | Generate band-limited Gaussian noise of adjustable bandwidth with the Deep Radio<sup>®</sup> Transmitter, send it in the licence-exempt band, and observe on the receiver how the occupied bandwidth of the transmitted signal follows the signal-bandwidth control. |
-| 17 | [Matched Filtering and Detection of a BPSK Symbol](exp17-matched-filtering-and-detection-of-a-bpsk-symbol.md) | Transmit single BPSK symbols with a chosen pulse shape from the Deep Radio<sup>®</sup> Transmitter, receive them with the Deep Radio<sup>®</sup> Source, and detect each bit with a matched filter, a pilot-based phase reference and a sign decision, observing how the choice of receive filter affects the signal-to-noise ratio at the sampling instant. |
-| 18 | [Matched Filtering and Detection of a QPSK Symbol](exp18-matched-filtering-and-detection-of-a-qpsk-symbol.md) | Transmit single QPSK symbols from the Deep Radio<sup>®</sup> Transmitter, receive them with the Deep Radio<sup>®</sup> Source, and detect the two bits of each symbol with a matched filter and a pair of pilot symbols that measure both the carrier phase and the residual frequency offset. |
-| 19 | [Intersymbol Interference, Pulse Shaping and Eye Diagrams](exp19-intersymbol-interference-pulse-shaping-and-eye-diagrams.md) | Transmit a continuous stream of BPSK symbols over the air with different pulse shapes (square, sinc, raised cosine and root raised cosine), to observe intersymbol interference (ISI) at the receiver with eye diagrams, and to measure how the pulse shape, the roll-off factor, the receive filter, a band-limiting channel and a multipath echo affect the eye opening, the occupied bandwidth and the bit error rate. |
-| 20 | [QPSK Over-the-Air Transmission and Reception using Default Deep Radio<sup>®</sup> Forge Blocks](exp20-qpsk-over-the-air-transmission-and-reception-using-default-deep-radio-forge-blocks.md) | Build a complete QPSK link over the air using the standard blocks supplied with Deep Radio<sup>®</sup> Forge: to transmit a repeating text pattern with the Deep Radio<sup>®</sup> Transmitter, to receive it with the Deep Radio<sup>®</sup> Receiver, to recover the carrier frequency, symbol timing and phase, and to check the received bits against the transmitted ones. |
-| 21 | [BPSK Transmission and Reception (Live Text)](exp21-bpsk-transmission-and-reception-live-text.md) | Transmit text messages live over a BPSK link and decode them at the receiver. |
-| 22 | [QPSK Transmission, Reception and BER Analysis](exp22-qpsk-transmission-reception-and-ber-analysis.md) | Transmit and receive QPSK-modulated signals, observe the decoded data and analyse the Bit Error Rate (BER) using the QPSK Receiver tool in the WiGuy platform. |
-| 23 | [OFDM Transmission and Spectrum Analysis](exp23-ofdm-transmission-and-spectrum-analysis.md) | Generate an OFDM signal with a chosen set of active subcarriers using the Deep Radio<sup>®</sup> OFDM Transmitter program, transmit it over the air, and verify the frequencies of the enabled subcarriers with GQRX at the receiver. |
-| 24 | [OFDM Text Transmission and Reception](exp24-ofdm-text-transmission-and-reception.md) | Type a text message, send it as one OFDM frame from the Deep Radio<sup>®</sup> Transmitter, and receive and decode it with the Deep Radio<sup>®</sup> Source: finding the frame, removing the frequency offset, measuring and equalising the channel on every subcarrier, and turning the QPSK decisions back into text. |
-| 25 | [Semantic (Analog) versus Digital Image Transmission](exp25-semantic-analog-versus-digital-image-transmission.md) | Send the same picture over the same OFDM radio link in two ways, as ordinary digital data (bytes, CRC and QPSK) and as analog “semantic” values (the DCT of the picture placed directly on the subcarriers, with no bits), and to compare what the receiver shows as the channel gets worse or packets are lost. |
-| 26 | [Decoding GSM Control Signals](exp26-decoding-gsm-control-signals.md) | Scan the GSM-900 band for active base stations, measure the frequency error of the receiver SDR from the frequency correction bursts, and list the identities of the cells received. |
-| 27 | [Decoding LTE Control Signals](exp27-decoding-lte-control-signals.md) | Find an active LTE cell, view its synchronisation signals in a spectrogram, and detect its primary synchronisation signal (PSS) by correlating the received samples with Zadoff–Chu sequences. |
-| 28 | [5G Signal Generation and Transmission](exp28-5g-signal-generation-and-transmission.md) | Generate a 5G New Radio (NR) downlink waveform with a chosen numerology, bandwidth and resource allocation, examine it in Inspectrum, and transmit it over the air with an SDR. |
-| 29 | [5G NR Downlink Signal Generation](exp29-5g-nr-downlink-signal-generation.md) | Build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in the time and frequency domains, and to save it for transmission over the air. |
-| 30 | [Energy Detection-Based Spectrum Sensing](exp30-energy-detection-based-spectrum-sensing.md) | Decide whether a frequency band is occupied by measuring the energy of the received signal with the receiver SDR and comparing it with a threshold. |
-| 31 | [ON/OFF Activity Prediction using Machine Learning](exp31-on-off-activity-prediction-using-machine-learning.md) | Detect and predict ON/OFF channel activity using machine learning models (LSTM, CNN and SVM) in the WiGuy platform. |
-| 32 | [Live Channel Prediction using Machine Learning](exp32-live-channel-prediction-using-machine-learning.md) | Predict the wireless channel in real time using machine learning on live signals captured with the receiver SDR. |
-| 33 | [Over-the-Air 5G Traffic Prediction using Machine Learning](exp33-over-the-air-5g-traffic-prediction-using-machine-learning.md) | Monitor RF spectrum activity with the Deep Radio<sup>®</sup> Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
-| 34 | [Modulation Classification using CNN](exp34-modulation-classification-using-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. |
-| 35 | [Wideband Jamming of a Test Link](exp35-wideband-jamming-of-a-test-link.md) | Understand how a wideband frequency-hopping jammer works, and to observe, inside a shielded enclosure, how it degrades a known test link that you set up yourself. |
+| 8 | [Occupied Bandwidth of a Transmitted Signal](exp08-occupied-bandwidth-of-a-transmitted-signal.md) | Generate band-limited Gaussian noise of adjustable bandwidth with the Deep Radio<sup>®</sup> Transmitter, send it in the licence-exempt band, and observe on the receiver how the occupied … |
+| 9 | [Spectrogram Art: Writing Text on the Waterfall](exp09-spectrogram-art-writing-text-on-the-waterfall.md) | Write text into the radio spectrum. |
+
+## Part III: Channel Modeling
+
+*Experiments 10–12*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 10 | [Receiver Noise and the AWGN Channel Model](exp10-receiver-noise-and-the-awgn-channel-model.md) | Observe the noise of the Deep Radio<sup>®</sup> Receiver with no signal present, using the AWGN_RX flowgraph in YESDR Studio, and to verify the properties of the additive white Gaussian … |
+| 11 | [Small-Scale Fading: Rayleigh and Rician Channels](exp11-small-scale-fading-rayleigh-and-rician-channels.md) | Transmit a test tone, either over a real radio path or through a software fading channel of known type, Doppler shift and K-factor, and to receive it with the FADING_TX and FADING_RX … |
+| 12 | [Channel-Induced Intersymbol Interference](exp12-channel-induced-intersymbol-interference.md) | Transmit single rectangular pulses and pairs of pulses sent one after the other over the air, with adjustable pulse width, gap and repetition time, through an emulated channel (a … |
+
+## Part IV: Analog Communications
+
+*Experiments 13–14*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 13 | [FM Transmission and Reception](exp13-fm-transmission-and-reception.md) | Receive and demodulate commercial FM broadcast stations, to study the spectrum of the captured band before and after decimation and the demodulated broadcast signal, and to build a complete … |
+| 14 | [AM Transmission and Reception](exp14-am-transmission-and-reception.md) | Amplitude-modulate an audio signal and transmit it with the Deep Radio<sup>®</sup> Transmitter, and to receive and demodulate it with the Deep Radio<sup>®</sup> Receiver, using the AM_TX … |
+
+## Part V: Digital Communications
+
+*Experiments 15–22*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 15 | [Matched-Filter Detection of BPSK Symbols](exp15-matched-filter-detection-of-bpsk-symbols.md) | Transmit single BPSK symbols with a chosen pulse shape from the Deep Radio<sup>®</sup> Transmitter, receive them with the Deep Radio<sup>®</sup> Source, and detect each bit with a matched … |
+| 16 | [Pulse Shaping and Eye Diagrams](exp16-pulse-shaping-and-eye-diagrams.md) | Transmit a continuous stream of BPSK symbols over the air with different pulse shapes (square, sinc, raised cosine and root raised cosine), to observe intersymbol interference (ISI) at the … |
+| 17 | [QPSK Link: Synchronisation and BER Measurement](exp17-qpsk-link-synchronisation-and-ber-measurement.md) | Build a complete QPSK link over the air using the standard blocks supplied with YESDR Studio. |
+| 18 | [BPSK Text Link over the Air](exp18-bpsk-text-link-over-the-air.md) | Send a text file over the air with BPSK using the YESDR Studio flowgraphs `BPSK_TX.grc` and `BPSK_RX.grc`, to watch the text arrive at the receiver while it runs, to change the text while … |
+| 19 | [Higher-Order QAM: 16- to 256-QAM](exp19-higher-order-qam-16-to-256-qam.md) | Send a text file over the air with quadrature amplitude modulation (QAM) of order 16, 64, 128 and 256 using the YESDR Studio flowgraphs `QAM_TX.grc` and `QAM_RX.grc`, to see how the bit … |
+| 20 | [Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md) | Send a text file over a QPSK link protected by the four families of channel codes used in modern radio systems (convolutional, turbo, polar and LDPC codes) at code rates of 1/3, 1/2, 2/3 … |
+| 21 | [Jamming and Link Robustness in a Shielded Test Setup](exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md) | Understand how a wideband frequency-hopping jammer works, and to observe, inside a shielded enclosure, how it degrades a known test link that you set up yourself. |
+| 22 | [Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md) | Build a LoRa-style chirp spread spectrum (CSS) link, to send text messages with it at spreading factors 7 to 12, and to see how a receiver decodes packets whose power is far below the noise. |
+
+## Part VI: Multicarrier Communications: OFDM and OTFS
+
+*Experiments 23–28*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 23 | [OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md) | Generate an OFDM signal on a chosen set of subcarriers with a flowgraph built only from default YESDR Studio blocks (OFDM Carrier Allocator, inverse FFT and Cyclic Prefixer), to transmit it … |
+| 24 | [OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md) | Type a text message, send it as one OFDM frame from the Deep Radio<sup>®</sup> Transmitter, and receive and decode it with the Deep Radio<sup>®</sup> Source. |
+| 25 | [Image Transmission over OFDM](exp25-image-transmission-over-ofdm.md) | Send a colour or grayscale picture of any size over the OFDM link of Experiment 24. |
+| 26 | [Live Video Streaming over OFDM](exp26-live-video-streaming-over-ofdm.md) | Send live video over the OFDM link of Experiments 24 and 25, from a video file, a USB camera or a YouTube stream. |
+| 27 | [OTFS: Modulation in the Delay–Doppler Domain](exp27-otfs-modulation-in-the-delay-doppler-domain.md) | Transmit coded data with OTFS (orthogonal time frequency space modulation), which places the symbols on a delay-Doppler grid instead of on subcarriers and time slots, over the same radios … |
+| 28 | [Real-Time Audio Streaming over OFDM](exp28-real-time-audio-streaming-over-ofdm.md) | Send sound, from a test tone, a microphone or a sound file, over the OFDM packet link of Experiment 26, at four qualities from 8 kHz ADPCM to 48 kHz uncompressed PCM, and to play it at the … |
+
+## Part VII: Radar and Wireless Sensing
+
+*Experiments 29–30*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 29 | [Bistatic CW Doppler Radar](exp29-bistatic-cw-doppler-radar.md) | Build a continuous-wave (CW) Doppler radar from two separate radios, a transmitter that sends one steady tone and a receiver a few metres away, and to see people, a fan and cars move on a … |
+| 30 | [Indoor Positioning by CSI Fingerprinting](exp30-indoor-positioning-by-csi-fingerprinting.md) | Locate a receiver indoors, where satellite positioning does not reach, from the radio channel itself. |
+
+## Part VIII: CDMA
+
+*Experiment 31*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 31 | [Direct-Sequence CDMA: Many Users on One Channel](exp31-direct-sequence-cdma-many-users-on-one-channel.md) | Build a direct-sequence code-division multiple-access (CDMA) downlink, in which one transmitter (the base station) sends a pilot and four users at the same time on the same frequency, and a … |
+
+## Part IX: 2G GSM
+
+*Experiment 32*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 32 | [GSM Cell Scanning and Frequency Correction](exp32-gsm-cell-scanning-and-frequency-correction.md) | Scan the GSM-900 band for active base stations, measure the frequency error of the receiver SDR from the frequency correction bursts, and list the identities of the cells received. |
+
+## Part X: 4G LTE
+
+*Experiments 33–35*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 33 | [LTE Cell Detection with the PSS](exp33-lte-cell-detection-with-the-pss.md) | Find an active LTE cell, view its synchronisation signals in a spectrogram, and detect its primary synchronisation signal (PSS) by correlating the received samples with Zadoff–Chu sequences. |
+| 34 | [LTE Cell Search: PSS, SSS and the Physical Cell ID](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md) | Send an LTE downlink with standard synchronisation and reference signals from the Deep Radio<sup>®</sup> Transmitter, and to find its physical cell ID, frame timing and frequency offset … |
+| 35 | [LTE MIB Decoding: the Physical Broadcast Channel](exp35-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 34, and to decode it with an RTL-SDR: the cell’s bandwidth, PHICH configuration, system frame … |
+
+## Part XI: 5G NR
+
+*Experiments 36–39*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 36 | [5G NR Waveform Generation and Over-the-Air Transmission](exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md) | Generate a 5G New Radio (NR) downlink waveform with a chosen numerology, bandwidth and resource allocation, examine it in Inspectrum, and transmit it over the air with an SDR. |
+| 37 | [5G NR Resource Grid: SSB, Data and Control Channels](exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md) | Build a 5G New Radio (NR) downlink signal — its resource grid, synchronisation block and data and control channels — with the Deep Radio<sup>®</sup> 5G Signal Generator, to inspect it in … |
+| 38 | [5G NR Cell Search: PSS, SSS and the Physical Cell ID](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) | Build the 5G NR downlink of Experiment 37 in YESDR Studio with the standard PSS and SSS, send it from the Deep Radio<sup>®</sup> Transmitter, and find its physical cell ID, timing and … |
+| 39 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 38, and to decode it with an RTL-SDR: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
+
+## Part XII: Cognitive Radio
+
+*Experiment 40*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 40 | [Spectrum Sensing by Energy Detection](exp40-spectrum-sensing-by-energy-detection.md) | Decide whether a frequency band is occupied by measuring the energy of the received signal and comparing it with a threshold, using a primary-user transmitter flowgraph (ED_TX) that sends … |
+
+## Part XIII: Machine Learning and Deep Learning
+
+*Experiments 41–50*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 41 | [Primary-User Activity Prediction with SVM, CNN and LSTM](exp41-primary-user-activity-prediction-with-svm-cnn-and-lstm.md) | Detect and predict the ON/OFF activity of a primary user with an energy detector and three machine-learning models, a support vector machine (SVM), a one-dimensional convolutional neural … |
+| 42 | [Live Fading-Channel Prediction with Machine Learning](exp42-live-fading-channel-prediction-with-machine-learning.md) | Predict the received power of a fading channel a few milliseconds ahead with machine learning, live, in a YESDR Studio flowgraph. |
+| 43 | [Spectrum Activity Classification with Machine Learning](exp43-spectrum-activity-classification-with-machine-learning.md) | Monitor RF spectrum activity with the Deep Radio<sup>®</sup> Transmitter, build a spectrum-activity dataset and classify wireless activities with a machine learning model. |
+| 44 | [Modulation Classification with Deep Learning (CNN)](exp44-modulation-classification-with-deep-learning-cnn.md) | Identify the modulation type of received signals using a Convolutional Neural Network (CNN), covering dataset preparation, model training, evaluation and prediction. |
+| 45 | [Modulation Classification with Classical Machine Learning](exp45-modulation-classification-with-classical-machine-learning.md) | Classify the seven modulations of Experiment 44 (16QAM, 64QAM, BPSK, CPFSK, GFSK, GMSK and QPSK) with five classical machine-learning classifiers (decision tree, k-nearest neighbours, naive … |
+| 46 | [Modulation Classification from Spectra of Signal Powers](exp46-modulation-classification-from-spectra-of-signal-powers.md) | Classify modulations from FFT (Welch power spectrum) features with five classical classifiers, to show why the spectrum of the received signal alone cannot tell BPSK, QPSK, 16QAM and 64QAM … |
+| 47 | [Deep-Learning OFDM Receiver](exp47-deep-learning-ofdm-receiver.md) | Replace the channel estimation, equalisation and demapping of an over-the-air OFDM receiver with a deep neural network (DNN), following Ye, Li and Juang (2018), and to compare the DNN … |
+| 48 | [End-to-End Learned OFDM: Autoencoder Constellations](exp48-end-to-end-learned-ofdm-autoencoder-constellations.md) | Let a neural network design the transmitter as well as the receiver of the coded OFDM link of Experiment 47. |
+| 49 | [Human Activity Recognition from OFDM CSI](exp49-human-activity-recognition-from-ofdm-csi.md) | Use the OFDM link of Experiments 47 and 48 as a sensor. |
+| 50 | [Blind Recognition of Convolutional Codes](exp50-blind-recognition-of-convolutional-codes.md) | Find out, from the received signal alone, which of seven convolutional encoders a QPSK transmitter is using, with the YESDR Studio flowgraphs `CC_TX.grc` and `CC_RX.grc`; to measure the … |
+
+## Part XIV: Semantic Communications
+
+*Experiments 51–57*
+
+| No. | Experiment | Aim |
+|---|---|---|
+| 51 | [Semantic versus Digital Image Transmission over OFDM](exp51-semantic-versus-digital-image-transmission-over-ofdm.md) | Send the same picture over the same OFDM radio link in two ways, as ordinary digital data (bytes, CRC and QPSK) and as analog “semantic” values (the DCT of the picture placed directly on … |
+| 52 | [SoftCast Video over OFDM](exp52-softcast-video-over-ofdm.md) | Send live video over the OFDM link as analog values instead of bits, in the manner of SoftCast. |
+| 53 | [Task-Oriented Video: Sending Detections, Not Pixels](exp53-task-oriented-video-sending-detections-not-pixels.md) | Send, instead of the video, only what a receiver needs for its task. |
+| 54 | [Semantic Video Calling: Sending Face Landmarks](exp54-semantic-video-calling-sending-face-landmarks.md) | Make a video call over the OFDM link in which the pixels of the face are not sent at all. |
+| 55 | [SoftCast Image Transmission: Graceful Degradation with SNR](exp55-softcast-image-transmission-graceful-degradation-with-snr.md) | Send an image over the OFDM link in two ways and compare them as the SNR changes. |
+| 56 | [Deep Joint Source–Channel Coding (Deep JSCC)](exp56-deep-joint-source-channel-coding-deep-jscc.md) | Send images with a learned encoder and decoder (deep joint source-channel coding, Deep JSCC). |
+| 57 | [Task-Oriented Communication: Digit Recognition](exp57-task-oriented-communication-digit-recognition.md) | Send handwritten digits to a receiver whose task is to recognise them, not to display them. |

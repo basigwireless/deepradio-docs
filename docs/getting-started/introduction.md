@@ -10,7 +10,7 @@ Deep Radio<sup>®</sup> is designed to:
 
 - develop deep learning applications in the wireless domain
 
-The platform has two units, the **Deep Radio<sup>®</sup> Transmitter** and the **Deep Radio<sup>®</sup> Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz. On the standard Deep Radio<sup>®</sup>, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio<sup>®</sup> Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and Deep Radio<sup>®</sup> Forge.
+The platform has two units, the **Deep Radio<sup>®</sup> Transmitter** and the **Deep Radio<sup>®</sup> Receiver**. The Transmitter can transmit and receive over 50 MHz to 6 GHz, at sample rates up to 20 MS/s. On the standard Deep Radio<sup>®</sup>, the Receiver can only receive, over 50 MHz to 1.76 GHz; on Deep Radio<sup>®</sup> Pro, it can also transmit and receive over 50 MHz to 6 GHz. Both units have a monitor, keyboard and mouse, and they are programmed with Python, C and YESDR Studio.
 
 <figure markdown>
 ![Deep Radio® transmitter and receiver with a nearby cell tower and the platform application areas](images/intro-fig1.webp)
@@ -68,4 +68,4 @@ The platform supports the following kinds of experiment:
 
 - Integration with the YESDR framework ([yesdr-standard.org](https://yesdr-standard.org))
 
-The experiments in this manual use the WiGuy launcher together with Deep Radio<sup>®</sup> Forge, GQRX, Inspectrum and other tools, as described in each experiment.
+The experiments run in **YESDR Studio**, the lab software installed on both units, together with GQRX, Inspectrum and Python scripts where an experiment names them. Start YESDR Studio from the applications menu or with `yesdr-studio` in a terminal. The [Experiments](../experiments/index.md) page lists all 57 experiments of the book by part.
