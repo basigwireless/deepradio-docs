@@ -1,7 +1,7 @@
 # Experiment 40: Spectrum Sensing by Energy Detection
 
 !!! info "From the book"
-    Part XII, Cognitive Radio. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part XIII, Cognitive Radio. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

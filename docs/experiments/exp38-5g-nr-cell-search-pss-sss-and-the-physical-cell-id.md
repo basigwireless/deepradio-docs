@@ -1,7 +1,7 @@
 # Experiment 38: 5G NR Cell Search: PSS, SSS and the Physical Cell ID
 
 !!! info "From the book"
-    Part XI, 5G NR. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part XII, 5G NR. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

@@ -1,7 +1,7 @@
 # Experiment 31: Direct-Sequence CDMA: Many Users on One Channel
 
 !!! info "From the book"
-    Part VIII, CDMA. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part IX, CDMA. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 

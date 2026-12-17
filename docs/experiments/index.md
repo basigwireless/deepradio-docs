@@ -1,6 +1,6 @@
 # Experiments
 
-All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form and grouped into the book's fourteen parts. Each page gives the aim, what you will learn, the flowgraphs and the procedure. The theory, results discussion and exercises are in the book, and the numbering here matches it.
+All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** by Dr. Prabhu Chandhar, in short form and grouped into the book's fifteen parts. Each page gives the aim, what you will learn, the flowgraphs and the procedure. The theory, results discussion and exercises are in the book, and the numbering here matches it.
 
 !!! tip "Before you start"
     The experiments run in **YESDR Studio**, which is already installed on the Deep Radio<sup>®</sup> units. Start it from the applications menu, or type `yesdr-studio` in a terminal, and open the `.grc` flowgraph named in the experiment. New to YESDR Studio? Begin with [Experiment 1: Your First Flowgraph](exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md).
@@ -8,16 +8,23 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 !!! warning "Transmit only where you are allowed to"
     Several experiments transmit over the air. Before you run them, set the centre frequency to a band your institution is permitted to use and keep the transmit gain low. In India, for example, the licence-exempt sub-GHz band is 865–867 MHz, so the 915 MHz default used in some flowgraphs may need changing. Where possible, connect the transmitter and receiver with a cable and attenuator instead of antennas. Run the jamming experiment only inside a shielded enclosure.
 
-## Part I: Introduction to YESDR Studio
+## Part I: Introduction to Deep Radio
 
-*Experiments 1–2*
+*No experiments: the platform and the lab setup*
+
+- [Introduction to Deep Radio<sup>®</sup>](../getting-started/introduction.md): the platform, its application areas and its editions
+- [Lab Setup](../getting-started/lab-setup.md): network, remote login and file transfer
+
+## Part II: Introduction to YESDR Studio
+
+*[Introduction to YESDR Studio](../getting-started/yesdr-studio.md) and Experiments 1–2*
 
 | No. | Experiment | Aim |
 |---|---|---|
 | 1 | [Your First Flowgraph: From a Test Tone to a Live FM Band](exp01-your-first-flowgraph-from-a-test-tone-to-a-live-fm-band.md) | Build and run a first flowgraph in YESDR Studio. |
 | 2 | [Custom Signal-Processing Blocks in Python](exp02-custom-signal-processing-blocks-in-python.md) | Create a custom signal processing block in Python using the Embedded Python Block in YESDR Studio, and to use it to add or multiply two signals. |
 
-## Part II: Signal Fundamentals
+## Part III: Signal Fundamentals
 
 *Experiments 3–9*
 
@@ -31,7 +38,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 8 | [Occupied Bandwidth of a Transmitted Signal](exp08-occupied-bandwidth-of-a-transmitted-signal.md) | Generate band-limited Gaussian noise of adjustable bandwidth with the Deep Radio<sup>®</sup> Transmitter, send it in the licence-exempt band, and observe on the receiver how the occupied … |
 | 9 | [Spectrogram Art: Writing Text on the Waterfall](exp09-spectrogram-art-writing-text-on-the-waterfall.md) | Write text into the radio spectrum. |
 
-## Part III: Channel Modeling
+## Part IV: Channel Modeling
 
 *Experiments 10–12*
 
@@ -41,7 +48,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 11 | [Small-Scale Fading: Rayleigh and Rician Channels](exp11-small-scale-fading-rayleigh-and-rician-channels.md) | Transmit a test tone, either over a real radio path or through a software fading channel of known type, Doppler shift and K-factor, and to receive it with the FADING_TX and FADING_RX … |
 | 12 | [Channel-Induced Intersymbol Interference](exp12-channel-induced-intersymbol-interference.md) | Transmit single rectangular pulses and pairs of pulses sent one after the other over the air, with adjustable pulse width, gap and repetition time, through an emulated channel (a … |
 
-## Part IV: Analog Communications
+## Part V: Analog Communications
 
 *Experiments 13–14*
 
@@ -50,7 +57,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 13 | [FM Transmission and Reception](exp13-fm-transmission-and-reception.md) | Receive and demodulate commercial FM broadcast stations, to study the spectrum of the captured band before and after decimation and the demodulated broadcast signal, and to build a complete … |
 | 14 | [AM Transmission and Reception](exp14-am-transmission-and-reception.md) | Amplitude-modulate an audio signal and transmit it with the Deep Radio<sup>®</sup> Transmitter, and to receive and demodulate it with the Deep Radio<sup>®</sup> Receiver, using the AM_TX … |
 
-## Part V: Digital Communications
+## Part VI: Digital Communications
 
 *Experiments 15–22*
 
@@ -65,7 +72,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 21 | [Jamming and Link Robustness in a Shielded Test Setup](exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md) | Understand how a wideband frequency-hopping jammer works, and to observe, inside a shielded enclosure, how it degrades a known test link that you set up yourself. |
 | 22 | [Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md) | Build a LoRa-style chirp spread spectrum (CSS) link, to send text messages with it at spreading factors 7 to 12, and to see how a receiver decodes packets whose power is far below the noise. |
 
-## Part VI: Multicarrier Communications: OFDM and OTFS
+## Part VII: Multicarrier Communications: OFDM and OTFS
 
 *Experiments 23–28*
 
@@ -78,7 +85,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 27 | [OTFS: Modulation in the Delay–Doppler Domain](exp27-otfs-modulation-in-the-delay-doppler-domain.md) | Transmit coded data with OTFS (orthogonal time frequency space modulation), which places the symbols on a delay-Doppler grid instead of on subcarriers and time slots, over the same radios … |
 | 28 | [Real-Time Audio Streaming over OFDM](exp28-real-time-audio-streaming-over-ofdm.md) | Send sound, from a test tone, a microphone or a sound file, over the OFDM packet link of Experiment 26, at four qualities from 8 kHz ADPCM to 48 kHz uncompressed PCM, and to play it at the … |
 
-## Part VII: Radar and Wireless Sensing
+## Part VIII: Radar and Wireless Sensing
 
 *Experiments 29–30*
 
@@ -87,7 +94,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 29 | [Bistatic CW Doppler Radar](exp29-bistatic-cw-doppler-radar.md) | Build a continuous-wave (CW) Doppler radar from two separate radios, a transmitter that sends one steady tone and a receiver a few metres away, and to see people, a fan and cars move on a … |
 | 30 | [Indoor Positioning by CSI Fingerprinting](exp30-indoor-positioning-by-csi-fingerprinting.md) | Locate a receiver indoors, where satellite positioning does not reach, from the radio channel itself. |
 
-## Part VIII: CDMA
+## Part IX: CDMA
 
 *Experiment 31*
 
@@ -95,7 +102,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 |---|---|---|
 | 31 | [Direct-Sequence CDMA: Many Users on One Channel](exp31-direct-sequence-cdma-many-users-on-one-channel.md) | Build a direct-sequence code-division multiple-access (CDMA) downlink, in which one transmitter (the base station) sends a pilot and four users at the same time on the same frequency, and a … |
 
-## Part IX: 2G GSM
+## Part X: 2G GSM
 
 *Experiment 32*
 
@@ -103,7 +110,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 |---|---|---|
 | 32 | [GSM Cell Scanning and Frequency Correction](exp32-gsm-cell-scanning-and-frequency-correction.md) | Scan the GSM-900 band for active base stations, measure the frequency error of the receiver SDR from the frequency correction bursts, and list the identities of the cells received. |
 
-## Part X: 4G LTE
+## Part XI: 4G LTE
 
 *Experiments 33–35*
 
@@ -113,7 +120,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 34 | [LTE Cell Search: PSS, SSS and the Physical Cell ID](exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md) | Send an LTE downlink with standard synchronisation and reference signals from the Deep Radio<sup>®</sup> Transmitter, and to find its physical cell ID, frame timing and frequency offset … |
 | 35 | [LTE MIB Decoding: the Physical Broadcast Channel](exp35-lte-mib-decoding-the-physical-broadcast-channel.md) | Put a standard master information block (MIB) on the PBCH of the LTE downlink of Experiment 34, and to decode it with an RTL-SDR: the cell’s bandwidth, PHICH configuration, system frame … |
 
-## Part XI: 5G NR
+## Part XII: 5G NR
 
 *Experiments 36–39*
 
@@ -124,7 +131,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 38 | [5G NR Cell Search: PSS, SSS and the Physical Cell ID](exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md) | Build the 5G NR downlink of Experiment 37 in YESDR Studio with the standard PSS and SSS, send it from the Deep Radio<sup>®</sup> Transmitter, and find its physical cell ID, timing and … |
 | 39 | [5G NR MIB Decoding: the Physical Broadcast Channel](exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md) | Put a standard MIB on the PBCH of the 5G NR downlink of Experiment 38, and to decode it with an RTL-SDR: the system frame number, the SSB index and half frame, and where CORESET#0 and SIB1 … |
 
-## Part XII: Cognitive Radio
+## Part XIII: Cognitive Radio
 
 *Experiment 40*
 
@@ -132,7 +139,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 |---|---|---|
 | 40 | [Spectrum Sensing by Energy Detection](exp40-spectrum-sensing-by-energy-detection.md) | Decide whether a frequency band is occupied by measuring the energy of the received signal and comparing it with a threshold, using a primary-user transmitter flowgraph (ED_TX) that sends … |
 
-## Part XIII: Machine Learning and Deep Learning
+## Part XIV: Machine Learning and Deep Learning
 
 *Experiments 41–50*
 
@@ -149,7 +156,7 @@ All 57 lab experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless 
 | 49 | [Human Activity Recognition from OFDM CSI](exp49-human-activity-recognition-from-ofdm-csi.md) | Use the OFDM link of Experiments 47 and 48 as a sensor. |
 | 50 | [Blind Recognition of Convolutional Codes](exp50-blind-recognition-of-convolutional-codes.md) | Find out, from the received signal alone, which of seven convolutional encoders a QPSK transmitter is using, with the YESDR Studio flowgraphs `CC_TX.grc` and `CC_RX.grc`; to measure the … |
 
-## Part XIV: Semantic Communications
+## Part XV: Semantic Communications
 
 *Experiments 51–57*
 

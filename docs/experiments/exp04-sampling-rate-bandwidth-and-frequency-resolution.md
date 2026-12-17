@@ -1,7 +1,7 @@
 # Experiment 4: Sampling Rate, Bandwidth and Frequency Resolution
 
 !!! info "From the book"
-    Part II, Signal Fundamentals. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
+    Part III, Signal Fundamentals. This page is the short form: the theory, results discussion, exercises and further reading are in **Deep Radio<sup>®</sup>: Hands-On Wireless AI**.
 
 ## Aim
 
