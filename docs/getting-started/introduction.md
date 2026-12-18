@@ -23,7 +23,7 @@ The platform has two units, the **Deep Radio<sup>®</sup> Transmitter** and the 
 
 ## Application areas
 
-The 58 experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** are grouped into fifteen parts, all run in real time and over the air between the two units. The [Experiments](../experiments/index.md) page lists them by part.
+The 60 experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI** are grouped into fifteen parts, all run in real time and over the air between the two units. The [Experiments](../experiments/index.md) page lists them by part.
 
 - **Part I, Introduction to Deep Radio**: the platform (this page) and the [lab setup](lab-setup.md): network, remote login and file transfer.
 
@@ -35,25 +35,25 @@ The 58 experiments of the book **Deep Radio<sup>®</sup>: Hands-On Wireless AI**
 
 - **Part V, Analog Communications** (Experiments 13–14): FM demodulation and decoding of FM broadcast stations, and AM and FM transmission and reception.
 
-- **Part VI, Digital Communications** (Experiments 15–23): matched filtering and detection of BPSK symbols, pulse shaping and eye diagrams, carrier recovery with the phase-locked loop and the Costas loop, over-the-air BPSK and QPSK links with carrier and timing recovery, bit error rate analysis, 16- to 256-QAM, QPSK with convolutional, turbo, polar and LDPC codes, the effect of wideband jamming on a test link, and LoRa-style chirp spread spectrum at spreading factors 7–12, decoded up to 20 dB below the noise.
+- **Part VI, Digital Communications** (Experiments 15–24): matched filtering and detection of BPSK symbols, pulse shaping and eye diagrams, carrier recovery with the phase-locked loop and the Costas loop, symbol timing recovery with the Polyphase Clock Sync, over-the-air BPSK and QPSK links with carrier and timing recovery, bit error rate analysis, 16- to 256-QAM, QPSK with convolutional, turbo, polar and LDPC codes, the effect of wideband jamming on a test link, and LoRa-style chirp spread spectrum at spreading factors 7–12, decoded up to 20 dB below the noise.
 
-- **Part VII, Multicarrier Communications: OFDM and OTFS** (Experiments 24–29): OFDM transmission with default YESDR Studio blocks, OFDM text links, colour images of any size, live video from a file, a USB camera or YouTube, OTFS on the delay-Doppler grid, and sound over the OFDM link at four qualities.
+- **Part VII, Multicarrier Communications: OFDM and OTFS** (Experiments 25–30): OFDM transmission with default YESDR Studio blocks, OFDM text links, colour images of any size, live video from a file, a USB camera or YouTube, OTFS on the delay-Doppler grid, and sound over the OFDM link at four qualities.
 
-- **Part VIII, Radar and Wireless Sensing** (Experiments 30–31): a bistatic CW Doppler radar that shows people, fans and cars on a Doppler spectrogram, and indoor positioning by CSI fingerprinting with up to four anchors.
+- **Part VIII, Radar and Wireless Sensing** (Experiments 31–32): a bistatic CW Doppler radar that shows people, fans and cars on a Doppler spectrogram, and indoor positioning by CSI fingerprinting with up to four anchors.
 
-- **Part IX, CDMA** (Experiment 32): a CDMA downlink with a pilot and four users on one channel, Walsh and random codes, the near-far effect, a RAKE receiver and jamming.
+- **Part IX, Spread Spectrum: CDMA and Frequency Hopping** (Experiments 33–34): a CDMA downlink with a pilot and four users on one channel, Walsh and random codes, the near-far effect, a RAKE receiver and jamming; and a frequency-hopping link over 16 channels that rides out a narrowband interferer and shares the band with other keys.
 
-- **Part X, 2G GSM** (Experiment 33): the control signals of live GSM base stations.
+- **Part X, 2G GSM** (Experiment 35): the control signals of live GSM base stations.
 
-- **Part XI, 4G LTE** (Experiments 34–36): the synchronisation signals of live LTE cells; an LTE downlink and cell search in YESDR Studio that reads the physical cell ID, also of real cells; and decoding of the master information block from the PBCH.
+- **Part XI, 4G LTE** (Experiments 36–38): the synchronisation signals of live LTE cells; an LTE downlink and cell search in YESDR Studio that reads the physical cell ID, also of real cells; and decoding of the master information block from the PBCH.
 
-- **Part XII, 5G NR** (Experiments 37–40): generation and transmission of 5G NR signals, an NR cell search that reads the physical cell ID, and decoding of the polar-coded MIB.
+- **Part XII, 5G NR** (Experiments 39–42): generation and transmission of 5G NR signals, an NR cell search that reads the physical cell ID, and decoding of the polar-coded MIB.
 
-- **Part XIII, Cognitive Radio** (Experiment 41): energy-detection spectrum sensing.
+- **Part XIII, Cognitive Radio** (Experiment 43): energy-detection spectrum sensing.
 
-- **Part XIV, Machine Learning and Deep Learning** (Experiments 42–51): prediction of spectrum activity and channel gain, classification of spectrum activity, modulation classification with a CNN and with classical machine learning, a deep-learning OFDM receiver, an OFDM autoencoder with a learned constellation, human activity recognition from OFDM channel estimates, and blind classification of convolutional encoders.
+- **Part XIV, Machine Learning and Deep Learning** (Experiments 44–53): prediction of spectrum activity and channel gain, classification of spectrum activity, modulation classification with a CNN and with classical machine learning, a deep-learning OFDM receiver, an OFDM autoencoder with a learned constellation, human activity recognition from OFDM channel estimates, and blind classification of convolutional encoders.
 
-- **Part XV, Semantic Communications** (Experiments 52–58): semantic versus digital image transmission, SoftCast video that degrades gracefully instead of freezing, task-oriented video that sends only what a detector sees, a semantic video call that sends face landmarks instead of pixels, and deep joint source-channel coding.
+- **Part XV, Semantic Communications** (Experiments 54–60): semantic versus digital image transmission, SoftCast video that degrades gracefully instead of freezing, task-oriented video that sends only what a detector sees, a semantic video call that sends face landmarks instead of pixels, and deep joint source-channel coding.
 
 Deep Radio<sup>®</sup> can also be integrated with the YESDR framework ([yesdr-standard.org](https://yesdr-standard.org)).
 

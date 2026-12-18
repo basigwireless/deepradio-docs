@@ -49,7 +49,7 @@ The signal is probably too strong. Lower the **transmit gain** first, then the *
 ### A flowgraph does not run or shows a sink error
 
 - Open the `.grc` file named in the experiment with **YESDR Studio**. Where the experiment says to run a Python script instead, run it from a terminal in that folder, for example `python3 qpskGui.py`.
-- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 18](../experiments/exp18-qpsk-link-synchronisation-and-ber-measurement.md).
+- Where an experiment offers several output (sink) blocks, enable **only one sink** at a time, as noted in [Experiment 19](../experiments/exp19-qpsk-link-synchronisation-and-ber-measurement.md).
 - After changing a block, save the flowgraph and run it again.
 
 ### YESDR Studio does not open
@@ -68,7 +68,7 @@ If the terminal reports that the command is not found, or the window does not ap
 - In the code, check that `train_path` and `test_path` point to the `training_data` and `testing_data` folders.
 - Check that the order of the modulation types in the `classes` line matches the sub-folders.
 
-See [Experiment 45](../experiments/exp45-modulation-classification-with-deep-learning-cnn.md) for the full procedure.
+See [Experiment 47](../experiments/exp47-modulation-classification-with-deep-learning-cnn.md) for the full procedure.
 
 ## Frequently asked questions
 

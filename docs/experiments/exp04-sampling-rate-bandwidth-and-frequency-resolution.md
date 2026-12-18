@@ -72,7 +72,7 @@ print(f"Observation duration: {N/fs*1e3:.2f} ms")
 
 ### Part B: Effect of the sampling rate
 
-Keep the centre frequency fixed and change the sampling rate, as in Table 3.1.
+Keep the centre frequency fixed and change the sampling rate, as in Table 4.1.
 
 **Table 4.1: Sampling rate and nominal observable bandwidth**
 
@@ -93,7 +93,7 @@ Keep the centre frequency fixed and change the sampling rate, as in Table 3.1.
 
 ### Part C: Effect of the FFT size
 
-Keep the sampling rate at 2.4 MS/s and change the FFT size, as in Table 3.2. The program below takes one capture and calculates the spectrum with each FFT size, using the first *N* samples.
+Keep the sampling rate at 2.4 MS/s and change the FFT size, as in Table 4.2. The program below takes one capture and calculates the spectrum with each FFT size, using the first *N* samples.
 
 **Table 4.2: FFT size and frequency-bin spacing at 2.4 MS/s**
 
@@ -131,7 +131,7 @@ plt.show()
 
 ### Part D: Data rate
 
-1.  Calculate the raw data rate with Equation (4.4) for each sampling rate of Table 3.1.
+1.  Calculate the raw data rate with Equation (4.4) for each sampling rate of Table 4.1.
 
 2.  Time the capture of 10 seconds of samples at 2.4 MS/s and check the memory used by the array with `samples.nbytes`. Compare it with the packed 8-bit size.
 

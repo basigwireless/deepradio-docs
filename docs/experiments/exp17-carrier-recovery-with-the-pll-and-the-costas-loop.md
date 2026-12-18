@@ -21,7 +21,7 @@ To build the two loops that every coherent receiver uses to find the carrier, a 
 
 -   How to measure the frequency error of two radios with a PLL
 
-**Hardware:** none for Parts A and B; the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver, with antennas or a cable and a 30–40 dB attenuator, for Parts C and D. **Software:** YESDR Studio with the flowgraphs `PLL_SIM.grc`, `COSTAS_SIM.grc`, `CARRIER_TX.grc`, `PLL_RX.grc` and `COSTAS_RX.grc`, all in the `flowgraphs` folder. [Experiment 16](exp16-pulse-shaping-and-eye-diagrams.md) (pulse shaping) is the background; [Experiment 18](exp18-qpsk-link-synchronisation-and-ber-measurement.md) uses the Costas loop in a complete QPSK link. Over the air, use only 865–867 MHz and a low transmitter gain.
+**Hardware:** none for Parts A and B; the Deep Radio<sup>®</sup> Transmitter and the Deep Radio<sup>®</sup> Receiver, with antennas or a cable and a 30–40 dB attenuator, for Parts C and D. **Software:** YESDR Studio with the flowgraphs `PLL_SIM.grc`, `COSTAS_SIM.grc`, `CARRIER_TX.grc`, `PLL_RX.grc` and `COSTAS_RX.grc`, all in the `flowgraphs` folder. [Experiment 16](exp16-pulse-shaping-and-eye-diagrams.md) (pulse shaping) is the background; [Experiment 19](exp19-qpsk-link-synchronisation-and-ber-measurement.md) uses the Costas loop in a complete QPSK link. Over the air, use only 865–867 MHz and a low transmitter gain.
 
 ## The flowgraphs
 
