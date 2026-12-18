@@ -79,7 +79,7 @@ p = 10*np.log10(np.mean(abs(z)**2))         # Eq. (10.7), dBFS
 
 5.  **I and Q.** Read ρ~IQ~. Are I and Q uncorrelated?
 
-6.  **Gain.** Raise the RX gain in steps (0, 10, 20, 30, 40 and 49.6 dB) and fill in Table 9.1. At which gain does clipping begin, and what happens to the PDF and the kurtosis?
+6.  **Gain.** Raise the RX gain in steps (0, 10, 20, 30, 40 and 49.6 dB) and fill in Table 10.2. At which gain does clipping begin, and what happens to the PDF and the kurtosis?
 
 7.  **The ideal model.** Set Receiver samples to *Off* and the simulated noise σ to the value measured at 20 dB gain. Compare all the displays with those of the receiver noise. Which departures of the receiver from the model can you now see?
 

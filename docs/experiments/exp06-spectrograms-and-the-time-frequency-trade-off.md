@@ -27,7 +27,7 @@ Use any of these sources, and note the centre frequency and sample rate:
 
 -   Record with GQRX ([Experiment 5](exp05-spectrum-monitoring-and-wideband-scanning-50-mhz-6-ghz.md), Part D). The `.raw` file name contains the frequency and sample rate.
 
--   Use a 5G NR file generated in [Experiment 36](exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md) (`IQoutput/<file>.iq`).
+-   Use a 5G NR file generated in [Experiment 39](exp39-5g-nr-waveform-generation-and-over-the-air-transmission.md) (`IQoutput/<file>.iq`).
 
 ### Part B: Open the file
 
@@ -82,7 +82,7 @@ Use any of these sources, and note the centre frequency and sample rate:
 
 3.  **GSM bursts.** Record 2 s at a GSM-900 downlink frequency (935–960 MHz). Zoom in and use the cursors to measure the duration of a burst (one GSM time slot is 0.577 ms).
 
-4.  **5G NR frame.** Open a file from [Experiment 36](exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md) with the correct sample rate. Identify the PSS, SSS, PDCCH and PDSCH and check their positions against the configuration.
+4.  **5G NR frame.** Open a file from [Experiment 39](exp39-5g-nr-waveform-generation-and-over-the-air-transmission.md) with the correct sample rate. Identify the PSS, SSS, PDCCH and PDSCH and check their positions against the configuration.
 
 5.  **Symbol rate.** Record the BPSK or QPSK signal transmitted by the Deep Radio<sup>®</sup> at 810 MHz. Add an amplitude or phase plot and use the cursors to measure the symbol rate.
 

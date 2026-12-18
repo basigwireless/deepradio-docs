@@ -150,7 +150,7 @@ The factor 2 in the last two lines appears because a real cosine of amplitude *a
 
 3.  Set a1 = 0. Reading 1 should drop to the noise floor while Reading 2 stays the same. Record Reading 4, the isolation in decibels.
 
-4.  Keeping a1 = 0, change df on both flowgraphs in steps of 250 Hz from 250 Hz to 4 kHz. For each value record Readings 3 and 4, and compute the leakage \|*c*~1~\|/\|*c*~2~\|. Plot the leakage against Δ*fT* and compare with Figure 2.3.
+4.  Keeping a1 = 0, change df on both flowgraphs in steps of 250 Hz from 250 Hz to 4 kHz. For each value record Readings 3 and 4, and compute the leakage \|*c*~1~\|/\|*c*~2~\|. Plot the leakage against Δ*fT* and compare with Figure 3.3.
 
 5.  Set df = 1 kHz on both and change the receiver window T to 0.5 ms and then 2 ms. Explain why 1 kHz spacing is orthogonal for T = 1 ms and 2 ms, but not for T = 0.5 ms.
 
@@ -164,10 +164,10 @@ The factor 2 in the last two lines appears because a real cosine of amplitude *a
 
 3.  Change aI and aQ at the transmitter, including setting one of them to 0. Each reading should follow only its own control, even though both tones are at the same frequency.
 
-4.  Move the receiver phase error θ from 0° to 180° in steps of 15°. Record Readings 1 and 2 and plot them against θ together with Equation (3.12), as in Figure 2.4. Note the angle at which the Q reading vanishes and the angle at which I and Q swap.
+4.  Move the receiver phase error θ from 0° to 180° in steps of 15°. Record Readings 1 and 2 and plot them against θ together with Equation (3.12), as in Figure 3.4. Note the angle at which the Q reading vanishes and the angle at which I and Q swap.
 
 5.  Set θ = 0 and move the Frequency offset correction 200 Hz and then 800 Hz away from the correct value. Watch Reading 3 and the readings of aI and aQ, and explain why the pilot tracking works for the first offset but not the second.
 
 ## Conclusion
 
-The fundamental signals were transmitted over the air, and their received spectra matched the theory: one line for a complex exponential, two for a cosine, a sinc envelope for rectangular pulses and a flat spectrum for impulses and noise. Inner products over a window *T* separated two tones exactly when their spacing was a whole multiple of 1/*T*, and two signals sharing one carrier at the same frequency were separated on the I and Q branches once the pilot had removed the carrier phase. A phase error or a frequency offset at the receiver broke the orthogonality and caused crosstalk. These ideas underlie the FFT ([Experiment 4](exp04-sampling-rate-bandwidth-and-frequency-resolution.md)), the matched filter ([Experiment 15](exp15-matched-filter-detection-of-bpsk-symbols.md)), QPSK ([Experiment 17](exp17-qpsk-link-synchronisation-and-ber-measurement.md)) and OFDM ([Experiment 23](exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md)).
+The fundamental signals were transmitted over the air, and their received spectra matched the theory: one line for a complex exponential, two for a cosine, a sinc envelope for rectangular pulses and a flat spectrum for impulses and noise. Inner products over a window *T* separated two tones exactly when their spacing was a whole multiple of 1/*T*, and two signals sharing one carrier at the same frequency were separated on the I and Q branches once the pilot had removed the carrier phase. A phase error or a frequency offset at the receiver broke the orthogonality and caused crosstalk. These ideas underlie the FFT ([Experiment 4](exp04-sampling-rate-bandwidth-and-frequency-resolution.md)), the matched filter ([Experiment 15](exp15-matched-filter-detection-of-bpsk-symbols.md)), QPSK ([Experiment 19](exp19-qpsk-link-synchronisation-and-ber-measurement.md)) and OFDM ([Experiment 25](exp25-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md)).

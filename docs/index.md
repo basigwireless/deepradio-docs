@@ -15,7 +15,7 @@ hide:
 
 <h1 class="bw-hero__title">Deep Radio<sup>®</sup> <span class="bw-grad">Documentation</span></h1>
 
-<p class="bw-hero__lead">Set up Deep Radio<sup>®</sup>, run 57 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
+<p class="bw-hero__lead">Set up Deep Radio<sup>®</sup>, run 60 hands-on lab experiments and take students from signal-processing basics to over-the-air links, 5G and deep learning for wireless.</p>
 
 <div class="bw-hero__actions" markdown>
 [Get started :material-arrow-right:](getting-started/index.md){ .bw-btn .bw-btn--primary }
@@ -37,7 +37,7 @@ hide:
 <section class="bw-section" markdown>
 
 <div class="bw-stats bw-stats--facts" markdown>
-<div><b>57</b><span>Lab experiments</span></div>
+<div><b>60</b><span>Lab experiments</span></div>
 <div><b>Real-time</b><span>Over-the-air experiments</span></div>
 <div><b>2</b><span>Stations per setup</span></div>
 <div><b>2</b><span>Editions</span></div>
@@ -61,7 +61,7 @@ hide:
 
 <div class="bw-section__head" markdown>
 <p class="bw-kicker">Experiments</p>
-<h2 class="bw-h2">57 labs in fourteen parts</h2>
+<h2 class="bw-h2">60 labs in fourteen parts</h2>
 </div>
 
 <div class="bw-grid bw-grid--themes" markdown>
@@ -98,77 +98,80 @@ hide:
 - [14. AM Transmission and Reception](experiments/exp14-am-transmission-and-reception.md)
 - [15. Matched-Filter Detection of BPSK Symbols](experiments/exp15-matched-filter-detection-of-bpsk-symbols.md)
 - [16. Pulse Shaping and Eye Diagrams](experiments/exp16-pulse-shaping-and-eye-diagrams.md)
-- [17. QPSK Link: Synchronisation and BER Measurement](experiments/exp17-qpsk-link-synchronisation-and-ber-measurement.md)
-- [18. BPSK Text Link over the Air](experiments/exp18-bpsk-text-link-over-the-air.md)
-- [19. Higher-Order QAM: 16- to 256-QAM](experiments/exp19-higher-order-qam-16-to-256-qam.md)
-- [20. Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](experiments/exp20-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md)
-- [21. Jamming and Link Robustness in a Shielded Test Setup](experiments/exp21-jamming-and-link-robustness-in-a-shielded-test-setup.md)
-- [22. Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](experiments/exp22-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md)
+- [17. Carrier Recovery with the PLL and the Costas Loop](experiments/exp17-carrier-recovery-with-the-pll-and-the-costas-loop.md)
+- [18. Symbol Timing Recovery with the Polyphase Clock Sync](experiments/exp18-symbol-timing-recovery-with-the-polyphase-clock-sync.md)
+- [19. QPSK Link: Synchronisation and BER Measurement](experiments/exp19-qpsk-link-synchronisation-and-ber-measurement.md)
+- [20. BPSK Text Link over the Air](experiments/exp20-bpsk-text-link-over-the-air.md)
+- [21. Higher-Order QAM: 16- to 256-QAM](experiments/exp21-higher-order-qam-16-to-256-qam.md)
+- [22. Forward Error Correction: Convolutional, Turbo, Polar and LDPC Codes](experiments/exp22-forward-error-correction-convolutional-turbo-polar-and-ldpc-codes.md)
+- [23. Jamming and Link Robustness in a Shielded Test Setup](experiments/exp23-jamming-and-link-robustness-in-a-shielded-test-setup.md)
+- [24. Chirp Spread Spectrum (LoRa-Style): Decoding below the Noise](experiments/exp24-chirp-spread-spectrum-lora-style-decoding-below-the-noise.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-view-grid-outline:</span>
 <span class="bw-panel__title">OFDM and OTFS</span>
 
-- [23. OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](experiments/exp23-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md)
-- [24. OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](experiments/exp24-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md)
-- [25. Image Transmission over OFDM](experiments/exp25-image-transmission-over-ofdm.md)
-- [26. Live Video Streaming over OFDM](experiments/exp26-live-video-streaming-over-ofdm.md)
-- [27. OTFS: Modulation in the Delay–Doppler Domain](experiments/exp27-otfs-modulation-in-the-delay-doppler-domain.md)
-- [28. Real-Time Audio Streaming over OFDM](experiments/exp28-real-time-audio-streaming-over-ofdm.md)
+- [25. OFDM Fundamentals: Subcarriers, IFFT and Cyclic Prefix](experiments/exp25-ofdm-fundamentals-subcarriers-ifft-and-cyclic-prefix.md)
+- [26. OFDM Receiver: Synchronisation, Channel Estimation and Equalisation](experiments/exp26-ofdm-receiver-synchronisation-channel-estimation-and-equalisation.md)
+- [27. Image Transmission over OFDM](experiments/exp27-image-transmission-over-ofdm.md)
+- [28. Live Video Streaming over OFDM](experiments/exp28-live-video-streaming-over-ofdm.md)
+- [29. OTFS: Modulation in the Delay–Doppler Domain](experiments/exp29-otfs-modulation-in-the-delay-doppler-domain.md)
+- [30. Real-Time Audio Streaming over OFDM](experiments/exp30-real-time-audio-streaming-over-ofdm.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-radar:</span>
-<span class="bw-panel__title">Sensing and CDMA</span>
+<span class="bw-panel__title">Sensing and spread spectrum</span>
 
-- [29. Bistatic CW Doppler Radar](experiments/exp29-bistatic-cw-doppler-radar.md)
-- [30. Indoor Positioning by CSI Fingerprinting](experiments/exp30-indoor-positioning-by-csi-fingerprinting.md)
-- [31. Direct-Sequence CDMA: Many Users on One Channel](experiments/exp31-direct-sequence-cdma-many-users-on-one-channel.md)
+- [31. Bistatic CW Doppler Radar](experiments/exp31-bistatic-cw-doppler-radar.md)
+- [32. Indoor Positioning by CSI Fingerprinting](experiments/exp32-indoor-positioning-by-csi-fingerprinting.md)
+- [33. Direct-Sequence CDMA: Many Users on One Channel](experiments/exp33-direct-sequence-cdma-many-users-on-one-channel.md)
+- [34. Frequency-Hopping Spread Spectrum](experiments/exp34-frequency-hopping-spread-spectrum.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-signal-5g:</span>
 <span class="bw-panel__title">GSM, LTE and 5G NR</span>
 
-- [32. GSM Cell Scanning and Frequency Correction](experiments/exp32-gsm-cell-scanning-and-frequency-correction.md)
-- [33. LTE Cell Detection with the PSS](experiments/exp33-lte-cell-detection-with-the-pss.md)
-- [34. LTE Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp34-lte-cell-search-pss-sss-and-the-physical-cell-id.md)
-- [35. LTE MIB Decoding: the Physical Broadcast Channel](experiments/exp35-lte-mib-decoding-the-physical-broadcast-channel.md)
-- [36. 5G NR Waveform Generation and Over-the-Air Transmission](experiments/exp36-5g-nr-waveform-generation-and-over-the-air-transmission.md)
-- [37. 5G NR Resource Grid: SSB, Data and Control Channels](experiments/exp37-5g-nr-resource-grid-ssb-data-and-control-channels.md)
-- [38. 5G NR Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp38-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md)
-- [39. 5G NR MIB Decoding: the Physical Broadcast Channel](experiments/exp39-5g-nr-mib-decoding-the-physical-broadcast-channel.md)
+- [35. GSM Cell Scanning and Frequency Correction](experiments/exp35-gsm-cell-scanning-and-frequency-correction.md)
+- [36. LTE Cell Detection with the PSS](experiments/exp36-lte-cell-detection-with-the-pss.md)
+- [37. LTE Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp37-lte-cell-search-pss-sss-and-the-physical-cell-id.md)
+- [38. LTE MIB Decoding: the Physical Broadcast Channel](experiments/exp38-lte-mib-decoding-the-physical-broadcast-channel.md)
+- [39. 5G NR Waveform Generation and Over-the-Air Transmission](experiments/exp39-5g-nr-waveform-generation-and-over-the-air-transmission.md)
+- [40. 5G NR Resource Grid: SSB, Data and Control Channels](experiments/exp40-5g-nr-resource-grid-ssb-data-and-control-channels.md)
+- [41. 5G NR Cell Search: PSS, SSS and the Physical Cell ID](experiments/exp41-5g-nr-cell-search-pss-sss-and-the-physical-cell-id.md)
+- [42. 5G NR MIB Decoding: the Physical Broadcast Channel](experiments/exp42-5g-nr-mib-decoding-the-physical-broadcast-channel.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-brain:</span>
 <span class="bw-panel__title">Cognitive radio and machine learning</span>
 
-- [40. Spectrum Sensing by Energy Detection](experiments/exp40-spectrum-sensing-by-energy-detection.md)
-- [41. Primary-User Activity Prediction with SVM, CNN and LSTM](experiments/exp41-primary-user-activity-prediction-with-svm-cnn-and-lstm.md)
-- [42. Live Fading-Channel Prediction with Machine Learning](experiments/exp42-live-fading-channel-prediction-with-machine-learning.md)
-- [43. Spectrum Activity Classification with Machine Learning](experiments/exp43-spectrum-activity-classification-with-machine-learning.md)
-- [44. Modulation Classification with Deep Learning (CNN)](experiments/exp44-modulation-classification-with-deep-learning-cnn.md)
-- [45. Modulation Classification with Classical Machine Learning](experiments/exp45-modulation-classification-with-classical-machine-learning.md)
-- [46. Modulation Classification from Spectra of Signal Powers](experiments/exp46-modulation-classification-from-spectra-of-signal-powers.md)
-- [47. Deep-Learning OFDM Receiver](experiments/exp47-deep-learning-ofdm-receiver.md)
-- [48. End-to-End Learned OFDM: Autoencoder Constellations](experiments/exp48-end-to-end-learned-ofdm-autoencoder-constellations.md)
-- [49. Human Activity Recognition from OFDM CSI](experiments/exp49-human-activity-recognition-from-ofdm-csi.md)
-- [50. Blind Recognition of Convolutional Codes](experiments/exp50-blind-recognition-of-convolutional-codes.md)
+- [43. Spectrum Sensing by Energy Detection](experiments/exp43-spectrum-sensing-by-energy-detection.md)
+- [44. Primary-User Activity Prediction with SVM, CNN and LSTM](experiments/exp44-primary-user-activity-prediction-with-svm-cnn-and-lstm.md)
+- [45. Live Fading-Channel Prediction with Machine Learning](experiments/exp45-live-fading-channel-prediction-with-machine-learning.md)
+- [46. Spectrum Activity Classification with Machine Learning](experiments/exp46-spectrum-activity-classification-with-machine-learning.md)
+- [47. Modulation Classification with Deep Learning (CNN)](experiments/exp47-modulation-classification-with-deep-learning-cnn.md)
+- [48. Modulation Classification with Classical Machine Learning](experiments/exp48-modulation-classification-with-classical-machine-learning.md)
+- [49. Modulation Classification from Spectra of Signal Powers](experiments/exp49-modulation-classification-from-spectra-of-signal-powers.md)
+- [50. Deep-Learning OFDM Receiver](experiments/exp50-deep-learning-ofdm-receiver.md)
+- [51. End-to-End Learned OFDM: Autoencoder Constellations](experiments/exp51-end-to-end-learned-ofdm-autoencoder-constellations.md)
+- [52. Human Activity Recognition from OFDM CSI](experiments/exp52-human-activity-recognition-from-ofdm-csi.md)
+- [53. Blind Recognition of Convolutional Codes](experiments/exp53-blind-recognition-of-convolutional-codes.md)
 </div>
 
 <div class="bw-panel bw-reveal" markdown>
 <span class="bw-panel__icon">:material-message-text-outline:</span>
 <span class="bw-panel__title">Semantic communications</span>
 
-- [51. Semantic versus Digital Image Transmission over OFDM](experiments/exp51-semantic-versus-digital-image-transmission-over-ofdm.md)
-- [52. SoftCast Video over OFDM](experiments/exp52-softcast-video-over-ofdm.md)
-- [53. Task-Oriented Video: Sending Detections, Not Pixels](experiments/exp53-task-oriented-video-sending-detections-not-pixels.md)
-- [54. Semantic Video Calling: Sending Face Landmarks](experiments/exp54-semantic-video-calling-sending-face-landmarks.md)
-- [55. SoftCast Image Transmission: Graceful Degradation with SNR](experiments/exp55-softcast-image-transmission-graceful-degradation-with-snr.md)
-- [56. Deep Joint Source–Channel Coding (Deep JSCC)](experiments/exp56-deep-joint-source-channel-coding-deep-jscc.md)
-- [57. Task-Oriented Communication: Digit Recognition](experiments/exp57-task-oriented-communication-digit-recognition.md)
+- [54. Semantic versus Digital Image Transmission over OFDM](experiments/exp54-semantic-versus-digital-image-transmission-over-ofdm.md)
+- [55. SoftCast Video over OFDM](experiments/exp55-softcast-video-over-ofdm.md)
+- [56. Task-Oriented Video: Sending Detections, Not Pixels](experiments/exp56-task-oriented-video-sending-detections-not-pixels.md)
+- [57. Semantic Video Calling: Sending Face Landmarks](experiments/exp57-semantic-video-calling-sending-face-landmarks.md)
+- [58. SoftCast Image Transmission: Graceful Degradation with SNR](experiments/exp58-softcast-image-transmission-graceful-degradation-with-snr.md)
+- [59. Deep Joint Source–Channel Coding (Deep JSCC)](experiments/exp59-deep-joint-source-channel-coding-deep-jscc.md)
+- [60. Task-Oriented Communication: Digit Recognition](experiments/exp60-task-oriented-communication-digit-recognition.md)
 </div>
 
 </div>
